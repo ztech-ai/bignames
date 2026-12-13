@@ -1,0 +1,224 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "d7262d384195fdd22f0a71d15e151ebd712f435f577e952fd3039da556416b17",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "rob-pike",
+    "name": "罗布·派克",
+    "enName": "Rob Pike",
+    "aliases": [
+      "Robert Pike",
+      "Rob Pike"
+    ],
+    "birth": "1956",
+    "country": "加拿大 / 美国 / 澳大利亚",
+    "tags": [
+      "系统编程",
+      "Go语言"
+    ],
+    "role": "软件工程师 · Go与Unix工具共同开发者",
+    "summary": "派克在贝尔实验室参与Unix、Plan 9、图形界面及编辑器研究，随后在Google与合作者设计Go。他与肯·汤普森共同推进UTF-8，把多语言文字处理与系统实现结合；与布赖恩·柯尼汉合著的书籍也影响编程教育。2026年仍以Ivy研究数值计算，并获USENIX终身成就奖。",
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "多伦多大学学士。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "职业机构",
+        "value": "曾在贝尔实验室与Google从事系统软件研究开发。",
+        "sourceIds": [
+          "s9"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "系统与编程工具",
+        "text": "参与Plan 9等系统，开发Sam、Acme等工具，并与柯尼汉合著程序设计经典。",
+        "sourceIds": [
+          "s2",
+          "s9"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "语言与文本表示",
+        "text": "与汤普森共同推进UTF-8；与格里泽默、汤普森等共同开发Go，影响跨平台软件实践。",
+        "sourceIds": [
+          "s2",
+          "s3",
+          "s7"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2026",
+        "title": "持续研究并获终身成就奖",
+        "text": "年初发表Ivy高精度函数实现笔记；同年获USENIX终身成就奖，表彰其跨系统、语言和工具的贡献。",
+        "sourceIds": [
+          "s2",
+          "s5"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2014",
+        "title": "开始开发Ivy",
+        "text": "编写采用Go实现的类APL数组语言，随后扩展精确算术与高精度浮点计算。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2012-03-28",
+        "title": "Go 1发布",
+        "text": "共同开发的语言进入稳定版本阶段，项目建立语言、核心库与兼容性承诺。",
+        "sourceIds": [
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2009-11-10",
+        "title": "Go公开开源",
+        "text": "与更广泛团队共同开发的Go向公众开放，逐步形成国际开发者社区。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2007-09-21",
+        "title": "共同启动Go设计",
+        "text": "与罗伯特·格里泽默、肯·汤普森讨论新语言目标，回应大型软件构建及并发的复杂性。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2002",
+        "title": "加入Google",
+        "text": "从贝尔实验室转入Google，参与基础设施软件及后来的语言开发。",
+        "sourceIds": [
+          "s9"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "1999-02",
+        "title": "合著《程序设计实践》",
+        "text": "与柯尼汉讨论设计、调试、测试、性能与可移植性，延续面向程序员的写作。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "1992-09",
+        "title": "共同推进UTF-8",
+        "text": "汤普森设计编码，派克参与讨论并改造库与图形软件，使Plan 9采用新的文字表示。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "1983-11",
+        "title": "合著《UNIX编程环境》",
+        "text": "与柯尼汉介绍Unix工具及组合方法；出版社列1983年11月出版、1984版权年。",
+        "sourceIds": [
+          "s8"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Rob Pike",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rob_Pike"
+      },
+      {
+        "id": "s2",
+        "title": "USENIX Lifetime Achievement Award — 2026: Rob Pike",
+        "publisher": "USENIX",
+        "url": "https://www.usenix.org/about/awards/flame"
+      },
+      {
+        "id": "s3",
+        "title": "Frequently Asked Questions — history of Go",
+        "publisher": "The Go Project",
+        "url": "https://go.dev/doc/faq"
+      },
+      {
+        "id": "s4",
+        "title": "Go version 1 is released",
+        "publisher": "The Go Blog / Andrew Gerrand",
+        "url": "https://go.dev/blog/go1"
+      },
+      {
+        "id": "s5",
+        "title": "Implementing the transcendental functions in Ivy",
+        "publisher": "Rob Pike — command center",
+        "url": "https://commandcenter.blogspot.com/2026/01/implementing-transcendental-functions.html"
+      },
+      {
+        "id": "s6",
+        "title": "The Practice of Programming — publication record",
+        "publisher": "Addison-Wesley / InformIT",
+        "url": "https://www.informit.com/store/practice-of-programming-9780201615869"
+      },
+      {
+        "id": "s7",
+        "title": "UTF-8 history — Pike and Cox correspondence with historical messages",
+        "publisher": "University of Cambridge / Markus Kuhn archive",
+        "url": "https://www.cl.cam.ac.uk/~mgk25/ucs/utf-8-history.txt"
+      },
+      {
+        "id": "s8",
+        "title": "The UNIX Programming Environment — publication record",
+        "publisher": "Pearson / InformIT",
+        "url": "https://www.informit.com/store/unix-programming-environment-9780139376818"
+      },
+      {
+        "id": "s9",
+        "title": "The Best Programming Advice I Ever Got — Rob Pike",
+        "publisher": "InformIT / Rob Pike",
+        "url": "https://www.informit.com/articles/article.aspx?p=1941206"
+      }
+    ],
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "north-america",
+      "oceania"
+    ],
+    "death": null,
+    "coverageNote": "选录截至2026年11月30日可核对的重要履历；非实时新闻档案。",
+    "verifiedAt": "2026-12-12",
+    "influence": {
+      "stars": 4,
+      "scope": "field",
+      "rationale": "参与Unix工具、Plan 9与Go语言的设计开发，推动系统编程、并发和软件工具实践，相关成果被多国开发者和技术机构广泛采用。",
+      "assessedAt": "2026-12-12",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "riccardo-muti",
+  "reviewedAt": "2026-12-12",
+  "cutoffDate": "2026-11-30",
+  "reviewer": {
+    "kind": "ai",
+    "name": "OpenAI Codex — culture dossier reviewer"
+  },
+  "status": "ai-reviewed",
+  "publicationReady": true,
+  "identityReview": "Matched the named biographical subject across the read career sources and the source photograph caption; no biometric claim.",
+  "lifeStatusEvidence": "Actual September 2026 concert review describes Muti accompanying singers on piano at Villa Verdi and speaking about restoration; June 2026 appointment report also describes his completed return to the Orchestre National de France podium. These are historical activity reports, not future listings.",
+  "lifeStatusEvidenceURL": "https://www.riccardomuti.com/2026/09/15/muti-a-villa-verdi-romantico-omaggio-al-mito/",
+  "sourceReview": {
+    "sourceUrls": [
+      "https://www.riccardomuti.com/biografia/",
+      "https://www.riccardomuti.com/2026/09/15/muti-a-villa-verdi-romantico-omaggio-al-mito/",
+      "https://www.riccardomuti.com/2026/06/19/riccardo-muti-nominato-direttore-emerito-dellorchestre-national-de-france/",
+      "https://en.wikipedia.org/wiki/Riccardo_Muti"
+    ],
+    "access": "Official Italian biography, September concert review and June appointment report HTTP 200 bodies fetched and read; relevant cached Wikipedia identity and chronology read. Guessed CSO and Asturias URLs returned 404 and are not relied on.",
+    "scope": "Read Italian biography updated September 2026, including training, institutions, Cherubini and Opera Academy; read full relevant September performance report and June emeritus-title report. The concert report has an isolated “206” heading typo, but its footer and original byline both explicitly say September 2026; only month precision is used. June 18 event distinguished from June 19 posting. Photo below is the independent photographer’s Commons work, not copyright-reserved RMMUSIC website images.",
+    "limits": "Public bodies and relevant passages reviewed by AI. No claim to private records, exhaustive news coverage, human review or watching linked audiovisual contents."
+  },
+  "portraitReview": {
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Riccardo_Muti.jpg",
+    "sha256": "599d8578248b48bc6175214fa82abb9c4ee53ff89a42889f18a9540e99c661de",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+    "author": "Andreas Praefcke",
+    "caption": "Riccardo Muti after an opera performance at the Salzburg Whitsun Festival, May 2008.",
+    "identityBasis": "Named original source caption matched to the public career identity and the actually viewed color photograph.",
+    "color": "color-preserved",
+    "visualReview": "Actually viewed the color stage photograph in final contact-2.jpg; named conductor stands taking applause. CSS crop proposed around his head and upper body, with original bytes and color retained.",
+    "sourceLicenseReview": "Read actual Commons file body: Andreas Praefcke identifies this as his own work, explicitly offers CC BY 3.0 and allows selection of that license. Attribution supplied. No use of copyrighted contemporary RMMUSIC press photos."
+  },
+  "translationReview": {
+    "kind": "ai",
+    "scope": "Chinese original and all complete English, French, Arabic, German, Japanese, Spanish and Korean fields composed and actually semantically reviewed, including names, roles, country labels, tags, facts, highlights, timeline titles/text, influence rationale and fixed coverage/field labels. Shared dates, citations and original rating retained. Writer serializes supplied text only.",
+    "humanReview": false,
+    "nativeLanguageReview": "not-certified"
+  },
+  "influenceReview": "New-person editorial assessment dated 2026-12-12; exact root-assigned influence object and primary domain preserved. Provisional assessment concerns public influence, not moral merit.",
+  "coverageEnd": "2026-09"
+}

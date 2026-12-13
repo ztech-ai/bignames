@@ -40,6 +40,23 @@ test('plan excludes complete profiles, ranks influence and supports multiple dom
   await assert.rejects(createPlan(root, { domain: '../../data' }), /Unknown domain/);
 });
 
+test('active archive planning and historical research briefs keep separate collection scopes', async t => {
+  const {root}=await fixture(t);
+  await writeFile(path.join(root,'data/collections/global-plan.json'),json({id:'global-plan',kind:'archive-plan',cutoffDate:'2026-11-30',people:[candidate('new-global-person',4)]}));
+  await writeFile(path.join(root,'data/collections/active.json'),json({collection:'global-plan'}));
+  const active=await createPlan(root);
+  assert.equal(active.collection,'global-plan');
+  assert.deepEqual(active.people.map(p=>p.id),['new-global-person']);
+  const original=await createPlan(root,{collectionId:'contemporary-1000'});
+  assert.equal(original.collection,'contemporary-1000');
+  assert.equal(original.counts.selectedCandidates,4);
+  const brief=await createBrief(root,'test-person');
+  assert.equal(brief.cutoffDate,'2026-11-13');
+  assert.match(brief.originalFiles[0].path,/contemporary-1000/);
+  await assert.rejects(createBrief(root,'new-global-person'),/not in research collection/);
+  await assert.rejects(createBrief(root,'new-global-person',{collectionId:'global-plan'}),/ENOENT/);
+});
+
 test('chronology sampling retains endpoints and spans the full life; source arrays stay unchanged', () => {
   const events = Array.from({ length: 101 }, (_, i) => ({ id: `event-${i}`, date: `${1900 + i}` }));
   const before = structuredClone(events);

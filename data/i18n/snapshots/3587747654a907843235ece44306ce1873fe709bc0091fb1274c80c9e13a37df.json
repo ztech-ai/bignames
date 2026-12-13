@@ -1,0 +1,254 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "3587747654a907843235ece44306ce1873fe709bc0091fb1274c80c9e13a37df",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "joseph-sifakis",
+    "name": "约瑟夫·西法基斯",
+    "enName": "Joseph Sifakis",
+    "aliases": [],
+    "birth": "1946",
+    "death": null,
+    "country": "法国、希腊",
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "tags": [
+      "形式化验证",
+      "可靠系统"
+    ],
+    "role": "计算机科学家 · 模型检测先驱",
+    "summary": "西法基斯从系统与协议验证出发，推动模型检测及可靠系统设计，并与Clarke、Emerson共同获得2007年图灵奖。他建立Verimag实验室，连接形式化方法与航空、工业控制等工程应用，后来研究基于组件的设计、自主驾驶和通信网络。其经历跨越CNRS、EPFL、欧洲研究网络及希腊科研政策机构。",
+    "coverageNote": "选录截至2026年11月30日的重要研究与机构阶段；明确共同贡献、预印本状态与研究范围，不把形式化验证写成对所有真实系统的安全保证。",
+    "influence": {
+      "stars": 4,
+      "scope": "field",
+      "rationale": "发展模型检测与可靠系统设计方法，推动复杂软硬件和安全关键系统的形式化验证，相关成果在多国计算研究和工程实践中具有基础性影响。",
+      "assessedAt": "2026-12-12",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "1969年取得雅典理工大学电气工程学位；1974年在格勒诺布尔完成计算机科学博士学位。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "双重国籍",
+        "value": "个人履历列明希腊与法国国籍，出生于克里特岛伊拉克利翁。",
+        "sourceIds": [
+          "s2"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "模型检测与工程验证",
+        "text": "与合作者发展自动检查系统模型的方法；相关成果与Clarke、Emerson的独立研究共同获得图灵奖认可。",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s10"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "从验证走向系统设计",
+        "text": "通过Verimag、BIP及自主系统研究，把组件组合、设计约束和测试连接到可靠性问题。",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s4",
+          "s8"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2025-03-24",
+        "title": "团队修订自主驾驶评测预印本",
+        "text": "与Changwen Li、Rongjie Yan、Jian Zhang比较CCTest与Carla Leaderboard结果，讨论测试准则造成的差异。",
+        "sourceIds": [
+          "s8"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2022-05",
+        "title": "出版Understanding and Changing the World",
+        "text": "从信息、知识与智能关系讨论自主系统及计算科学；电子版和精装版均于5月发行。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2014-02",
+        "title": "主持希腊国家科研技术委员会",
+        "text": "任主席至2016年，参与国家科研政策工作。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2011-10",
+        "title": "加入EPFL并领导系统设计实验室",
+        "text": "担任教授和Rigorous System Design Laboratory负责人，此阶段持续至2016年。",
+        "sourceIds": [
+          "s2",
+          "s6"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2008",
+        "title": "担任INRIA—Schneider产业讲席",
+        "text": "以产业讲席连接研究与工程系统设计，任期持续至2011年。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2007",
+        "title": "共同获得图灵奖",
+        "text": "与Edmund M. Clarke、E. Allen Emerson因模型检测的理论与应用贡献共同获奖。",
+        "sourceIds": [
+          "s1",
+          "s6",
+          "s10"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2006-09",
+        "title": "合著BIP实时系统建模论文",
+        "text": "与Ananda Basu、Marius Bozga介绍异构实时系统的BIP建模框架。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2004",
+        "title": "领导ARTIST欧洲研究网络",
+        "text": "担任嵌入式系统设计卓越网络科学负责人，相关工作持续至2012年。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "1993",
+        "title": "建立Verimag实验室",
+        "text": "组织形式化方法与工业合作，推动与航空和工业控制相关的语言、工具及系统研究。",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s3",
+          "s6"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "1990",
+        "title": "共同建立CAV会议系列",
+        "text": "在1989年格勒诺布尔工作坊基础上，与Clarke、Robert Kurshan、Amir Pnueli共同组织计算机辅助验证会议。",
+        "sourceIds": [
+          "s9"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "1982",
+        "title": "以CESAR推进模型检测",
+        "text": "与Jean-Pierre Queille合作，将算法验证思想落实为并发系统的规范与检查工具。",
+        "sourceIds": [
+          "s3",
+          "s10"
+        ]
+      },
+      {
+        "id": "t12",
+        "date": "1979-07",
+        "title": "完成异步系统控制的国家博士研究",
+        "text": "在格勒诺布尔答辩，研究系统性质与静态分析，为后续算法验证工作奠定基础。",
+        "sourceIds": [
+          "s3"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Joseph Sifakis — Short Bio",
+        "publisher": "Joseph Sifakis",
+        "url": "https://sifakis.net/short-bio/"
+      },
+      {
+        "id": "s2",
+        "title": "Curriculum Vitae",
+        "publisher": "Joseph Sifakis",
+        "url": "https://sifakis.net/curriculum-vitae/"
+      },
+      {
+        "id": "s3",
+        "title": "Short Autobiography",
+        "publisher": "Joseph Sifakis",
+        "url": "https://sifakis.net/short-autobiography/"
+      },
+      {
+        "id": "s4",
+        "title": "Joseph Sifakis — selected publications",
+        "publisher": "Verimag / CNRS",
+        "url": "https://www-verimag.imag.fr/~sifakis/"
+      },
+      {
+        "id": "s6",
+        "title": "EPFL appoints new professors",
+        "publisher": "EPFL",
+        "url": "https://actu.epfl.ch/news/epfl-appoints-new-professors-3/"
+      },
+      {
+        "id": "s7",
+        "title": "Understanding and Changing the World",
+        "publisher": "Springer",
+        "url": "https://link.springer.com/book/10.1007/978-981-19-1932-9"
+      },
+      {
+        "id": "s8",
+        "title": "A Comprehensive Evaluation of Four End-to-End AI Autopilots Using CCTest and the Carla Leaderboard",
+        "publisher": "Changwen Li, Joseph Sifakis, Rongjie Yan, Jian Zhang — arXiv",
+        "url": "https://arxiv.org/abs/2501.12090"
+      },
+      {
+        "id": "s9",
+        "title": "About the International Conference on Computer-Aided Verification",
+        "publisher": "CAV organizers",
+        "url": "https://i-cav.org/"
+      },
+      {
+        "id": "s10",
+        "title": "Joseph Sifakis",
+        "publisher": "Wikipedia — CESAR and shared award cross-check",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Sifakis"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

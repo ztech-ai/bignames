@@ -1,0 +1,63 @@
+{
+  "id": "michel-houellebecq",
+  "reviewer": {
+    "kind": "ai",
+    "name": "OpenAI Codex"
+  },
+  "reviewedAt": "2026-12-12",
+  "cutoffDate": "2026-11-30",
+  "publicationReady": true,
+  "identityReview": "Michel Houellebecq; named portrait caption compared with public biographical identity and career.",
+  "lifeStatusEvidence": {
+    "url": "https://dublinliteraryaward.ie/the-library/books/atomised/",
+    "evidence": "Current institutional author biography explicitly states he lives in France; November 2026 Guardian reporting also discusses him as a current living author under investigation.",
+    "access": "Full institutional author/book body and full Guardian report read."
+  },
+  "sourceReview": {
+    "sources": [
+      {
+        "url": "https://www.britannica.com/biography/Michel-Houellebecq",
+        "access": "Relevant public biography and career passages read; not a claim to have reviewed every linked work."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Michel_Houellebecq",
+        "access": "Relevant public biography and career passages read; not a claim to have reviewed every linked work."
+      },
+      {
+        "url": "https://dublinliteraryaward.ie/the-library/books/atomised/",
+        "access": "Relevant public biography and career passages read; not a claim to have reviewed every linked work."
+      },
+      {
+        "url": "https://www.theguardian.com/film/2026/nov/20/gerard-depardieu-michel-houellebecq-investigated-allegations",
+        "access": "Relevant public biography and career passages read; not a claim to have reviewed every linked work."
+      }
+    ],
+    "limits": "Britannica editorial body read separately from AI Q&A, which is not used. Birth-year discrepancy explicitly retained. Guardian 20 November report describes allegations/investigation, not a conviction; lack of publisher response is accurately stated, not invented denial. Depardieu’s separate conviction is not attributed to Houellebecq. December 2026 publication suspension excluded as after cutoff. Flammarion request-rejected body and France24 403 not claimed read. Conflicting birth years 1956 and 1958 also retained structurally through birthYears; registered date described in all eight bodies does not override the conflict."
+  },
+  "portraitReview": {
+    "visualReview": "Actually viewed complete 500×666 color photo: named bespectacled man in gray jacket and blue shirt, onstage microphone, purple background; face clear. Existing crop and thumbnail bytes retained.",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Michel_Houellebecq_no_Fronteiras_do_Pensamento_Porto_Alegre_2016_(3x4_cropped).jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "author": "Fronteiras do Pensamento | Luiz Munhoz; crop Wabbuh",
+    "identityBasis": "Named caption and biographical identity compared.",
+    "color": "color-preserved",
+    "sourceLicenseReview": {
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Michel_Houellebecq_no_Fronteiras_do_Pensamento_Porto_Alegre_2016_(3x4_cropped).jpg",
+        "https://commons.wikimedia.org/wiki/File:Michel_Houellebecq_no_Fronteiras_do_Pensamento_Porto_Alegre_2016_(30895029365).jpg",
+        "https://www.flickr.com/photos/fronteirasweb/30895029365/"
+      ],
+      "evidence": "Full crop/parent captions and licenses read. Current original Flickr named 7 November 2016 caption credits Luiz Munhoz; JSON-LD explicitly CC BY-SA 2.0, consistent with public 3 February 2017 review.",
+      "limits": "Organization and actual photographer both credited; no local image edits."
+    },
+    "sha256": "e3553ef0d513370d7bee90ea15b81c21ace4396a9abfd796d21510d825772bfe"
+  },
+  "translationReview": {
+    "kind": "ai",
+    "scope": "Chinese and all seven foreign display fields composed and compared field by field, including all 13 events, countries, labels, awards, contributions and influence rationale. Final review retains conflicting birth years consistently in structured data and the displayed birth fact.",
+    "humanReview": false,
+    "nativeLanguageReview": "not-certified"
+  },
+  "influenceReview": "Exact assigned influence object and primary domain retained; no rating inflation.",
+  "coverageEnd": "2026-11"
+}

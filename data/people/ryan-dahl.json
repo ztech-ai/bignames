@@ -1,0 +1,225 @@
+{
+  "id": "ryan-dahl",
+  "name": "瑞安·达尔",
+  "enName": "Ryan Dahl",
+  "aliases": [],
+  "birth": "1981",
+  "death": null,
+  "country": "美国",
+  "domains": [
+    "technology"
+  ],
+  "eras": [
+    "contemporary"
+  ],
+  "regions": [
+    "north-america"
+  ],
+  "tags": [
+    "JavaScript",
+    "运行环境"
+  ],
+  "role": "软件工程师 · Node.js与Deno创建者",
+  "summary": "达尔创建Node.js，把JavaScript用于浏览器之外的服务器与开发工具。交出日常维护后，他研究机器学习，并以Deno重新探索安全权限、TypeScript和标准化工具链。团队进一步推出部署服务及JSR模块仓库。2026年他宣布Deno团队加入Cloudflare，并公布独立运行环境与托管服务逐步收尾的计划。",
+  "coverageNote": "选录截至2026年11月30日的重要技术和机构阶段；区分测试版与正式版、法律请求与裁决，以及2026年宣布的未来收尾计划。",
+  "influence": {
+    "stars": 3,
+    "scope": "field",
+    "rationale": "创建Node.js与Deno，推动JavaScript在服务器端和现代应用开发中的应用。",
+    "assessedAt": "2026-11-13",
+    "methodVersion": "1.0",
+    "reviewStatus": "provisional"
+  },
+  "facts": [
+    {
+      "id": "f1",
+      "label": "教育经历",
+      "value": "曾在加州大学圣迭戈分校及罗切斯特大学学习数学；不以取得博士学位表述。",
+      "sourceIds": [
+        "s9"
+      ]
+    },
+    {
+      "id": "f2",
+      "label": "合作开发",
+      "value": "Deno 1.0公告与Bert Belder、Bartek Iwańczuk共同署名，产品并非一人独立完成。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h1",
+      "title": "扩展JavaScript的使用场景",
+      "text": "通过Node.js推动服务器端与命令行开发，再以Deno探索浏览器标准、权限控制和集成工具链。",
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s8"
+      ]
+    },
+    {
+      "id": "h2",
+      "title": "从运行环境到部署与模块分发",
+      "text": "带领团队发展Deno Deploy和JSR，把代码执行、托管与TypeScript模块共享联系起来。",
+      "sourceIds": [
+        "s4",
+        "s5",
+        "s1"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "date": "2026-10-09",
+      "title": "宣布Deno团队加入Cloudflare",
+      "text": "公布将开发重心转向共同平台，并计划日后停止独立运行环境开发和Deploy运营；JSR继续运营。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "t2",
+      "date": "2024-11-22",
+      "title": "Deno申请撤销JavaScript商标",
+      "text": "团队向美国专利商标局提交针对Oracle商标的请求；文章所述指控与请求不等于裁决结果。",
+      "sourceIds": [
+        "s6"
+      ]
+    },
+    {
+      "id": "t3",
+      "date": "2024-10-09",
+      "title": "团队发布Deno 2",
+      "text": "加强与Node.js、npm及现有项目的兼容，同时保留集成测试、格式化与类型检查工具。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "t4",
+      "date": "2024-03-01",
+      "title": "JSR进入公开测试",
+      "text": "与同事推出面向TypeScript及ES模块的仓库，支持Deno与基于npm的多种运行环境。",
+      "sourceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "t5",
+      "date": "2021-06-23",
+      "title": "发布Deno Deploy首个测试版",
+      "text": "介绍分布式JavaScript托管服务，以V8和云基础设施运行HTTPS服务。",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "t6",
+      "date": "2020-05-13",
+      "title": "团队发布Deno 1.0",
+      "text": "以Rust、V8和权限控制构建可在浏览器外执行JavaScript及TypeScript的运行环境。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "t7",
+      "date": "2018",
+      "title": "公开Deno项目",
+      "text": "在反思Node.js设计取舍后，提出新的JavaScript与TypeScript运行环境。",
+      "sourceIds": [
+        "s2",
+        "s9"
+      ]
+    },
+    {
+      "id": "t8",
+      "date": "2017-06-06",
+      "title": "回顾Google Brain研究驻留",
+      "text": "在为期一年的驻留结束后，介绍图像超分辨率等生成模型研究；未声称恢复出影像真实细节。",
+      "sourceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "t9",
+      "date": "2012-01-30",
+      "title": "交出Node.js日常领导工作",
+      "text": "由Isaac Schlueter接手；他当时仍在Joyent任职并转向研究，继续在旁提供建议。",
+      "sourceIds": [
+        "s8"
+      ]
+    },
+    {
+      "id": "t10",
+      "date": "2009",
+      "title": "创建Node.js",
+      "text": "利用V8与事件驱动I/O构建JavaScript运行环境，开启持续扩大的服务器端开发生态。",
+      "sourceIds": [
+        "s2",
+        "s8",
+        "s9"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Deno is joining Cloudflare",
+      "publisher": "Deno — Ryan Dahl",
+      "url": "https://deno.com/blog/cloudflare"
+    },
+    {
+      "id": "s2",
+      "title": "Deno 1.0",
+      "publisher": "Deno — Ryan Dahl, Bert Belder, Bartek Iwańczuk",
+      "url": "https://deno.com/blog/v1"
+    },
+    {
+      "id": "s3",
+      "title": "Announcing Deno 2",
+      "publisher": "Deno",
+      "url": "https://deno.com/blog/v2.0"
+    },
+    {
+      "id": "s4",
+      "title": "Introducing JSR — the JavaScript Registry",
+      "publisher": "Deno — Ryan Dahl, Luca Casonato, Kevin Whinnery",
+      "url": "https://deno.com/blog/jsr_open_beta"
+    },
+    {
+      "id": "s5",
+      "title": "Deno Deploy Beta 1",
+      "publisher": "Deno — Ryan Dahl",
+      "url": "https://deno.com/blog/deploy-beta1"
+    },
+    {
+      "id": "s6",
+      "title": "Deno v. Oracle: Canceling the JavaScript Trademark",
+      "publisher": "Deno — Ryan Dahl",
+      "url": "https://deno.com/blog/deno-v-oracle"
+    },
+    {
+      "id": "s7",
+      "title": "Google Brain Residency",
+      "publisher": "Ryan Dahl",
+      "url": "https://tinyclouds.org/residency/"
+    },
+    {
+      "id": "s8",
+      "title": "Node.js creator Ryan Dahl steps away from Node’s day-to-day",
+      "publisher": "VentureBeat — J. O’Dell",
+      "url": "https://venturebeat.com/dev/dahl-out-mike-drop"
+    },
+    {
+      "id": "s9",
+      "title": "Ryan Dahl",
+      "publisher": "Wikipedia — education and early chronology cross-check",
+      "url": "https://en.wikipedia.org/wiki/Ryan_Dahl"
+    }
+  ],
+  "verifiedAt": "2026-12-12"
+}

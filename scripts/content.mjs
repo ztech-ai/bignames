@@ -2,6 +2,7 @@ import { createHash, randomUUID } from 'node:crypto';
 import { mkdir, readFile, readdir, realpath, rename, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {loadCollection,DEFAULT_COLLECTION} from './collections.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -25,10 +26,10 @@ async function readJSON(file) {
 }
 
 /** Plan from the small roster and filename inventory, without loading all evidence. */
-export async function createPlan(root = ROOT, { maximum = 12, domain } = {}) {
+export async function createPlan(root = ROOT, { maximum = 12, domain, collectionId } = {}) {
   limit(maximum, 'limit');
   if (domain && !DOMAINS.includes(domain)) throw new Error(`Unknown domain: ${domain}`);
-  const { data: collection } = await readJSON(path.join(root, 'data/collections/contemporary-1000.json'));
+  const {id:scope,collection} = await loadCollection(root,{id:collectionId});
   const published = new Set((await readdir(path.join(root, 'data/people'))).filter(file => file.endsWith('.json')).map(file => file.slice(0, -5)));
   const complete = collection.people.filter(person => published.has(person.id));
   const remaining = collection.people.filter(person => !published.has(person.id));
@@ -37,7 +38,7 @@ export async function createPlan(root = ROOT, { maximum = 12, domain } = {}) {
     (a.priority ?? 999) - (b.priority ?? 999) ||
     DOMAINS.indexOf(a.domain) - DOMAINS.indexOf(b.domain) || a.id.localeCompare(b.id, 'en'));
   return {
-    kind: 'editorial-work-plan', cutoffDate: collection.cutoffDate,
+    kind: 'editorial-work-plan', collection:scope, cutoffDate: collection.cutoffDate,
     counts: { selectedCandidates: collection.people.length, completeProfilesInCollection: complete.length, remainingCandidates: remaining.length, matchingCandidates: selected.length, shown: Math.min(maximum, selected.length) },
     filter: { domain: domain ?? null, limit: maximum },
     ordering: 'influence stars descending, priority ascending, preferred domains, stable id',
@@ -75,12 +76,15 @@ export function sampleFacts(facts, maximum) {
   return result;
 }
 
-async function loadPerson(root, id) {
+async function loadPerson(root, id, collectionId=DEFAULT_COLLECTION) {
   requiredId(id);
-  const collectionFile = path.join(root, 'data/collections/contemporary-1000.json');
+  // Research briefs use their explicitly scoped raw evidence, not a fabricated
+  // draft for each member of the current archive plan.
+  const selected=await loadCollection(root,{id:collectionId});
+  const collectionFile = path.join(root,selected.path);
   const collection = await readJSON(collectionFile);
   const person = collection.data.people.find(candidate => candidate.id === id);
-  if (!person) throw new Error(`Person not in contemporary collection: ${id}`);
+  if (!person) throw new Error(`Person not in research collection ${selected.id}: ${id}`);
   const draftFile = path.join(root, 'data/research/drafts', `${id}.json`);
   const evidenceFile = path.join(root, 'data/research/evidence', `${id}.json`);
   const [draft, evidence, profiles] = await Promise.all([readJSON(draftFile), readJSON(evidenceFile), readdir(path.join(root, 'data/people'))]);
@@ -98,9 +102,9 @@ const localizedItem = (draft, group, id) => Object.fromEntries(['zh', 'en'].map(
 const dateSummary = date => Object.fromEntries(['property', 'date', 'precision', 'cutoffRelation', 'uncertain', 'uncertaintyBefore', 'uncertaintyAfter'].filter(key => date[key] !== undefined).map(key => [key, date[key]]));
 const boundedUrls = (values = [], maximum = 4) => ({ urls: [...new Set(values)].slice(0, maximum), omittedUrlCount: Math.max(0, new Set(values).size - maximum) });
 
-export async function createBrief(root = ROOT, id, { maxEvents = 12, maxFacts = 20 } = {}) {
+export async function createBrief(root = ROOT, id, { maxEvents = 12, maxFacts = 20, collectionId } = {}) {
   limit(maxEvents, 'max-events'); limit(maxFacts, 'max-facts');
-  const loaded = await loadPerson(root, id);
+  const loaded = await loadPerson(root, id, collectionId);
   const { person, draft: sourceDraft, evidence, completeProfileExists, cutoffDate, originalFiles } = loaded;
   const draft = sourceDraft.data;
   const facts = sampleFacts(draft.facts, maxFacts);
@@ -141,10 +145,10 @@ export async function createBrief(root = ROOT, id, { maxEvents = 12, maxFacts = 
   };
 }
 
-export async function createDetail(root = ROOT, id, { factId, eventId } = {}) {
+export async function createDetail(root = ROOT, id, { factId, eventId, collectionId } = {}) {
   if (Boolean(factId) === Boolean(eventId)) throw new Error('Choose exactly one --fact or --event');
   requiredId(factId ?? eventId, factId ? 'fact' : 'event');
-  const { draft: sourceDraft, evidence, originalFiles, cutoffDate } = await loadPerson(root, id);
+  const { draft: sourceDraft, evidence, originalFiles, cutoffDate } = await loadPerson(root, id, collectionId);
   const draft = sourceDraft.data;
   const event = eventId ? draft.timeline.find(item => item.id === eventId) : null;
   if (eventId && !event) throw new Error(`Unknown event: ${eventId}`);
@@ -191,10 +195,10 @@ export async function writePacket(root, file, packet) {
 export async function run(args, root = ROOT) {
   const [command, ...rest] = args;
   if (!command || command === '--help') {
-    console.log('Offline editorial tools; no AI calls or publication.\nplan [--limit 12] [--domain technology] [--json]\nbrief --person ID [--max-events 12] [--max-facts 20] [--out FILE.json]\ndetail --person ID (--fact FACT_ID | --event EVENT_ID)'); return;
+    console.log('Offline editorial tools; no AI calls or publication.\nplan [--collection ID] [--limit 12] [--domain technology] [--json]\nbrief --person ID [--collection ID] [--max-events 12] [--max-facts 20] [--out FILE.json]\ndetail --person ID [--collection ID] (--fact FACT_ID | --event EVENT_ID)\nPlan defaults to the active archive collection; raw research briefs/details default to contemporary-1000. No raw draft is invented for a newly researched biography.'); return;
   }
   if (!['plan', 'brief', 'detail'].includes(command)) throw new Error(`Unknown command: ${command}`);
-  const accepted = { plan: ['--limit', '--domain', '--json'], brief: ['--person', '--max-events', '--max-facts', '--out'], detail: ['--person', '--fact', '--event'] }[command];
+  const accepted = { plan: ['--collection','--limit', '--domain', '--json'], brief: ['--collection','--person', '--max-events', '--max-facts', '--out'], detail: ['--collection','--person', '--fact', '--event'] }[command];
   const options = {};
   for (let index = 0; index < rest.length; index++) {
     const key = rest[index];
@@ -203,16 +207,16 @@ export async function run(args, root = ROOT) {
     else { if (!rest[index + 1] || rest[index + 1].startsWith('--')) throw new Error(`Missing value for ${key}`); options[key] = rest[++index]; }
   }
   if (command === 'plan') {
-    const result = await createPlan(root, { maximum: options['--limit'] === undefined ? 12 : Number(options['--limit']), domain: options['--domain'] });
+    const result = await createPlan(root, { maximum: options['--limit'] === undefined ? 12 : Number(options['--limit']), domain: options['--domain'],collectionId:options['--collection'] });
     console.log(options['--json'] ? json(result).trimEnd() : `${result.counts.remainingCandidates} remaining / ${result.counts.selectedCandidates} selected candidates; showing ${result.counts.shown}.\n${result.people.map(person => `${person.domain}\t${person.name}\t${person.stars} stars\t${person.id}`).join('\n')}`);
     return result;
   }
   requiredId(options['--person']);
   if (command === 'detail') {
-    const result = await createDetail(root, options['--person'], { factId: options['--fact'], eventId: options['--event'] });
+    const result = await createDetail(root, options['--person'], { factId: options['--fact'], eventId: options['--event'],collectionId:options['--collection'] });
     console.log(json(result).trimEnd()); return result;
   }
-  const packet = await createBrief(root, options['--person'], { maxEvents: options['--max-events'] === undefined ? 12 : Number(options['--max-events']), maxFacts: options['--max-facts'] === undefined ? 20 : Number(options['--max-facts']) });
+  const packet = await createBrief(root, options['--person'], { maxEvents: options['--max-events'] === undefined ? 12 : Number(options['--max-events']), maxFacts: options['--max-facts'] === undefined ? 20 : Number(options['--max-facts']),collectionId:options['--collection'] });
   const output = options['--out'] ? path.resolve(options['--out']) : path.join(root, '.qa/packets', `${options['--person']}.json`);
   const result = await writePacket(root, output, packet);
   console.log(json({ ...result, facts: packet.coverage.facts.selected, omittedFacts: packet.coverage.facts.omitted, events: packet.coverage.events.selected, omittedEvents: packet.coverage.events.omitted, fullDraftBytes: packet.inputSize.researchDraft.bytes, measurement: 'UTF-8 bytes and Unicode code points, not AI tokens. Full evidence remains unchanged.' }).trimEnd());

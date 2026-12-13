@@ -15,6 +15,7 @@ await Promise.all(['scripts','data','public'].map(folder=>cp(new URL(folder,root
 const sample={id:'elon-musk',name:'埃隆·马斯克',enName:'Elon Musk',domain:'technology',domains:['technology','business'],regions:['africa','north-america'],subfield:'航天',inclusionReason:'用于测试的中文入选说明',inclusionReasonEn:'Selection reason for this test.',influence:{stars:5,scope:'global',reviewStatus:'provisional'}};
 const people=[sample,...Array.from({length:120},(_,i)=>({id:`research-person-${i}`,name:`测试人物${i}`,enName:`Test Person ${i}`,domain:i%2?'business':'technology',domains:[i%2?'business':'technology'],regions:[i%2?'europe':'asia'],inclusionReason:'测试资料，不能作为正式档案发布。',influence:{stars:i%5+1,scope:'field',reviewStatus:'provisional'}}))];
 await mkdir(path.join(fixture,'data/collections'),{recursive:true});
+await writeFile(path.join(fixture,'data/collections/active.json'),JSON.stringify({collection:'contemporary-1000'}));
 await writeFile(path.join(fixture,'data/collections/contemporary-1000.json'),JSON.stringify({id:'contemporary-1000',targetCount:1000,cutoffDate:'2026-11-13',people}));
 execFileSync(process.execPath,['scripts/build.mjs'],{cwd:fixture,stdio:'pipe'});
 const read=file=>readFile(path.join(fixture,'dist',file),'utf8');

@@ -236,8 +236,11 @@ test('candidate search combines with available filters while preserving profile 
     assert.equal(visibleCandidates(document).length, 1);
     input.value='';
     input.dispatchEvent(new window.Event('input',{bubbles:true}));
+    const collectedRows=[...document.querySelectorAll('[data-candidate][data-status="collected"]')];
     select(window,'candidate-status','collected');
-    assert.ok(visibleCandidates(document).length>0);
+    assert.deepEqual(visibleCandidates(document).map(row=>row.dataset.id),collectedRows.slice(0,campaign?50:Infinity).map(row=>row.dataset.id));
+    assert.ok(document.getElementById('candidate-count').textContent.includes(`${collectedRows.length} / ${total}`));
+    assert.equal(document.getElementById('candidate-empty').hidden,collectedRows.length>0);
     assert.ok(visibleCandidates(document).every(row=>row.dataset.status==='collected'&&!row.querySelector('a[href*="people/"]')));
   }
 });

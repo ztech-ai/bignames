@@ -9,6 +9,7 @@ import { createHash } from 'node:crypto';
 import { hasPortrait, validateImageMetadata } from './image-core.mjs';
 import { legacyExpectedBlobs } from './legacy-refresh.mjs';
 import { completedBatchCutoffs, assertProfileCutoff } from './editorial-cutoff.mjs';
+import { loadCollection, DEFAULT_COLLECTION } from './collections.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const readJson = async name => JSON.parse(await readFile(path.join(root,name),'utf8'));
@@ -32,7 +33,7 @@ for(const file of files) {
   ids.add(p.id);
   people.push(p);
   sourceStrings(p); // Translation keys require stable, unique IDs.
-  validateInfluence(p.influence,p.id);
+  validateInfluence(p.influence,p.id,{cutoff:new Date().toISOString().slice(0,10)});
   // Rating reasons use the same strict translation contract as biography prose.
   for(const key of ['name','enName','country','role','summary','coverageNote','verifiedAt']) assert.equal(typeof p[key],'string',`${p.id}: missing ${key}`);
   assert.match(p.verifiedAt,/^\d{4}-\d{2}-\d{2}$/);
@@ -114,6 +115,22 @@ try {
   if(error.code!=='ENOENT'||!error.path?.endsWith('data/collections/contemporary-1000.json'))throw error;
 }
 const baseUI=await readJson(`data/i18n/${sourceLocale}/ui.json`);
+const activeSelection=await loadCollection(root,{optional:true});
+if(activeSelection&&activeSelection.id!==DEFAULT_COLLECTION){
+  const active=activeSelection.collection;
+  assert.equal(active.targetCount,active.people.length,'Archive plan size differs from its target');
+  const batches=await Promise.all((await readdir(path.join(root,'data/collections'))).filter(f=>f.endsWith('.json')).map(f=>readJson(`data/collections/${f}`)));
+  const cutoffs=completedBatchCutoffs(active,batches);
+  for(const candidate of active.people){
+    assert(candidates.some(p=>p.id===candidate.id),`${candidate.id}: active member absent from roster`);
+    validateInfluence(candidate.influence,candidate.id,{required:!candidate.legacyProfile,minimum:3,cutoff:active.assessmentCutoffDate??active.cutoffDate});
+    const person=people.find(p=>p.id===candidate.id);if(!person)continue;
+    assert.deepEqual(person.influence,candidate.influence,`${candidate.id}: active collection rating drift`);
+    assert.equal(person.domains[0],candidate.domain,`${candidate.id}: active collection primary-domain drift`);
+    assertProfileCutoff(person,cutoffs.get(person.id));
+  }
+  console.log(`PASS: ${active.people.length} active archive-plan members; original research dates and prior profile baselines preserved.`);
+}
 for(const locale of enabledLocales) {
   validateUI(baseUI,await readJson(`data/i18n/${locale.id}/ui.json`),locale.id);
   if(locale.id!==sourceLocale) {

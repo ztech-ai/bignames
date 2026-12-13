@@ -1,17 +1,17 @@
 {
-  "cutoffDate": "2026-11-16",
+  "cutoffDate": "2026-11-30",
   "selectedNewCandidates": 1000,
   "evidenceCollected": 1000,
   "drafts": 1000,
   "draftLanguageViews": 8000,
-  "newCompleteProfiles": 776,
-  "totalCompleteProfiles": 800,
-  "pendingNewProfiles": 224,
+  "newCompleteProfiles": 885,
+  "totalCompleteProfiles": 1200,
+  "pendingNewProfiles": 115,
   "languages": 8,
-  "staticHtmlPages": 6440,
-  "timelineEvents": 6988,
-  "sourceRecords": 4550,
-  "livingCompleteProfiles": 788,
+  "staticHtmlPages": 9640,
+  "timelineEvents": 12338,
+  "sourceRecords": 6811,
+  "livingCompleteProfiles": 1188,
   "deceasedCompleteProfiles": 12,
   "byPrimaryDomain": {
     "technology": 217,
@@ -35,25 +35,59 @@
     "1000 source records do not independently confirm all candidates are living.",
     "Editorial writing and full translation review are AI-assisted, not certified by human or native-language editors.",
     "Amancio Ortega retains the previously user-approved name placeholder pending a verified licensed portrait.",
-    "Browser runtime initialization failed: the gaas-browser node_repl sandbox cannot be disabled; static and DOM checks do not establish visual appearance.",
-    "Latest batch: 200 Chinese/English dossiers and 1200 six-language variants have AI review records; programs check structure and versions, not human/native-language certification."
+    "Browser visual/print review: not performed for this batch; static, DOM and HTTP checks do not establish visual appearance.",
+    "Latest batch: 400 Chinese/English dossiers and 2400 six-language variants have AI review records; programs check structure and versions, not human/native-language certification."
   ],
   "deployment": "GitHub Pages via .github/workflows/pages.yml; publication authorized by user",
-  "portraitFiles": 799,
+  "portraitFiles": 1199,
   "approvedPortraitPlaceholders": 1,
-  "latestBatch": "influence-200-2026-11",
+  "latestBatch": "global-400-2026-12",
   "latestMaintenance": "legacy24-career-refresh",
-  "reviewedAt": "2026-11-16",
+  "reviewedAt": "2026-12-13",
   "completeByPrimaryDomain": {
-    "technology": 153,
-    "politics": 127,
-    "science": 46,
-    "business": 132,
-    "literature": 45,
-    "arts": 42,
-    "culture": 126,
-    "sports": 129
+    "technology": 208,
+    "politics": 182,
+    "science": 116,
+    "business": 174,
+    "literature": 80,
+    "arts": 80,
+    "culture": 191,
+    "sports": 169
   },
   "researchCollectionCutoffDate": "2026-11-13",
-  "latestBatchCutoffDate": "2026-11-16"
+  "latestBatchCutoffDate": "2026-11-30",
+  "activeCollection": {
+    "id": "global-1200-2026",
+    "kind": "archive-plan",
+    "target": 1200,
+    "selected": 1200,
+    "complete": 1200,
+    "pending": 0,
+    "cutoffDate": "2026-11-30",
+    "assessmentCutoffDate": "2026-12-12",
+    "byPrimaryDomain": {
+      "technology": 208,
+      "politics": 182,
+      "science": 116,
+      "business": 174,
+      "literature": 80,
+      "arts": 80,
+      "culture": 191,
+      "sports": 169
+    },
+    "influenceStars": {
+      "3": 230,
+      "4": 882,
+      "5": 64
+    },
+    "unratedLegacyProfiles": 24
+  },
+  "originalResearchCollection": {
+    "id": "contemporary-1000",
+    "selected": 1000,
+    "complete": 885,
+    "pending": 115,
+    "cutoffDate": "2026-11-13",
+    "note": "Original research evidence and draft counts above retain this historical scope; complete biographies may be reviewed in later named batches."
+  }
 }

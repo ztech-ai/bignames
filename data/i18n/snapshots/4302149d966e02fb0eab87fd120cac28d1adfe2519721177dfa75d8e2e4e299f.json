@@ -1,0 +1,238 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "4302149d966e02fb0eab87fd120cac28d1adfe2519721177dfa75d8e2e4e299f",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "ward-cunningham",
+    "name": "沃德·坎宁安",
+    "enName": "Ward Cunningham",
+    "aliases": [],
+    "birth": "1949",
+    "death": null,
+    "country": "美国",
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "tags": [
+      "Wiki",
+      "软件设计"
+    ],
+    "role": "程序员 · Wiki协作方式开创者",
+    "summary": "坎宁安创建最早的Wiki网站，使读者能直接协作编辑网页。他与肯特·贝克探索设计模式及CRC卡片，并以债务比喻讨论代码整理，参与签署敏捷宣言。其职业经历跨越Tektronix、Wyatt、Microsoft、Eclipse及多家创业企业；后来发展Federated Wiki，把页面分支与协作扩展到分布式网站。",
+    "coverageNote": "选录截至2026年11月30日的主要技术与机构履历；早期论文、历史任职和后续联邦式Wiki分别呈现，非实时动态档案。",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "发明Wiki协作方式并参与软件设计方法发展，影响开放知识建设和软件工程社区。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "获普渡大学跨学科工程学士及计算机科学硕士学位。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "合作方法",
+        "value": "与Kent Beck合著模式及CRC卡片论文；CRC指类、职责和协作者。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "可编辑的协作网络",
+        "text": "从WikiWikiWeb到Federated Wiki，探索参与式写作、页面复制和分布式知识协作。",
+        "sourceIds": [
+          "s4",
+          "s6",
+          "s7"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "软件设计与反馈",
+        "text": "通过模式、CRC卡片、技术债务比喻及敏捷实践，把设计理解与持续改进联系起来。",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s3",
+          "s5"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2024-04",
+        "title": "介绍Federated Wiki的新探索",
+        "text": "在MediaWiki用户与开发者会议作主题演讲，讨论挖掘联邦式Wiki近期更改记录。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2013-04",
+        "title": "加入New Relic",
+        "text": "离开CitizenGlobal，在应用性能监测企业担任程序员，继续软件与协作实践。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2011",
+        "title": "开发Smallest Federated Wiki",
+        "text": "把页面分支、复制及跨站协作用于Wiki，发展去中心化写作实验。",
+        "sourceIds": [
+          "s6",
+          "s7"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2011",
+        "title": "从AboutUs转至CitizenGlobal",
+        "text": "离开曾任首席技术官的AboutUs，加入众包视频创业公司担任首席技术官。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2005-10",
+        "title": "进入Eclipse基金会",
+        "text": "担任提交者社区发展负责人，任职持续至2007年，关注开放开发社区。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2003-12",
+        "title": "加入Microsoft模式与实践团队",
+        "text": "在Patterns & Practices团队工作至2005年，参与软件开发方法的行业交流。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2001-04-03",
+        "title": "合著The Wiki Way",
+        "text": "与Bo Leuf出版协作写作著作，介绍Wiki的部署、使用及开放参与方式。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2001-02",
+        "title": "共同签署敏捷宣言",
+        "text": "作为十七名签署者之一，参与提出重视协作、反馈与应对变化的软件开发价值。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "1995",
+        "title": "创建WikiWikiWeb",
+        "text": "建立允许访问者直接编辑和连接页面的网站，形成后来广泛采用的Wiki协作方式。",
+        "sourceIds": [
+          "s4",
+          "s7"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "1992-03-26",
+        "title": "以债务比喻讨论软件演进",
+        "text": "WyCash经验报告说明早期代码可加速交付，但需通过重写和整理偿还积累的负担。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "1989-10",
+        "title": "共同提出CRC卡片教学方法",
+        "text": "与Beck用类、职责和协作者卡片帮助学习者理解对象及其交互。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t12",
+        "date": "1987-09-17",
+        "title": "合著面向对象的模式论文",
+        "text": "以Tektronix署名，与Beck探索把Christopher Alexander的模式语言用于程序与界面。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Using Pattern Languages for Object-Oriented Programs",
+        "publisher": "Kent Beck / Ward Cunningham — C2 archive",
+        "url": "https://c2.com/doc/oopsla87.html"
+      },
+      {
+        "id": "s2",
+        "title": "A Laboratory for Teaching Object-Oriented Thinking",
+        "publisher": "Kent Beck / Ward Cunningham — OOPSLA 1989",
+        "url": "https://c2.com/doc/oopsla89/paper.html"
+      },
+      {
+        "id": "s3",
+        "title": "The WyCash Portfolio Management System",
+        "publisher": "Ward Cunningham — OOPSLA 1992 experience report",
+        "url": "https://c2.com/doc/oopsla92.html"
+      },
+      {
+        "id": "s4",
+        "title": "The Wiki Way",
+        "publisher": "Addison-Wesley Professional / InformIT",
+        "url": "https://www.informit.com/store/wiki-way-quick-collaboration-on-the-web-9780201714999"
+      },
+      {
+        "id": "s5",
+        "title": "Authors and history of the Agile Manifesto",
+        "publisher": "Agile Manifesto",
+        "url": "https://agilemanifesto.org/authors.html"
+      },
+      {
+        "id": "s6",
+        "title": "MediaWiki Users and Developers Conference Spring 2024",
+        "publisher": "MediaWiki conference organizers",
+        "url": "https://www.mediawiki.org/wiki/MediaWiki_Users_and_Developers_Conference_Spring_2024"
+      },
+      {
+        "id": "s7",
+        "title": "Ward Cunningham",
+        "publisher": "Wikipedia — institutional chronology and education cross-check",
+        "url": "https://en.wikipedia.org/wiki/Ward_Cunningham"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

@@ -13,7 +13,7 @@ export function validateImageMetadata(image, id) {
     return;
   }
   assert(['photo','painting','engraving'].includes(image?.kind),`${id}: invalid portrait kind`);
-  assert.match(image.src,/^assets\/portraits\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/);
+  assert.match(image.src,/^assets\/portraits\/[a-z0-9-]+\.(jpg|jpeg|png|webp|gif)$/);
   assert(image.credit&&image.alt&&image.license&&safeUrl(image.sourceUrl)&&safeUrl(image.licenseUrl),`${id}: incomplete image provenance`);
   if(Object.hasOwn(image,'creditUrl'))assert(typeof image.creditUrl==='string'&&safeUrl(image.creditUrl),`${id}: invalid image credit URL`);
   if(image.licenseText)assert.match(image.licenseText,/^assets\/licenses\/[a-zA-Z0-9.-]+\.txt$/,`${id}: unsafe bundled license path`);

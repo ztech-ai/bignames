@@ -1,0 +1,248 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "d6e346f86addb72fcfaab69647cf49168760913cf5d9d4f176e565c3f4ae6a6f",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "jim-keller",
+    "name": "吉姆·凯勒",
+    "enName": "Jim Keller",
+    "aliases": [
+      "James B. Keller"
+    ],
+    "birth": null,
+    "birthUnknown": true,
+    "death": null,
+    "country": "美国",
+    "domains": [
+      "technology",
+      "business"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "tags": [
+      "处理器架构",
+      "AI计算硬件"
+    ],
+    "role": "微处理器工程师 · Tenstorrent首席执行官",
+    "summary": "凯勒在DEC、AMD、SiByte、P.A. Semi、苹果、特斯拉和英特尔等企业参与处理器与系统设计，其经历涵盖通用计算、移动芯片及车载硬件。他参与AMD K8、x86-64及后来的Zen架构工作，2023年转任Tenstorrent CEO。相关芯片均由大型团队完成；他的职业影响来自跨企业架构领导和研发组织经验。",
+    "coverageNote": "选录截至2026年11月30日的重要工程与任职阶段；区分个人架构职责、团队芯片成果及公司未来计划。",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "参与多代高性能处理器设计，推动跨企业芯片架构与计算平台的技术演进。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "1980年获宾夕法尼亚州立大学电气工程学士。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "架构工作",
+        "value": "参与AMD K8、x86-64及HyperTransport等设计，也在移动处理器和车载芯片项目任职。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "跨代处理器设计",
+        "text": "在DEC、AMD和苹果等团队参与多代处理器，连接通用计算与移动系统的设计实践。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "AI与RISC-V团队领导",
+        "text": "在Tenstorrent从CTO转任CEO，参与AI计算系统和RISC-V处理器业务发展。",
+        "sourceIds": [
+          "s2",
+          "s3",
+          "s4"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2026-11-16",
+        "title": "公司扩展自主管理AI合作",
+        "text": "Tenstorrent宣布与ConfidentialMind合作，将软件平台和Galaxy硬件结合，面向自有基础设施部署。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2023-01",
+        "title": "出任Tenstorrent首席执行官",
+        "text": "与原CEO Ljubisa Bajic交换CEO和CTO职责，扩大经营领导范围。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2023",
+        "title": "共同创办Atomic Semi",
+        "text": "与Sam Zeloof发起小型半导体制造设备企业，探索降低制造设备成本。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2021-01",
+        "title": "加入Tenstorrent担任CTO",
+        "text": "加入AI芯片公司，领导技术方向及后续RISC-V处理器团队建设。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2020-06",
+        "title": "离开英特尔",
+        "text": "结束英特尔高级管理职务，公开说明离职出于个人原因。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2018-04",
+        "title": "加入英特尔",
+        "text": "担任高级副总裁，在硅工程组织负责芯片研发与工程领导工作。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2016-01",
+        "title": "转入特斯拉硬件团队",
+        "text": "担任Autopilot硬件工程副总裁，参与公司车载计算平台建设。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2012-08",
+        "title": "重返AMD",
+        "text": "领导Zen及K12等新处理器架构开发，至2015年离职。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "2008",
+        "title": "加入苹果",
+        "text": "在P.A. Semi团队随后被苹果收购的背景下，参与A4和A5等移动芯片设计。",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "2004",
+        "title": "进入P.A. Semi",
+        "text": "担任工程副总裁及首席架构师，开发低功耗处理器技术。",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "1999",
+        "title": "加入SiByte",
+        "text": "参与MIPS网络处理器设计；2000年公司被Broadcom收购后继续担任首席架构师。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "id": "t12",
+        "date": "1998",
+        "title": "首次加入AMD",
+        "text": "参与K7，并担任K8架构领导者，涉及x86-64及多处理器互连设计。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "t13",
+        "date": "1982",
+        "title": "加入DEC",
+        "text": "在长期任职中参与VAX及Alpha系列处理器，积累高性能计算架构经验。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "t14",
+        "date": "1980",
+        "title": "完成电气工程学位",
+        "text": "毕业于Penn State，早期在Harris从事微处理器板卡工作，后进入DEC。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Jim Keller — engineering career",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jim_Keller_(engineer)"
+      },
+      {
+        "id": "s2",
+        "title": "Tenstorrent team — Jim Keller",
+        "publisher": "Tenstorrent",
+        "url": "https://tenstorrent.com/vision"
+      },
+      {
+        "id": "s3",
+        "title": "Jim Keller Steps Into CEO Role at Tenstorrent",
+        "publisher": "EE Times / Sally Ward-Foxton",
+        "url": "https://www.eetimes.com/jim-keller-steps-into-ceo-role-at-tenstorrent/"
+      },
+      {
+        "id": "s4",
+        "title": "Tenstorrent and ConfidentialMind Partner to Deliver Sovereign AI on Open Hardware",
+        "publisher": "Tenstorrent",
+        "url": "https://tenstorrent.com/newsroom/tenstorrent-and-confidentialmind-partner-to-deliver-sovereign-ai-on-open-hardware"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

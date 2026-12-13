@@ -1,0 +1,250 @@
+{
+  "id": "radia-perlman",
+  "name": "拉迪娅·珀尔曼",
+  "enName": "Radia Perlman",
+  "aliases": [],
+  "birth": "1951",
+  "death": null,
+  "country": "美国",
+  "domains": [
+    "technology"
+  ],
+  "eras": [
+    "contemporary"
+  ],
+  "regions": [
+    "north-america"
+  ],
+  "tags": [
+    "网络协议",
+    "网络安全"
+  ],
+  "role": "网络工程师 · Dell Technologies Fellow",
+  "summary": "珀尔曼设计生成树算法，使带冗余链路的以太网能够避免转发环路，并参与发展路由、TRILL和网络安全方法。她的经历从MIT儿童编程研究延伸至BBN、DEC、Novell、Sun及Intel，后来任Dell Technologies Fellow。通过协议、教材与研究，她把复杂网络的可靠性、可管理性及安全问题带入工程与教学。",
+  "coverageNote": "选录截至2026年11月30日的重要研究与机构阶段；区分算法研究、论文发表、标准文件与实际部署，并明确合著贡献。",
+  "influence": {
+    "stars": 4,
+    "scope": "field",
+    "rationale": "设计生成树协议并发展网络路由与可靠通信方法，为大规模以太网互联提供基础，对全球网络设备和网络工程实践具有长期影响。",
+    "assessedAt": "2026-12-12",
+    "methodVersion": "1.0",
+    "reviewStatus": "provisional"
+  },
+  "facts": [
+    {
+      "id": "f1",
+      "label": "教育",
+      "value": "MIT数学学士与硕士分别于1973、1976年取得，1988年获计算机科学博士。",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s8"
+      ]
+    },
+    {
+      "id": "f2",
+      "label": "协议合作",
+      "value": "2011年TRILL基础规范与Donald Eastlake、Dinesh Dutt、Silvano Gai、Anup Ghanwani共同署名。",
+      "sourceIds": [
+        "s4"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h1",
+      "title": "无环互联与路由",
+      "text": "生成树允许网桥从冗余连接中计算无环拓扑；后续TRILL研究探索链路状态与多路径转发。",
+      "sourceIds": [
+        "s2",
+        "s4",
+        "s7"
+      ]
+    },
+    {
+      "id": "h2",
+      "title": "可靠性、安全与教学",
+      "text": "研究恶意故障、密钥及安全协议，并以Interconnections和合著Network Security传播网络原理。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "date": "2022-09-16",
+      "title": "合著Network Security第三版",
+      "text": "与Charlie Kaufman、Mike Speciner、Ray Perlner共同更新密码、认证及安全通信教材。",
+      "sourceIds": [
+        "s6"
+      ]
+    },
+    {
+      "id": "t2",
+      "date": "2019",
+      "title": "当选美国国家工程院院士",
+      "text": "因互联网路由和桥接协议方面的贡献获选。",
+      "sourceIds": [
+        "s1",
+        "s8"
+      ]
+    },
+    {
+      "id": "t3",
+      "date": "2016",
+      "title": "进入国家发明家名人堂",
+      "text": "网络路由、桥接及相关工程成果获得表彰。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "t4",
+      "date": "2014",
+      "title": "进入互联网名人堂",
+      "text": "以先驱类别入选，认可路由、生成树、TRILL及网络安全工作。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "t5",
+      "date": "2011-07",
+      "title": "共同发布TRILL基础规范",
+      "text": "以Intel Labs署名，与IETF同事制定路由桥规范，支持单播和组播的多路径转发。",
+      "sourceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "t6",
+      "date": "1999-09-14",
+      "title": "出版Interconnections第二版",
+      "text": "系统解释网桥、路由器、交换机与网络互联协议；出版社版权年份为2000年。",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "t7",
+      "date": "1997",
+      "title": "加入Sun Microsystems",
+      "text": "从Novell转入Sun，研究网络与安全协议，并继续发展TRILL等设计。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "t8",
+      "date": "1993",
+      "title": "加入Novell",
+      "text": "结束在DEC的阶段，继续从事网络协议研究与工程。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "t9",
+      "date": "1988",
+      "title": "完成网络可靠性博士研究",
+      "text": "在MIT研究存在恶意网络故障时的路由问题，为安全与容错研究奠定基础。",
+      "sourceIds": [
+        "s3",
+        "s8"
+      ]
+    },
+    {
+      "id": "t10",
+      "date": "1985-09",
+      "title": "发表分布式生成树论文",
+      "text": "提出网桥通过分布式计算选择无环连接子集的算法与协议。",
+      "sourceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "t11",
+      "date": "1980",
+      "title": "加入DEC设计网络路由",
+      "text": "参与DECnet等协议，随后发展生成树及稳健的链路状态方法。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "t12",
+      "date": "1976",
+      "title": "取得数学硕士并走向网络工程",
+      "text": "在MIT完成硕士后加入BBN，开始设计网络设备协议。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "t13",
+      "date": "1971",
+      "title": "在MIT Logo实验室工作",
+      "text": "担任兼职程序员，后来开发面向学龄前儿童的TORTIS，探索实体输入与编程教学。",
+      "sourceIds": [
+        "s1",
+        "s8"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Radia Perlman — National Inventors Hall of Fame",
+      "publisher": "National Inventors Hall of Fame",
+      "url": "https://www.invent.org/inductees/radia-perlman"
+    },
+    {
+      "id": "s2",
+      "title": "Radia Perlman — 2014 Inductee",
+      "publisher": "Internet Hall of Fame",
+      "url": "https://www.internethalloffame.org/inductee/radia-perlman/"
+    },
+    {
+      "id": "s3",
+      "title": "Radia Perlman",
+      "publisher": "MIT Lemelson",
+      "url": "https://lemelson.mit.edu/resources/radia-perlman"
+    },
+    {
+      "id": "s4",
+      "title": "RFC 6325: Routing Bridges (RBridges), Base Protocol Specification",
+      "publisher": "IETF / RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc6325.html"
+    },
+    {
+      "id": "s5",
+      "title": "Interconnections, 2nd Edition",
+      "publisher": "Addison-Wesley Professional / InformIT",
+      "url": "https://www.informit.com/store/interconnections-bridges-routers-switches-and-internetworking-9780201634488"
+    },
+    {
+      "id": "s6",
+      "title": "Network Security, 3rd Edition",
+      "publisher": "Addison-Wesley Professional / InformIT",
+      "url": "https://www.informit.com/store/network-security-private-communication-in-a-public-world-9780136643609"
+    },
+    {
+      "id": "s7",
+      "title": "An algorithm for distributed computation of a spanningtree in an extended LAN",
+      "publisher": "Radia Perlman — ACM / Crossref abstract",
+      "url": "https://doi.org/10.1145/318951.319004"
+    },
+    {
+      "id": "s8",
+      "title": "Radia Perlman",
+      "publisher": "Wikipedia — education, early work and NAE election cross-check",
+      "url": "https://en.wikipedia.org/wiki/Radia_Perlman"
+    }
+  ],
+  "verifiedAt": "2026-12-12"
+}

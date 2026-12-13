@@ -48,6 +48,12 @@ highlights 2—3项；timeline 至少6项（理想8—10），倒序，包括早
 
 当代新增档案的 `influence` 包含 `stars`（1—5）、`scope`（`global` / `field` / `regional`）、中文 `rationale`、`assessedAt`、`methodVersion`、`reviewStatus`。评级衡量影响范围，不是道德评价；原有档案允许暂未评级。完整档案与候选名单的星级、范围、中文理由应一致。各语言理由存于译文 `strings["influence.rationale"]`，不在基础数据重复保存外语理由。评级标准见 `data/collections/influence-method.json`。
 
+当前收录计划由`data/collections/active.json`的`collection`标识指定；缺失时向后兼容`contemporary-1000`，显式配置的名单缺失或非法则报错。`archive-plan`类型的全球计划可以包含历史快照与新选题，不能冒充全部完成研究的新名单。历史条目的`sourceSnapshot`和`baselineCutoffDate`保护原基础版本与事实截止；新评级的`assessedAt`可晚于传记事实截止，须按实际评估日记录，并受计划的`assessmentCutoffDate`校验。新选题的`countryAssociations`是非排他的国家/地区活动关联，不是国籍字段；地区筛选仍使用六地区稳定ID。
+
+完成批次通过`sourceCollection`确定选题母名单；可选`sourceCollections`只将新事实截止授权给这些历史名单中被本批明确点名的人。批次未完成不得延长截止，也不得将旧档案统一重标为新日期。本批至少8条有来源的年表，按重要履历需要可更多，不能将最低数量当作完整性标准。
+
+跨实际日期完成的批次可显式填写`reviewWindow: {"from":"YYYY-MM-DD","through":"YYYY-MM-DD"}`，`through`必须等于批次`reviewedAt`，全范围不得早于事实截止或晚于实际今天。人物、采编审计和照片保留各自相符的真实核对日，逐人落在该范围中；不因统一交付而把所有人物改成最后一天，也不为通过检查回填旧日。没有窗口的历史批次仍按原单日规则验证。
+
 多语言：`facts`、`highlights`、`timeline` 的每个条目必须有稳定且组内唯一的 `id`。修改内容或调整顺序时保留原 ID；新增条目使用新 ID。人物译文位于 `data/i18n/<语言>/people/<slug>.json`，只翻译展示文字，日期、来源、分类 ID、图片和 `death` 均复用基础数据。详见 `docs/TRANSLATION-CONTRACT.md`。
 
 ## 缺失肖像的明确例外

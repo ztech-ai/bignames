@@ -1,0 +1,244 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "bfac2044c5532ce901153c33b3254f411104c7c8d391bc693ef2663e678bf2aa",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "limor-fried",
+    "name": "莉摩·弗里德",
+    "enName": "Limor Fried",
+    "aliases": [
+      "Ladyada",
+      "Lady Ada"
+    ],
+    "birth": null,
+    "birthUnknown": true,
+    "death": null,
+    "country": "美国",
+    "domains": [
+      "technology",
+      "business"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "tags": [
+      "开源硬件",
+      "电子工程教育"
+    ],
+    "role": "电子工程师 · Adafruit创办人",
+    "summary": "弗里德在MIT求学时把电子制作与开放设计结合，创办Adafruit，提供元件、套件、开发板和学习资料。她与团队通过Feather、CircuitPython及公开节目推动个人电子实验，也在纽约建立制造业务。其工作把商业经营与共享文档、工程教育联系起来，并参与安全报告和开放技术责任的公共讨论。",
+    "coverageNote": "选录截至2026年11月30日的重要教育、产品与公共活动；团队成果和作者对未决争议的陈述分别标明。",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "创办Adafruit并推广开源硬件，推动电子工程教育、创客文化和个人制造实践。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "2003年获MIT电气工程与计算机科学学士，2005年获该领域工程硕士。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "公开署名",
+        "value": "以Ladyada为网名，致意Ada Lovelace；用于工程分享和公开节目。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "开放设计与制作",
+        "text": "把电子套件、设计资料和教程结合，鼓励使用者理解、修改并制作自己的设备。",
+        "sourceIds": [
+          "s2",
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "教育与制造",
+        "text": "与团队发展Feather开发板、CircuitPython及学习平台，并以纽约制造支持教学与创客实践。",
+        "sourceIds": [
+          "s2",
+          "s5"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2026-11-08",
+        "title": "就Flux争议发表联署文章",
+        "text": "与Phillip Torrone署名说明双方诉讼争议仍在继续，并主张保护安全报告和公开质疑的空间。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2024",
+        "title": "Adafruit迁至布鲁克林",
+        "text": "公司把制造和经营活动迁往Industry City，继续结合电子设计、生产与教育。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2019",
+        "title": "获开源女性社区奖",
+        "text": "Red Hat授予Women in Open Source社区类别奖，表彰其开放硬件和教育贡献。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2017",
+        "title": "团队推出CircuitPython",
+        "text": "Adafruit以MicroPython为基础发展分支，降低微控制器实验与教学的入门门槛。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2016",
+        "title": "获白宫创客表彰",
+        "text": "列入Champions of Change for Making，认可其电子制作和工程传播工作。",
+        "sourceIds": [
+          "s2",
+          "s6"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2015",
+        "title": "发展Feather开发板系列",
+        "text": "公司团队推出可扩展的Feather板及配件，服务便携式电子项目。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2012",
+        "title": "获年度创业者表彰",
+        "text": "获得《Entrepreneur》2012年度称号，体现开放设计与商业经营结合的路径。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2010",
+        "title": "参与Open Kinect挑战",
+        "text": "与Torrone发起开放驱动开发奖励，推动用户在其他系统上探索Kinect硬件。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "2009",
+        "title": "获EFF先锋奖",
+        "text": "电子前沿基金会表彰其帮助公众理解和改造消费电子设备的开放硬件工作。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "2005",
+        "title": "开始Adafruit创业",
+        "text": "在研究生阶段开始销售套件并公开设计资料，随后在纽约扩大公司经营。",
+        "sourceIds": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "2005",
+        "title": "完成工程硕士",
+        "text": "在MIT完成电气工程与计算机科学工程硕士，把互动设计和电子实验结合。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "id": "t12",
+        "date": "2003",
+        "title": "完成本科教育",
+        "text": "取得MIT电气工程与计算机科学学士，继续在学生实验环境中发展电子制作。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Limor Fried — career and open hardware",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Limor_Fried"
+      },
+      {
+        "id": "s2",
+        "title": "About Adafruit — founding, manufacturing, Feather and CircuitPython",
+        "publisher": "Adafruit",
+        "url": "https://www.adafruit.com/about"
+      },
+      {
+        "id": "s3",
+        "title": "Meet the maker",
+        "publisher": "MIT News / Rob Matheson",
+        "url": "https://news.mit.edu/2013/limor-fried-adafruit-0531"
+      },
+      {
+        "id": "s4",
+        "title": "2009 Pioneer Awards — Limor Ladyada Fried",
+        "publisher": "Electronic Frontier Foundation",
+        "url": "https://www.eff.org/awards/pioneer/2009"
+      },
+      {
+        "id": "s5",
+        "title": "Announcing the winners of the2019 Women in Open Source Awards",
+        "publisher": "Red Hat",
+        "url": "https://www.redhat.com/en/blog/announcing-winners-2019-women-open-source-awards"
+      },
+      {
+        "id": "s6",
+        "title": "Limor Fried —2018editorial biography",
+        "publisher": "Forbes",
+        "url": "https://www.forbes.com/profile/limor-fried/"
+      },
+      {
+        "id": "s7",
+        "title": "Aaron Swartz Day — Why We’re Pursuing Our Case Against Flux",
+        "publisher": "Adafruit / Limor Fried and Phillip Torrone",
+        "url": "https://blog.adafruit.com/2026/11/08/aaron-swartz-day-why-were-pursuing-our-case-against-flux/"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

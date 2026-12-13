@@ -1,0 +1,270 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "733884cac3d3540e149ac38fa948bbc61920581f7cbbeb04a6c101146c443597",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "dawn-song",
+    "name": "宋晓冬",
+    "enName": "Dawn Song",
+    "aliases": [
+      "Dawn Xiaodong Song"
+    ],
+    "birth": null,
+    "birthUnknown": true,
+    "death": null,
+    "country": "中国 / 美国",
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "asia",
+      "north-america"
+    ],
+    "tags": [
+      "计算机安全",
+      "隐私与AI安全"
+    ],
+    "role": "计算机科学家 · 伯克利教授",
+    "summary": "宋晓冬研究计算机安全、隐私保护和机器学习安全，把程序分析、密码学与系统方法用于发现和解释安全弱点。她与团队发展二进制分析工具，研究现实环境中的对抗样本，并参与创办Oasis Labs和Virtue AI。其研究与教学连接学术方法、数据保护及AI系统部署，也经历快速变化的产业合作。",
+    "coverageNote": "选录截至2026年11月30日的教育、研究、创业与合作阶段；区分人员聘用、公司收购和团队合作结束。",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "研究计算机安全、隐私保护与机器学习安全，推动可信人工智能和数据使用保护方法。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "1996年获清华大学学士，1999年获卡内基梅隆大学硕士，2002年获加州大学伯克利分校博士。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "学术机构",
+        "value": "任伯克利计算机科学教授，并共同领导负责任去中心化智能研究中心RDI。",
+        "sourceIds": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "程序与系统安全",
+        "text": "与合作者建设BitBlaze二进制分析框架，结合静态、动态分析与验证研究软件安全。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "隐私与机器学习安全",
+        "text": "研究加密数据使用、对抗机器学习及AI防护，并把部分研究转向创业与公开教学。",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s5",
+          "s6"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2026-10-02",
+        "title": "Meta团队合作结束的报道",
+        "text": "Semafor引述Meta发言人称将结束从Virtue AI聘用团队的安排；此前报道将宋列为成员。",
+        "sourceIds": [
+          "s8",
+          "s10"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2026-08-17",
+        "title": "Virtue AI被Fortinet收购",
+        "text": "Fortinet宣布收购她参与创办的公司，推进AI运行时保护；该交易有别于此前Meta人员聘用。",
+        "sourceIds": [
+          "s8",
+          "s9"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2026-06-25",
+        "title": "获报道加入Meta研究团队",
+        "text": "Axios依据其看到的内部通告报道，宋与Bo Li、Sanmi Koyejo等将加入Meta超级智能实验室。",
+        "sourceIds": [
+          "s8"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2025-09",
+        "title": "推进智能体AI公开课程",
+        "text": "其个人研究主页记录第三期Agentic AI MOOC，延续RDI的公开教育与研究交流。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2024",
+        "title": "参与创办Virtue AI",
+        "text": "与研究者共同创办AI安全企业，研究模型评估、防护与部署风险。",
+        "sourceIds": [
+          "s7",
+          "s8"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2018",
+        "title": "共同创办Oasis Labs",
+        "text": "与伯克利研究伙伴探索区块链及隐私计算，尝试保护云服务中的用户数据。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2017-07-27",
+        "title": "合作研究物理对抗样本",
+        "text": "与Kevin Eykholt等发布预印本，在道路标志分类任务中评估真实环境扰动的影响。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2010",
+        "title": "获麦克阿瑟奖助",
+        "text": "因连接理论计算机科学与实证软件工程、发展系统安全研究获表彰。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "2008",
+        "title": "介绍BitBlaze研究框架",
+        "text": "与David Brumley等发表二进制程序分析方法，面向多种安全问题提供统一研究平台。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "2007",
+        "title": "加入伯克利教职",
+        "text": "结束在卡内基梅隆大学的助理教授阶段，回到博士母校继续安全与隐私研究。",
+        "sourceIds": [
+          "s1",
+          "s6"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "2002",
+        "title": "获博士并任教卡内基梅隆",
+        "text": "完成伯克利计算机科学博士研究，随后在卡内基梅隆大学任助理教授。",
+        "sourceIds": [
+          "s1",
+          "s6"
+        ]
+      },
+      {
+        "id": "t12",
+        "date": "1999",
+        "title": "完成卡内基梅隆硕士",
+        "text": "在计算机科学研究训练后继续赴伯克利攻读博士。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t13",
+        "date": "1996",
+        "title": "毕业于清华大学",
+        "text": "完成本科学业，随后赴美国继续计算机领域研究。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Dawn Song — Class of 2010",
+        "publisher": "MacArthur Foundation",
+        "url": "https://www.macfound.org/fellows/class-of-2010/dawn-song"
+      },
+      {
+        "id": "s2",
+        "title": "Dawn Xiaodong Song — personal research page",
+        "publisher": "Dawn Song",
+        "url": "https://dawnsong.io/"
+      },
+      {
+        "id": "s3",
+        "title": "Dawn Song — faculty profile",
+        "publisher": "UC Berkeley EECS",
+        "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/song.html"
+      },
+      {
+        "id": "s4",
+        "title": "BitBlaze: A New Approach to Computer Security via Binary Analysis — abstract",
+        "publisher": "Springer",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-540-89862-7_1"
+      },
+      {
+        "id": "s5",
+        "title": "Robust Physical-World Attacks on Deep Learning Models — abstract",
+        "publisher": "arXiv",
+        "url": "https://arxiv.org/abs/1707.08945"
+      },
+      {
+        "id": "s6",
+        "title": "Dawn Song: Privacy protector",
+        "publisher": "Berkeley Engineering",
+        "url": "https://engineering.berkeley.edu/dawn-song-privacy-protector/"
+      },
+      {
+        "id": "s7",
+        "title": "Dawn Song — career cross-check",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dawn_Song"
+      },
+      {
+        "id": "s8",
+        "title": "Meta poaches Virtue AI bigwigs to boost security",
+        "publisher": "Axios",
+        "url": "https://www.axios.com/2026/06/25/meta-hires-virtue-ai-founders-security"
+      },
+      {
+        "id": "s9",
+        "title": "Fortinet Advances Continuous AI Protection with the Acquisition of Virtue AI",
+        "publisher": "Fortinet",
+        "url": "https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-advances-continuous-ai-protection-with-the-acquisition-of-virtue-ai"
+      },
+      {
+        "id": "s10",
+        "title": "Meta parts ways with Virtue AI",
+        "publisher": "Semafor",
+        "url": "https://www.semafor.com/article/10/02/2026/meta-parts-ways-with-virtue-ai"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

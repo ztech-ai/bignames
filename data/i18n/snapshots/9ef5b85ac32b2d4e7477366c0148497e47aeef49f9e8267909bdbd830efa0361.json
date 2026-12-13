@@ -1,0 +1,250 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "9ef5b85ac32b2d4e7477366c0148497e47aeef49f9e8267909bdbd830efa0361",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "hadley-wickham",
+    "name": "哈德利·威克姆",
+    "enName": "Hadley Wickham",
+    "aliases": [],
+    "birth": "1979",
+    "death": null,
+    "country": "新西兰",
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "oceania",
+      "north-america"
+    ],
+    "tags": [
+      "R语言",
+      "数据科学"
+    ],
+    "role": "统计软件开发者 · Posit首席科学家",
+    "summary": "威克姆开发ggplot2等R工具，并带领tidyverse团队把数据导入、整理、转换与可视化组织为相通的工作流程。他以整洁数据和分拆—应用—合并方法讨论分析结构，通过开源软件、教学及与同事合著的书籍降低数据科学门槛。其职业连接Rice大学教学与RStudio（现Posit）的研发，并获2019年COPSS会长奖。",
+    "coverageNote": "选录截至2026年11月30日可核对的重要研究、任职和教学成果；软件与书籍的集体贡献分别注明，出版年份依出版社核对。",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "推动R语言tidyverse生态与数据可视化工具，使统计分析和数据科学教学更加普及。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "在奥克兰大学取得人类生物学学士和统计学硕士，2008年获爱荷华州立大学博士学位。",
+        "sourceIds": [
+          "s11"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "整洁数据",
+        "value": "每个变量一列、每个观测一行、每类观测单位一张表，是其论文描述的结构。",
+        "sourceIds": [
+          "s2"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "可组合的数据工具",
+        "text": "以ggplot2及tidyverse连接图形、整理与编程；图形语法承接Leland Wilkinson等人的基础工作。",
+        "sourceIds": [
+          "s5",
+          "s7"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "开放软件与教学",
+        "text": "与团队维护工具，并与Garrett Grolemund、Mine Çetinkaya-Rundel等合著教材，推广可复用的分析流程。",
+        "sourceIds": [
+          "s1",
+          "s9",
+          "s10"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2023-06",
+        "title": "合著R for Data Science第二版",
+        "text": "与Mine Çetinkaya-Rundel、Garrett Grolemund共同更新数据科学教材，扩充整理、转换与可视化教学。",
+        "sourceIds": [
+          "s10"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2019-11-21",
+        "title": "团队发表tidyverse综述",
+        "text": "与多位开发者合著论文，说明共同设计理念、数据结构及各工具之间的关系。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2019",
+        "title": "获COPSS会长奖",
+        "text": "因统计计算、图形、数据分析及扩大统计知识可及性的贡献获奖。",
+        "sourceIds": [
+          "s8"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2016-12",
+        "title": "合著R for Data Science初版",
+        "text": "与Garrett Grolemund共同出版实践教材；出版社发行日期为2016年12月，区别于常见的2017年书目记年。",
+        "sourceIds": [
+          "s9"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2015",
+        "title": "当选美国统计学会会士",
+        "text": "其统计图形与计算方面的研究和软件实践获得学术团体认可。",
+        "sourceIds": [
+          "s11"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2014-09-12",
+        "title": "发表Tidy Data",
+        "text": "提出便于操作、建模和绘图的一致数据结构，减少反复清理不同表格形式的负担。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2013-09",
+        "title": "连接RStudio研发与Rice教学",
+        "text": "当年的公开访谈将他列为RStudio首席科学家及Rice统计学助理教授，讨论工具设计与教学。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2011-04-07",
+        "title": "阐述分拆—应用—合并策略",
+        "text": "以plyr及案例说明如何分割问题、分别处理，再组合结果。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "2009",
+        "title": "出版ggplot2专著",
+        "text": "系统介绍基于图形语法的数据映射、图层与绘图实践。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "2008",
+        "title": "取得统计学博士学位",
+        "text": "在爱荷华州立大学由Di Cook与Heike Hofmann指导，研究可视化及多变量分析。",
+        "sourceIds": [
+          "s6",
+          "s11"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "2007-11-13",
+        "title": "发表reshape软件论文",
+        "text": "介绍以熔化和重铸方式重组数据的框架，用于多种汇总与表格变形。",
+        "sourceIds": [
+          "s4"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Hadley Wickham — current work",
+        "publisher": "Hadley Wickham",
+        "url": "https://hadley.nz/"
+      },
+      {
+        "id": "s2",
+        "title": "Tidy Data",
+        "publisher": "Journal of Statistical Software",
+        "url": "https://www.jstatsoft.org/article/view/v059i10"
+      },
+      {
+        "id": "s3",
+        "title": "The Split-Apply-Combine Strategy for Data Analysis",
+        "publisher": "Journal of Statistical Software",
+        "url": "https://www.jstatsoft.org/article/view/v040i01"
+      },
+      {
+        "id": "s4",
+        "title": "Reshaping Data with the reshape Package",
+        "publisher": "Journal of Statistical Software",
+        "url": "https://www.jstatsoft.org/article/view/v021i12"
+      },
+      {
+        "id": "s5",
+        "title": "ggplot2: Elegant Graphics for Data Analysis — first edition",
+        "publisher": "Springer",
+        "url": "https://link.springer.com/book/10.1007/978-0-387-98141-3"
+      },
+      {
+        "id": "s6",
+        "title": "A conversation with Hadley Wickham",
+        "publisher": "Yixuan Qiu",
+        "url": "https://statr.me/2013/09/a-conversation-with-hadley-wickham/"
+      },
+      {
+        "id": "s7",
+        "title": "Welcome to the Tidyverse",
+        "publisher": "Journal of Open Source Software — Wickham et al.",
+        "url": "https://joss.theoj.org/papers/10.21105/joss.01686"
+      },
+      {
+        "id": "s8",
+        "title": "Presidents’ Award — 2019 Hadley Wickham citation",
+        "publisher": "COPSS",
+        "url": "https://community.amstat.org/copss/awards/presidents"
+      },
+      {
+        "id": "s9",
+        "title": "R for Data Science — first edition",
+        "publisher": "O’Reilly Media",
+        "url": "https://www.oreilly.com/library/view/r-for-data/9781491910382/"
+      },
+      {
+        "id": "s10",
+        "title": "R for Data Science, 2nd Edition",
+        "publisher": "O’Reilly Media",
+        "url": "https://www.oreilly.com/library/view/r-for-data/9781492097396/"
+      },
+      {
+        "id": "s11",
+        "title": "Hadley Wickham",
+        "publisher": "Wikipedia — education and ASA fellowship cross-check",
+        "url": "https://en.wikipedia.org/wiki/Hadley_Wickham"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

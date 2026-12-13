@@ -1,0 +1,280 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "9b0d580d10902b764595446d4445022a56ec97865c9d0d4526911335f80c5209",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "wes-mckinney",
+    "name": "韦斯·麦金尼",
+    "enName": "Wes McKinney",
+    "aliases": [],
+    "birth": null,
+    "birthUnknown": true,
+    "death": null,
+    "country": "美国",
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "tags": [
+      "Python数据分析",
+      "列式数据交换"
+    ],
+    "role": "开源开发者 · 数据系统创业者",
+    "summary": "麦金尼创建pandas并参与Apache Arrow、Ibis等开源项目，使Python数据处理与跨语言数据交换更易组合。他从量化投资中的分析需求出发，逐步转向开发工具、开源维护与数据基础设施，撰写《Python数据分析》，并创办多家技术机构。其后在Posit和Kenn Software开展数据科学及AI开发工具工作。",
+    "coverageNote": "选录截至2026年11月30日的教育、工程与创业阶段；区分项目早期设计、公开发布与后继社区维护。",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "创建pandas并参与Apache Arrow，推动Python数据分析和跨系统数据交换工具的发展。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "2007年获MIT数学学士；2010年进入杜克统计学博士项目，2011年暂停学业投入软件工作。",
+        "sourceIds": [
+          "s9"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "项目合作",
+        "value": "创建pandas，并参与Arrow核心格式、C++与Python实现及Ibis数据接口；后继社区继续发展pandas。",
+        "sourceIds": [
+          "s2",
+          "s4",
+          "s8"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "Python数据工具",
+        "text": "以pandas及《Python数据分析》推动数据清洗、表格处理和分析工作流，2013年后由社区继续维护项目。",
+        "sourceIds": [
+          "s3",
+          "s4",
+          "s8"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "跨系统数据基础设施",
+        "text": "与合作者推进Arrow列式内存格式及Ibis接口，减少不同语言和分析系统之间的数据转换障碍。",
+        "sourceIds": [
+          "s2",
+          "s5",
+          "s6",
+          "s7"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2026-08-12",
+        "title": "介绍Kenn开发工作",
+        "text": "发表署名文章讨论团队使用AI编码工具的工程流程，强调规划、人工设计判断和持续审查。",
+        "sourceIds": [
+          "s10"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2023-11-06",
+        "title": "加入Posit",
+        "text": "获任首席架构师，参与Python数据科学生态、开源工具与跨语言平台工作。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2023-10-23",
+        "title": "转出Voltron全职CTO岗位",
+        "text": "宣布转为高级顾问，把时间扩展到更多创业与开源数据项目。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2022-08",
+        "title": "出版数据分析书第三版",
+        "text": "更新Python及pandas工作流，并以在线开放阅读版本提供教材内容。",
+        "sourceIds": [
+          "s3",
+          "s8"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2021-08-05",
+        "title": "共同组建Voltron Data",
+        "text": "Ursa、BlazingSQL及其他团队结合，推动Arrow原生数据分析；麦金尼担任CTO。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2020",
+        "title": "成立Ursa Computing",
+        "text": "在Ursa Labs工作基础上发展商业数据系统团队，次年参与组建Voltron Data。",
+        "sourceIds": [
+          "s6",
+          "s7"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2018-04-19",
+        "title": "创办Ursa Labs",
+        "text": "与RStudio和Two Sigma合作支持开源开发，重点投入Arrow及跨语言数据科学工具。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2016-02",
+        "title": "推动Apache Arrow",
+        "text": "延续2015年的早期设计，与合作者发展列式内存标准及跨语言实现，并在Two Sigma继续工程工作。",
+        "sourceIds": [
+          "s2",
+          "s6",
+          "s7"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "2015",
+        "title": "发展Ibis接口",
+        "text": "在Cloudera阶段研究可连接多种计算后端的Python数据接口，减少用户与引擎的绑定。",
+        "sourceIds": [
+          "s2",
+          "s7"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "2014-09",
+        "title": "DataPad团队加入Cloudera",
+        "text": "此前与Chang She共同创办数据可视化企业；收购后转入更广泛的数据系统工程。",
+        "sourceIds": [
+          "s7",
+          "s9",
+          "s11"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "2012",
+        "title": "出版《Python数据分析》",
+        "text": "在暂停杜克博士学业后投入工具开发和写作，介绍pandas与Python分析生态。",
+        "sourceIds": [
+          "s8",
+          "s9"
+        ]
+      },
+      {
+        "id": "t12",
+        "date": "2008-04",
+        "title": "开始开发pandas",
+        "text": "在金融分析工作中编写Python数据处理工具，随后发展为开源表格分析库。",
+        "sourceIds": [
+          "s2",
+          "s11"
+        ]
+      },
+      {
+        "id": "t13",
+        "date": "2007",
+        "title": "从MIT毕业并进入AQR",
+        "text": "完成数学学位后研究量化投资策略，实际数据分析需求推动其学习和使用Python。",
+        "sourceIds": [
+          "s9"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wes McKinney — current personal profile",
+        "publisher": "Wes McKinney",
+        "url": "https://wesmckinney.com/"
+      },
+      {
+        "id": "s2",
+        "title": "Software — project contributions and chronology",
+        "publisher": "Wes McKinney",
+        "url": "https://wesmckinney.com/software.html"
+      },
+      {
+        "id": "s3",
+        "title": "Python for Data Analysis — open third edition",
+        "publisher": "Wes McKinney",
+        "url": "https://wesmckinney.com/book/"
+      },
+      {
+        "id": "s4",
+        "title": "Welcome, Wes!",
+        "publisher": "Posit",
+        "url": "https://posit.co/blog/welcome-wes/"
+      },
+      {
+        "id": "s5",
+        "title": "Announcing Ursa Labs",
+        "publisher": "Wes McKinney",
+        "url": "https://wesmckinney.com/blog/announcing-ursalabs/"
+      },
+      {
+        "id": "s6",
+        "title": "Joining Forces for an Arrow-Native Future",
+        "publisher": "Wes McKinney and Josh Patterson",
+        "url": "https://wesmckinney.com/blog/from-ursa-to-voltrondata/"
+      },
+      {
+        "id": "s7",
+        "title": "Voltron Data Update: Transitions",
+        "publisher": "Wes McKinney",
+        "url": "https://wesmckinney.com/blog/voltron-data-transitions/"
+      },
+      {
+        "id": "s8",
+        "title": "Python for Data Analysis — preface",
+        "publisher": "Wes McKinney",
+        "url": "https://wesmckinney.com/book/preface.html"
+      },
+      {
+        "id": "s9",
+        "title": "Wes McKinney — education and career cross-check",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wes_McKinney"
+      },
+      {
+        "id": "s10",
+        "title": "How Kenn is doing Agentic Engineering",
+        "publisher": "Wes McKinney",
+        "url": "https://wesmckinney.com/blog/agentic-engineering-aug-2026/"
+      },
+      {
+        "id": "s11",
+        "title": "The Road to Composable Data Systems",
+        "publisher": "Wes McKinney",
+        "url": "https://wesmckinney.com/blog/looking-back-15-years/"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

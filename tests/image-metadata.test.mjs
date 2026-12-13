@@ -2,6 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { validateImageMetadata,hasPortrait } from '../scripts/image-core.mjs';
 
+test('an original GIF portrait can retain its format while executable or remote paths are rejected',()=>{
+ const image={kind:'photo',src:'assets/portraits/example.gif',alt:'Example',credit:'Author',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',sourceUrl:'https://example.test/photo'};
+ validateImageMetadata(image,'example');
+ for(const src of ['assets/portraits/example.svg','assets/portraits/example.gif.html','https://example.test/photo.gif','assets/portraits/../example.gif'])assert.throws(()=>validateImageMetadata({...image,src},'example'));
+});
+
 test('a missing portrait needs an explicit exception and cannot claim a photograph or license',()=>{
   const placeholder={kind:'placeholder',status:'awaiting-permission',approvedBy:'user',reason:'Awaiting licensed portrait',verifiedAt:'2026-11-13'};
   validateImageMetadata(placeholder,'example');assert.equal(hasPortrait(placeholder),false);

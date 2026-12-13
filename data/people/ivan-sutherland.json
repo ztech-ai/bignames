@@ -1,0 +1,251 @@
+{
+  "id": "ivan-sutherland",
+  "name": "伊万·萨瑟兰",
+  "enName": "Ivan Sutherland",
+  "aliases": [],
+  "birth": "1938",
+  "death": null,
+  "country": "美国",
+  "domains": [
+    "technology"
+  ],
+  "eras": [
+    "contemporary"
+  ],
+  "regions": [
+    "north-america"
+  ],
+  "tags": [
+    "计算机图形",
+    "异步计算"
+  ],
+  "role": "计算机科学家 · 交互图形与异步系统先驱",
+  "summary": "萨瑟兰以Sketchpad展示了直接操纵计算机图形的可能性，并与学生发展早期姿态跟踪头戴显示。他在ARPA、Harvard、Utah及Caltech推动研究与教学，与David Evans共同创建图形硬件企业。后来研究重心延伸至芯片互连和自定时电路，与Marly Roncken在Portland State共同建立异步研究中心；其成果连接交互界面、图形工程与硬件设计。",
+  "coverageNote": "选录截至2026年11月30日的重要技术与机构阶段；区分学位、历史任职、并购与后续职务，并保留团队及合著者贡献。",
+  "influence": {
+    "stars": 4,
+    "scope": "field",
+    "rationale": "通过Sketchpad开创交互式计算机图形，参与构建早期头戴三维显示系统，并推动图形硬件发展，为计算机辅助设计和虚拟现实奠定基础。",
+    "assessedAt": "2026-12-12",
+    "methodVersion": "1.0",
+    "reviewStatus": "provisional"
+  },
+  "facts": [
+    {
+      "id": "f1",
+      "label": "教育",
+      "value": "1959年卡内基理工学院电气工程学士，1960年Caltech硕士，1963年MIT电气工程博士。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "f2",
+      "label": "长期合作",
+      "value": "与David Evans共同创业；与Marly Roncken共同建立Portland State异步研究中心。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h1",
+      "title": "交互式图形与空间显示",
+      "text": "Sketchpad的绘图、几何约束和直接操作，以及与学生合作的头戴显示，影响计算机辅助设计与虚拟现实。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s7"
+      ]
+    },
+    {
+      "id": "h2",
+      "title": "自定时计算与电路组合",
+      "text": "通过Micropipelines及后续合作研究，探索由局部事件和握手驱动的电路组织方式。",
+      "sourceIds": [
+        "s3",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "date": "2024-01-12",
+      "title": "合著Micropipelines United",
+      "text": "与Roncken、Ebelechukwu Esimai讨论不同自定时电路族、信号协议与测试方法的联系。",
+      "sourceIds": [
+        "s4",
+        "s6"
+      ]
+    },
+    {
+      "id": "t2",
+      "date": "2012",
+      "title": "获京都奖",
+      "text": "因计算机图形及交互界面的开创性成果获先进技术领域奖项。",
+      "sourceIds": [
+        "s2",
+        "s7"
+      ]
+    },
+    {
+      "id": "t3",
+      "date": "2009",
+      "title": "共同建立异步研究中心",
+      "text": "与Roncken在Portland State研究无全局时钟及局部握手系统，连接教学与电路工程。",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "t4",
+      "date": "1990",
+      "title": "咨询企业被Sun收购",
+      "text": "Sutherland、Sproull团队成为Sun研究实验室基础；他随后担任副总裁与Fellow。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "t5",
+      "date": "1989-06",
+      "title": "发表Micropipelines",
+      "text": "在图灵奖演讲论文中说明事件驱动弹性流水线，提出不同于全局时钟控制的组织思路。",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "t6",
+      "date": "1988",
+      "title": "获图灵奖",
+      "text": "计算机图形与交互研究获奖，其中Sketchpad成为关键代表成果。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "t7",
+      "date": "1980",
+      "title": "领导咨询企业技术工作",
+      "text": "出任Sutherland, Sproull and Associates副总裁及技术负责人，推进计算机工程研究与咨询。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "t8",
+      "date": "1976",
+      "title": "领导Caltech计算机科学系",
+      "text": "任Fletcher Jones教授与创系负责人，推动教学和研究机构建设。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "t9",
+      "date": "1968",
+      "title": "加入Utah并共同创建Evans & Sutherland",
+      "text": "与David Evans发展图形研究、培养学生，并建立实时图形硬件企业。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s7"
+      ]
+    },
+    {
+      "id": "t10",
+      "date": "1968",
+      "title": "与学生研制三维头戴显示",
+      "text": "与Bob Sproull等合作，让计算机图像随观看者姿态变化，成为早期空间交互实验。",
+      "sourceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "t11",
+      "date": "1966",
+      "title": "在Harvard任教",
+      "text": "担任工程与应用物理副教授，继续计算机图形及显示研究。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "t12",
+      "date": "1964",
+      "title": "领导ARPA信息处理研究",
+      "text": "担任信息处理技术办公室负责人至1966年，支持美国计算研究项目。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "t13",
+      "date": "1963",
+      "title": "以Sketchpad完成博士研究",
+      "text": "在MIT用光笔与几何约束实现交互绘图，展示图形化人机交流方式。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s7"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ivan Sutherland — 2005 Fellow",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/profile/ivan-sutherland/"
+    },
+    {
+      "id": "s2",
+      "title": "Ivan Edward Sutherland — Curriculum Vitae, October 2024",
+      "publisher": "Ivan Sutherland / Portland State ARC",
+      "url": "https://arc.cecs.pdx.edu/wp-content/uploads/2024/10/CV_IvanSutherland.pdf"
+    },
+    {
+      "id": "s3",
+      "title": "Asynchronous Research Center — research",
+      "publisher": "Portland State University ARC",
+      "url": "https://arc.cecs.pdx.edu/research/"
+    },
+    {
+      "id": "s4",
+      "title": "ARC publications",
+      "publisher": "Portland State University ARC",
+      "url": "https://arc.cecs.pdx.edu/publications/"
+    },
+    {
+      "id": "s5",
+      "title": "Micropipelines — Turing Award lecture paper, June 1989",
+      "publisher": "Ivan Sutherland — Communications of the ACM; ARC copy",
+      "url": "https://arc.cecs.pdx.edu/wp-content/uploads/2023/04/Sutherland_Micropipelines_TuringAward_ACM_1989.pdf"
+    },
+    {
+      "id": "s6",
+      "title": "Micropipelines United",
+      "publisher": "Marly Roncken, Ivan Sutherland, Ebelechukwu Esimai — University of Manchester / ARC copy",
+      "url": "https://arc.cecs.pdx.edu/wp-content/uploads/2024/02/RonckenSutherlandEsimai_MicropipelinesUnited_FestschriftSF_paper_PSUversion_2024.pdf"
+    },
+    {
+      "id": "s7",
+      "title": "Ivan Sutherland",
+      "publisher": "Wikipedia — Sketchpad, head-mounted display and Kyoto cross-check",
+      "url": "https://en.wikipedia.org/wiki/Ivan_Sutherland"
+    }
+  ],
+  "verifiedAt": "2026-12-12"
+}

@@ -4,6 +4,7 @@ import path from 'node:path';
 import { validateTranslation, validateIntermediary, validateUI, validateUISource, localizePerson, formatMessage } from './i18n-core.mjs';
 import { escapeHtml as e, yearOf, lifeStatus, birthYearValues, timelineOrder, safeUrl } from './utils.mjs';
 import { hasPortrait, validateImageMetadata } from './image-core.mjs';
+import { loadCollection } from './collections.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const output = path.join(root, 'dist');
@@ -18,12 +19,7 @@ const siteBase=siteUrl?new URL(siteUrl.endsWith('/')?siteUrl:`${siteUrl}/`):null
 if(siteBase&&!['http:','https:'].includes(siteBase.protocol))throw new Error('SITE_URL must be HTTP(S)');
 const candidates = await json('data/candidates.json');
 // A selection list is deliberately separate from the publishable biography data.
-let campaign=null;
-try {
-  const raw=await json('data/collections/contemporary-1000.json');
-  campaign=Array.isArray(raw)?{people:raw,targetCount:1000,cutoffDate:'2026-11-13'}:raw;
-  if(!Array.isArray(campaign.people))throw new Error('Contemporary collection must contain a people array');
-} catch(error) { if(error.code!=='ENOENT')throw error; }
+const campaign=(await loadCollection(root,{optional:true}))?.collection??null;
 const campaignPeople=campaign?.people??[];
 
 const filenames = (await readdir(path.join(root, 'data/people'))).filter(x => x.endsWith('.json'));
@@ -96,7 +92,6 @@ function heroPortrait(id, index, caption) {
 function campaignBanner() {
   if(!campaign)return '';
   const completed=campaignPeople.filter(person=>byId.has(person.id)).length;
-  const collected=campaignPeople.filter(person=>person.researchStatus==='evidence-collected').length;
   return `<section class="campaign-banner" aria-labelledby="campaign-heading"><div><p class="eyebrow">${t('campaign.eyebrow')}</p><h2 id="campaign-heading">${t('campaign.title')}</h2><p>${t('campaign.progress',{selected:campaignPeople.length,completed})}</p></div><a href="candidates.html">${t('campaign.explore')} <span aria-hidden="true">↗</span></a></section>`;
 }
 function indexPage() {
@@ -130,7 +125,7 @@ function profilePage(p,index) {
 }
 function campaignPage() {
   const completed=campaignPeople.filter(person=>byId.has(person.id)).length;
-  const collected=campaignPeople.filter(person=>person.researchStatus==='evidence-collected').length;
+  const collected=campaignPeople.filter(person=>person.researchStatus==='evidence-collected'||byId.has(person.id)).length;
   const collectionIds=new Set(campaignPeople.map(person=>person.id));
   const earlier=candidates.filter(person=>!collectionIds.has(person.id));
   const row=c=>{

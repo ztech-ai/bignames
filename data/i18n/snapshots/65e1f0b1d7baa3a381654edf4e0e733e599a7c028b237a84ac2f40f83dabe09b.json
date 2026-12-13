@@ -1,0 +1,243 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "65e1f0b1d7baa3a381654edf4e0e733e599a7c028b237a84ac2f40f83dabe09b",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "michael-widenius",
+    "name": "迈克尔·维德纽斯",
+    "enName": "Michael Widenius",
+    "aliases": [
+      "Monty Widenius"
+    ],
+    "birth": "1962",
+    "death": null,
+    "country": "芬兰",
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "tags": [
+      "数据库",
+      "开放软件"
+    ],
+    "role": "数据库程序员 · MySQL与MariaDB共同创办人",
+    "summary": "维德纽斯参与创建MySQL并长期从事关系数据库开发。在Sun收购MySQL后，他另立Monty Program并推动MariaDB分支及基金会发展。其工作连接数据库工程、社区治理与商业支持；他也参与设计附带使用限制、日后转为开放许可的Business Source License。2026年仍公开讨论数据库分支的兼容与维护。",
+    "coverageNote": "选录截至2026年11月30日的重要履历；区分基金会与商业公司、公告与完成事项，以及开放源码与附带使用限制的许可。",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "共同创建MySQL并推动MariaDB发展，对开放数据库软件和互联网应用基础设施具有影响。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "曾就读赫尔辛基理工大学，未以取得学位表述。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "昵称",
+        "value": "长期使用Monty这一昵称；MySQL和MariaDB名称分别与其女儿My及Maria有关。",
+        "sourceIds": [
+          "s2",
+          "s4"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "MySQL与MariaDB工程",
+        "text": "与同事共同发展关系数据库及后续分支，推动互联网应用所使用的数据库工具。",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "社区治理与许可探索",
+        "text": "参与组建MariaDB基金会，并与David Axmark设计BSL；其使用限制与延后转为GPL的安排有别于立即开放源码。",
+        "sourceIds": [
+          "s3",
+          "s5"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2026-01-29",
+        "title": "讨论数据库分支与兼容",
+        "text": "发表关于软件分支的文章，回顾MariaDB从合并MySQL代码到独立实现功能的演变。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2016-08-16",
+        "title": "说明MaxScale采用BSL",
+        "text": "介绍与Axmark设计的Business Source License：先限制部分生产用途，再按指定日期转为GPL；MariaDB服务器仍使用GPL。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2014-10-01",
+        "title": "说明SkySQL更名与基金会关系",
+        "text": "在SkySQL改称MariaDB Corporation时，解释商业公司与独立基金会承担不同职责。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2013",
+        "title": "Monty Program与SkySQL合并",
+        "text": "其创业公司与数据库服务商合并，整合围绕MariaDB的商业开发和支持资源。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2012-12-04",
+        "title": "共同宣布组建MariaDB基金会",
+        "text": "与David Axmark、Allan Larsson宣布设立基金会，以维护社区可参与的数据库开发。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2009-10-29",
+        "title": "首个MariaDB服务器版本发布",
+        "text": "据其十五周年回顾，5.1.38是首个发布版本；项目承接MySQL代码并继续发展。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2009-02-05",
+        "title": "公布离开Sun并另立公司",
+        "text": "在个人文章中宣布已离开Sun、加入自己成立的Monty Program，随后推动MariaDB。",
+        "sourceIds": [
+          "s8",
+          "s4"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2008",
+        "title": "MySQL被Sun收购",
+        "text": "共同创建的数据库企业转入Sun；他随后与新管理体系产生分歧并离开。",
+        "sourceIds": [
+          "s8",
+          "s9"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "2003",
+        "title": "获芬兰软件企业家年度奖",
+        "text": "MariaDB基金会履历记载其与MySQL事业相关的年度软件企业家荣誉。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "1995",
+        "title": "共同发展MySQL",
+        "text": "与David Axmark等人发展MySQL关系数据库，将早期数据库工具带向更广泛使用。",
+        "sourceIds": [
+          "s1",
+          "s9"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "1985",
+        "title": "共同创建TCX",
+        "text": "与Allan Larsson建立瑞典数据处理企业TCX DataKonsult，为后来数据库工作积累经验。",
+        "sourceIds": [
+          "s1",
+          "s9"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "About MariaDB Foundation — founders and team",
+        "publisher": "MariaDB Foundation",
+        "url": "https://mariadb.org/about/"
+      },
+      {
+        "id": "s2",
+        "title": "History of MySQL",
+        "publisher": "Oracle — MySQL Reference Manual",
+        "url": "https://dev.mysql.com/doc/refman/8.4/en/history.html"
+      },
+      {
+        "id": "s3",
+        "title": "MariaDB Foundation to safeguard leading open source database",
+        "publisher": "MariaDB Foundation",
+        "url": "https://mariadb.org/mariadb-foundation-to-safeguard-leading-open-source-database/"
+      },
+      {
+        "id": "s4",
+        "title": "Celebrating 15 years of MariaDB",
+        "publisher": "Michael Widenius — Monty says",
+        "url": "https://monty-says.blogspot.com/2024/10/celebrating-15-years-of-mariadb.html"
+      },
+      {
+        "id": "s5",
+        "title": "Applying Business Source Licensing (BSL)",
+        "publisher": "Michael Widenius — Monty says",
+        "url": "https://monty-says.blogspot.com/2016/08/applying-business-source-licensing-bsl.html"
+      },
+      {
+        "id": "s6",
+        "title": "The concepts of forking",
+        "publisher": "Michael Widenius — Monty says",
+        "url": "https://monty-says.blogspot.com/2026/01/the-concepts-of-forking.html"
+      },
+      {
+        "id": "s7",
+        "title": "Why SkySQL becoming MariaDB Corporation will be good for the MariaDB Foundation",
+        "publisher": "Michael Widenius — Monty says",
+        "url": "https://monty-says.blogspot.com/2014/10/why-skysql-becoming-mariadb-corporation.html"
+      },
+      {
+        "id": "s8",
+        "title": "Time to move on",
+        "publisher": "Michael Widenius — Monty says",
+        "url": "https://monty-says.blogspot.com/2009/02/time-to-move-on.html"
+      },
+      {
+        "id": "s9",
+        "title": "Michael Widenius",
+        "publisher": "Wikipedia — early chronology cross-check",
+        "url": "https://en.wikipedia.org/wiki/Michael_Widenius"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

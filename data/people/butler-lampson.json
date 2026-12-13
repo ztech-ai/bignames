@@ -1,0 +1,235 @@
+{
+  "id": "butler-lampson",
+  "name": "巴特勒·兰普森",
+  "enName": "Butler Lampson",
+  "aliases": [],
+  "birth": "1943",
+  "death": null,
+  "country": "美国",
+  "domains": [
+    "technology"
+  ],
+  "eras": [
+    "contemporary"
+  ],
+  "regions": [
+    "north-america"
+  ],
+  "tags": [
+    "计算机系统",
+    "计算机安全"
+  ],
+  "role": "计算机科学家 · 分布式个人计算先驱",
+  "summary": "兰普森参与SDS 940分时系统、Xerox Alto、文本编辑与打印、网络、安全和可靠系统等多项工程。他的职业从伯克利延伸至Xerox PARC、DEC和Microsoft Research，并长期在MIT任教。其系统设计写作讨论简单性、效率、适应性及可靠性；1992年获图灵奖，2004年与Alto同事共同获德雷珀奖。",
+  "coverageNote": "选录截至2026年11月30日的重要技术与机构阶段；突出团队贡献，区分历史Microsoft职衔、现有MIT任职及论文版本。",
+  "influence": {
+    "stars": 4,
+    "scope": "field",
+    "rationale": "参与Xerox Alto个人计算系统及多项操作系统、分布式系统与计算机安全设计，其研究为现代个人计算和可靠软件系统提供基础性方法。",
+    "assessedAt": "2026-12-12",
+    "methodVersion": "1.0",
+    "reviewStatus": "provisional"
+  },
+  "facts": [
+    {
+      "id": "f1",
+      "label": "教育",
+      "value": "1964年获哈佛大学物理学学士，1967年获加州大学伯克利分校电气工程与计算机科学博士。",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "id": "f2",
+      "label": "当前研究",
+      "value": "美国国家科学院个人简介以第一人称列出程序规范、安全、隐私与物联网可靠性研究。",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h1",
+      "title": "网络化个人计算",
+      "text": "作为Alto等系统的团队成员，连接操作系统、图形文档、网络与个人工作站。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "h2",
+      "title": "系统设计与可靠性",
+      "text": "研究安全、容错、事务等问题，并以设计经验与原则文章总结复杂系统的取舍。",
+      "sourceIds": [
+        "s3",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "date": "2021-05-20",
+      "title": "修订系统设计原则长文",
+      "text": "扩充1983年经验文章，以STEADY目标和AID方法组织设计建议；此处记录arXiv第三版。",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "t2",
+      "date": "2018",
+      "title": "当选英国皇家学会外籍会员",
+      "text": "长期系统设计与计算研究获得学术共同体认可。",
+      "sourceIds": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "t3",
+      "date": "2004",
+      "title": "共同获德雷珀奖",
+      "text": "与Alan Kay、Robert Taylor、Charles Thacker共同因网络化个人计算机工作获奖。",
+      "sourceIds": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "t4",
+      "date": "1995",
+      "title": "加入Microsoft Research",
+      "text": "从DEC转入微软研究，继续系统架构、安全与软件研究；后来从微软退休，仍在MIT兼任教授。",
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "t5",
+      "date": "1992",
+      "title": "获图灵奖",
+      "text": "其个人计算、系统与软件贡献获得计算机学界重要荣誉。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "t6",
+      "date": "1987",
+      "title": "开始在MIT兼任教授",
+      "text": "在电气工程与计算机科学领域教学研究；2026年MIT名录仍列其为兼职教授。",
+      "sourceIds": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "id": "t7",
+      "date": "1984",
+      "title": "加入DEC系统研究中心",
+      "text": "与PARC同事转向新的研究机构，发展网络、分布式计算和可靠系统。",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "id": "t8",
+      "date": "1983",
+      "title": "发表Hints for Computer System Design",
+      "text": "以系统设计经验为题发表文章；1984年另有IEEE Software刊载记录，后续继续扩展。",
+      "sourceIds": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "id": "t9",
+      "date": "1973",
+      "title": "参与实现Alto",
+      "text": "与同事构建带位图显示、鼠标及联网能力的个人工作站。",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "t10",
+      "date": "1971",
+      "title": "加入Xerox PARC",
+      "text": "成为早期研究团队成员，参与计算机架构、操作系统、文档与网络项目。",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "id": "t11",
+      "date": "1967",
+      "title": "取得博士并留校任教",
+      "text": "在伯克利完成学位后担任计算机科学教师，继续系统研发。",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "id": "t12",
+      "date": "1965",
+      "title": "参与伯克利分时系统",
+      "text": "与Peter Deutsch等Project GENIE成员开发SDS 940所用的分时系统。",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Butler Lampson — 2006 Fellow",
+      "publisher": "Computer History Museum",
+      "url": "https://computerhistory.org/profile/butler-lampson/"
+    },
+    {
+      "id": "s2",
+      "title": "Butler Lampson — Adjunct Professor",
+      "publisher": "MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/butler-lampson"
+    },
+    {
+      "id": "s3",
+      "title": "Butler W. Lampson — Biosketch and Research Interests",
+      "publisher": "US National Academy of Sciences",
+      "url": "https://www.nasonline.org/directory-entry/butler-w-lampson-kla9nm/"
+    },
+    {
+      "id": "s4",
+      "title": "Butler Lampson",
+      "publisher": "Wikipedia — institutional chronology cross-check",
+      "url": "https://en.wikipedia.org/wiki/Butler_Lampson"
+    },
+    {
+      "id": "s5",
+      "title": "Hints and Principles for Computer System Design",
+      "publisher": "Butler Lampson — arXiv",
+      "url": "https://arxiv.org/abs/2011.02455"
+    },
+    {
+      "id": "s6",
+      "title": "Hints for computer system design — 1983 bibliographic record",
+      "publisher": "Crossref / ACM",
+      "url": "https://doi.org/10.1145/800217.806614"
+    }
+  ],
+  "verifiedAt": "2026-12-12"
+}

@@ -1,0 +1,264 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "cede211f423e5e3537464a78f6a1aef3788a24021360bf9e6c08c40adea89817",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "timnit-gebru",
+    "name": "蒂姆尼特·格布鲁",
+    "enName": "Timnit Gebru",
+    "aliases": [],
+    "birth": "1983",
+    "death": null,
+    "country": "埃塞俄比亚 / 厄立特里亚 / 美国",
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "africa",
+      "north-america"
+    ],
+    "tags": [
+      "算法偏差",
+      "数据与问责"
+    ],
+    "role": "AI研究者 · DAIR创办人",
+    "summary": "格布鲁研究计算机视觉、算法偏差及AI的社会影响，与Joy Buolamwini等合作者揭示商业性别分类系统的交叉群体误差，并推动数据集说明。她共同创办Black in AI，2020年与谷歌发生离职争议后建立独立研究机构DAIR。其工作把技术评估与劳动、环境及社区经验相连，也参与对大型模型和产业权力的公共讨论。",
+    "coverageNote": "选录截至2026年11月30日的教育、研究与机构阶段；区分论文论点、实验结果及离职双方说法。",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "研究人工智能偏差、数据集和技术社会影响，推动独立研究与算法责任问题的公共讨论。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "在斯坦福学习电气工程，2017年完成由李飞飞指导的计算机视觉相关博士研究。",
+        "sourceIds": [
+          "s3",
+          "s6",
+          "s9"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "早期工程经历",
+        "value": "曾在苹果从事音频电路与信号处理，参与包括第一代iPad在内的产品工作。",
+        "sourceIds": [
+          "s3",
+          "s6"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "交叉群体算法评估",
+        "text": "与Joy Buolamwini开展Gender Shades研究，比较特定商业性别分类系统在不同肤色与性别群体的误差。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "数据集透明度",
+        "text": "与Jamie Morgenstern等共同提出数据集说明书，记录数据动机、组成、收集过程及适用范围。",
+        "sourceIds": [
+          "s5"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2026-09-30",
+        "title": "获选Right Livelihood奖",
+        "text": "基金会公布其为年度获奖者，表彰对AI权力集中和社区导向技术研究的关注。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2024-04-14",
+        "title": "合作发表AGI批评论文",
+        "text": "与Émile P. Torres讨论AGI目标背后的思想与权力结构，主张优先研究可明确评估的具体任务。",
+        "sourceIds": [
+          "s8"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2021-12-02",
+        "title": "创办DAIR",
+        "text": "建立分布式独立AI研究机构，组织跨地区团队研究技术与社区、劳动及不平等。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2021-03-03",
+        "title": "合作发表随机鹦鹉论文",
+        "text": "与Emily Bender、Angelina McMillan-Major等讨论大型语言模型的环境成本、数据和偏差风险。",
+        "sourceIds": [
+          "s6",
+          "s7"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2020-12",
+        "title": "与谷歌发生离职争议",
+        "text": "研究论文审查冲突后雇佣关系结束；格布鲁称被解雇，谷歌则称接受其辞职。",
+        "sourceIds": [
+          "s6",
+          "s9"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2018",
+        "title": "加入谷歌伦理AI研究",
+        "text": "与Margaret Mitchell共同领导团队，研究模型和技术系统的社会影响。",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s6"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2018",
+        "title": "合作提出数据集说明书",
+        "text": "与六位合作者发布预印本，倡议说明数据来源、收集和用途，后于2021年形成期刊版本。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2018",
+        "title": "发表Gender Shades",
+        "text": "与Joy Buolamwini评估三个商业系统，展示肤色与性别交叉群体间的分类误差差异。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "2017",
+        "title": "完成博士并赴微软研究",
+        "text": "完成视觉计算社会学研究后，在微软FATE团队研究公平、问责、透明与伦理。",
+        "sourceIds": [
+          "s3",
+          "s6",
+          "s9"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "2016",
+        "title": "共同创办Black in AI",
+        "text": "与Rediet Abebe等推动黑人AI研究者的社群、可见度和参与机会。",
+        "sourceIds": [
+          "s1",
+          "s9"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "2013",
+        "title": "加入李飞飞实验室",
+        "text": "把深度学习和街景影像用于社会统计研究，探索车辆图像与人口属性之间的关系。",
+        "sourceIds": [
+          "s3",
+          "s6"
+        ]
+      },
+      {
+        "id": "t12",
+        "date": "2011",
+        "title": "转向博士研究",
+        "text": "在苹果工程工作之后进入斯坦福博士训练，逐步把兴趣从电路转向计算机视觉。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t13",
+        "date": "2001-09",
+        "title": "进入斯坦福大学",
+        "text": "在美国完成高中阶段后开始电气工程学习，随后在学业期间参与产业工程工作。",
+        "sourceIds": [
+          "s6"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Timnit Gebru — current founder biography",
+        "publisher": "DAIR",
+        "url": "https://www.dair-institute.org/team/timnit-gebru/"
+      },
+      {
+        "id": "s2",
+        "title": "Timnit Gebru receives 2026 Right Livelihood Award",
+        "publisher": "Right Livelihood",
+        "url": "https://rightlivelihood.org/news/pioneering-ai-researcher-timnit-gebru-receives-2026-right-livelihood-award-for-challenging-concentrated-power-in-technology/"
+      },
+      {
+        "id": "s3",
+        "title": "Timnit Gebru — historical research biography",
+        "publisher": "Stanford AI Lab / Timnit Gebru",
+        "url": "https://ai.stanford.edu/~tgebru/"
+      },
+      {
+        "id": "s4",
+        "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification — abstract",
+        "publisher": "PMLR",
+        "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+      },
+      {
+        "id": "s5",
+        "title": "Datasheets for Datasets — abstract and version history",
+        "publisher": "arXiv",
+        "url": "https://arxiv.org/abs/1803.09010"
+      },
+      {
+        "id": "s6",
+        "title": "What Really Happened When Google Ousted Timnit Gebru",
+        "publisher": "WIRED",
+        "url": "https://www.wired.com/story/google-timnit-gebru-ai-what-really-happened/"
+      },
+      {
+        "id": "s7",
+        "title": "On the Dangers of Stochastic Parrots — authors and publication metadata",
+        "publisher": "ACM via Crossref",
+        "url": "https://doi.org/10.1145/3442188.3445922"
+      },
+      {
+        "id": "s8",
+        "title": "The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence — abstract",
+        "publisher": "First Monday",
+        "url": "https://firstmonday.org/ojs/index.php/fm/article/view/13636"
+      },
+      {
+        "id": "s9",
+        "title": "Timnit Gebru — career cross-check",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timnit_Gebru"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

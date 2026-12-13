@@ -1,0 +1,45 @@
+{
+  "id": "arvo-part",
+  "reviewedAt": "2026-12-12",
+  "cutoffDate": "2026-11-30",
+  "reviewer": {
+    "kind": "ai",
+    "name": "OpenAI Codex — culture dossier reviewer"
+  },
+  "status": "ai-reviewed",
+  "publicationReady": true,
+  "identityReview": "Matched the named biographical subject across the read career sources and the source photograph caption; no biometric claim.",
+  "lifeStatusEvidence": "Goethe-Institut’s 2026 recipient profile includes his 2026 acceptance-speech link and describes his continuing influence; ERR’s dated 28 January 2026 report explicitly identifies him as a living composer and quotes his son about the preceding birthday year. Current Centre biography and contact-the-composer page corroborate living status.",
+  "lifeStatusEvidenceURL": "https://www.goethe.de/en/kul/pre/gme/arv.html",
+  "sourceReview": {
+    "sourceUrls": [
+      "https://www.arvopart.ee/en/arvo-part/biography/",
+      "https://www.polarmusicprize.org/laureates/arvo-part/",
+      "https://www.goethe.de/en/kul/pre/gme/arv.html",
+      "https://en.wikipedia.org/wiki/Arvo_P%C3%A4rt",
+      "https://news.err.ee/1609925000/estonia-s-arvo-part-remains-world-s-most-performed-living-composer"
+    ],
+    "access": "Centre biography, Polar profile, Goethe 2026 profile and ERR article HTTP 200 bodies fetched and relevant passages read; relevant Wikipedia chronology also read.",
+    "scope": "Read official formation, Credo, tintinnabuli, exile and ECM sections; Polar award account explicitly says his son collected the 2023 prize; Goethe 2026 award justification; ERR 2026 report. Programme listings for the 2025 birthday year are treated as programmes, not proof of Pärt attending every concert. ERR/Bachtrack statistics are not asserted as an exact universal performance census. No claim to listening to speech PDFs, music or linked videos.",
+    "limits": "Public bodies and relevant passages reviewed by AI. No claim to private records, exhaustive news coverage, human review or watching linked audiovisual contents."
+  },
+  "portraitReview": {
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Arvo_P%C3%A4rt.jpg",
+    "sha256": "03a3e3a3f79265bd8e3f0bde546f68b2cd0c5cf94eeb57846457dc29ead7cc04",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "author": "Woesinger",
+    "caption": "Estonian composer Arvo Pärt in Christchurch Cathedral, Dublin.",
+    "identityBasis": "Named original source caption matched to the public career identity and the actually viewed color photograph.",
+    "color": "color-preserved",
+    "visualReview": "Actually viewed the downloaded color photograph in final contact-2.jpg; the bearded composer in profile matches the named Dublin source. Downloaded photographic bytes retained.",
+    "sourceLicenseReview": "Read Commons description and 23 April 2008 Flickr license-review record; independently fetched original Woesinger Flickr photo page, read named title/caption and its actual CC BY-SA 2.0 license link. Current Flickr date fields differ from Commons 2008 date, so no exact photograph date is asserted. License and authorship agree; no private-rights certification."
+  },
+  "translationReview": {
+    "kind": "ai",
+    "scope": "Chinese original and all complete English, French, Arabic, German, Japanese, Spanish and Korean fields composed and actually semantically reviewed, including names, roles, country labels, tags, facts, highlights, timeline titles/text, influence rationale and fixed coverage/field labels. Shared dates, citations and original rating retained. Writer serializes supplied text only.",
+    "humanReview": false,
+    "nativeLanguageReview": "not-certified"
+  },
+  "influenceReview": "New-person editorial assessment dated 2026-12-12; exact root-assigned influence object and primary domain preserved. Provisional assessment concerns public influence, not moral merit.",
+  "coverageEnd": "2026"
+}

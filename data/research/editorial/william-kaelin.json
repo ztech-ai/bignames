@@ -1,0 +1,50 @@
+{
+  "id": "william-kaelin",
+  "reviewedAt": "2026-12-12",
+  "cutoffDate": "2026-11-30",
+  "reviewer": {
+    "kind": "ai",
+    "name": "OpenAI Codex"
+  },
+  "status": "ai-reviewed",
+  "publicationReady": true,
+  "identityReview": "Matched the intended scientist across named institutional and award biographies and the caption of the actually viewed photograph; no biometric authentication claim.",
+  "lifeStatusEvidence": "The current HHMI institutional profile identifies Kaelin as an investigator from1998to present and describes his active tumor-suppressor research program at Dana-Farber.",
+  "lifeStatusEvidenceURL": "https://www.hhmi.org/scientists/william-g-kaelin-jr",
+  "sourceReview": {
+    "sourceUrls": [
+      "https://www.nobelprize.org/prizes/medicine/2019/kaelin/facts/",
+      "https://www.nobelprize.org/prizes/medicine/2019/kaelin/biographical/",
+      "https://www.hhmi.org/scientists/william-g-kaelin-jr",
+      "https://www.nobelprize.org/prizes/medicine/2019/press-release/",
+      "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA215383",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/215383s000lbl.pdf"
+    ],
+    "scope": "Read Nobel facts, relevant autobiographical career sections, HHMI current research profile and the2019Nobel scientific release including2001parallel hydroxylation studies. For2021translation, read FDA Drugs@FDA original approval record AP20210813 for NDA215383and the actual original prescribing PDF’s indication and12.1mechanism sections. This is a downstream field-impact milestone, not a claim that Kaelin alone invented or personally obtained approval for belzutifan. Original FDA news URL returned404and is not relied upon. Old Kaelin lab URL was403; not claimed read.",
+    "access": "Read actual relevant public bodies; limitations and inaccessible leads are identified in scope rather than counted as fully read.",
+    "limits": "Selected major verifiable milestones through2026-11-30, rather than an exhaustive news archive. Public-source AI review; no private records or human certification."
+  },
+  "portraitReview": {
+    "sourceLicenseReview": {
+      "reviewedAt": "2026-12-12",
+      "method": "Read the named Commons caption, Rickinasia own-work authorship and explicit copyright-holder CC BY-SA4.0 release. Supplied960px rendition downloaded and retained without further image modification.",
+      "limits": "Public caption and explicit rights statements checked; no private copyright correspondence certified."
+    },
+    "visualReview": "Actually viewed .qa/1200/a/portraits/william-kaelin-960.jpg directly. Real color photograph of Kaelin speaking at UNIST, consistent with named caption and contextual poster. Source colors retained; CSS position36%26% favors the speaker’s face without changing image bytes.",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:William_G._Kaelin_Jr._UNIST_CGI_2019.jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Rickinasia",
+    "color": "color-preserved",
+    "caption": "William Kaelin Jr. speaking at the IBS Center for Genomic Integrity, UNIST, Ulsan,2019-11-05; Rickinasia.",
+    "identityBasis": "Compared the named source caption and institutional context with the actually viewed color photograph; source-caption identity verification, not biometric identification.",
+    "sha256": "452590fd9a6c539992772e6f9d4899839fe88c4778b17e6365ff8a2bc3502628"
+  },
+  "translationReview": {
+    "kind": "ai",
+    "scope": "Complete Chinese original and English intermediary composed and read field by field; French, Arabic, German, Japanese, Spanish and Korean then composed and semantically reviewed field by field, including names, country, role, tags, rationale, labels and every prose field. Serialization does not perform semantic review.",
+    "humanReview": false,
+    "nativeLanguageReview": "not-certified"
+  },
+  "influenceReview": "New-person editorial assessment from the accepted global-1200 roster preserved exactly, including provisional status and actual2026-12-12 assessment date. Influence is not moral merit or an exact world ranking.",
+  "coverageEnd": "2021-08-13"
+}

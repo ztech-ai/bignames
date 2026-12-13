@@ -1,0 +1,43 @@
+{
+  "id": "yuja-wang",
+  "reviewedAt": "2026-12-12",
+  "cutoffDate": "2026-11-30",
+  "reviewer": {
+    "kind": "ai",
+    "name": "OpenAI Codex — culture dossier reviewer"
+  },
+  "status": "ai-reviewed",
+  "publicationReady": true,
+  "identityReview": "Matched the named biographical subject across the read career sources and the source photograph caption; no biometric claim.",
+  "lifeStatusEvidence": "Fresh DG biography quotes a review of her actual October 2026 Bartók performance with the Wiener Symphoniker; the current official biography describes continuing concert and recording work. Neither a future concert listing nor the page fetch is treated as a completed event.",
+  "lifeStatusEvidenceURL": "https://www.deutschegrammophon.com/en/artists/yujawang/biography",
+  "sourceReview": {
+    "sourceUrls": [
+      "https://www.deutschegrammophon.com/en/artists/yujawang/biography",
+      "https://yujawang.com/about/",
+      "https://en.wikipedia.org/wiki/Yuja_Wang"
+    ],
+    "access": "DG and official biography HTTP 200 bodies fetched and relevant sections read; cached Wikipedia training/career passages read. Attempted Grammy artist URL returned 404 and is not relied on.",
+    "scope": "Read DG biography, recording chronology and its historical 2002–2026 milestones; official biography, training and Carnegie Hall account; Wikipedia early career and January 2023 chronology. DG page is marked 12/2026: only its historical facts through November 2026 are used; January 2027 release and future concerts excluded. Documentary release recorded without claiming to watch the film. Curtis graduation is 2008, not 2006. AI root spot-check identified unsupported evening wording in t4. Child reviewer reread the cited single-concert passage and all eight t4 bodies, narrowing every version to one concert without a time-of-day claim; stable t4 ID, date and citations retained.",
+    "limits": "Public bodies and relevant passages reviewed by AI. No claim to private records, exhaustive news coverage, human review or watching linked audiovisual contents."
+  },
+  "portraitReview": {
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Yuja-Wang-2014.jpg",
+    "sha256": "feb964d97dd52a9bb3d1c4a931c20245c7d0fb6f99cf0e31baf8bd9f287b3970",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "author": "Dmedvedev83 (Dmitry L. Medvedev)",
+    "caption": "Chinese pianist Yuja Wang, Musikverein, Vienna, October 30, 2014.",
+    "identityBasis": "Named original source caption matched to the public career identity and the actually viewed color photograph.",
+    "color": "color-preserved",
+    "visualReview": "Actually viewed the delivered 960px official Commons color preview in full at .qa/1200/d/portrait-leads/yuja-wang-960.jpg after download. Named pianist, facial identity, flowers and Musikverein setting agree with the file caption and previously viewed original. Official preview bytes retained without local editing or re-encoding.",
+    "sourceLicenseReview": "Read the actual Commons file description: uploader Dmedvedev83 states own work and explicitly grants CC BY 4.0. EXIF identifies Dmitry L. Medvedev. No conflicting third-party rights claim found in that source; this is a public-license review, not private correspondence certification. Delivered asset is Commons’s officially supplied 960px preview from https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Yuja-Wang-2014.jpg/960px-Yuja-Wang-2014.jpg; same CC BY 4.0 source, credits and photographic color retained. This is a supplied resize, with no local recompression."
+  },
+  "translationReview": {
+    "kind": "ai",
+    "scope": "Chinese original and all complete English, French, Arabic, German, Japanese, Spanish and Korean fields composed and actually semantically reviewed, including names, roles, country labels, tags, facts, highlights, timeline titles/text, influence rationale and fixed coverage/field labels. Shared dates, citations and original rating retained. Writer serializes supplied text only.",
+    "humanReview": false,
+    "nativeLanguageReview": "not-certified"
+  },
+  "influenceReview": "New-person editorial assessment dated 2026-12-12; exact root-assigned influence object and primary domain preserved. Provisional assessment concerns public influence, not moral merit.",
+  "coverageEnd": "2026-09"
+}

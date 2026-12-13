@@ -6,6 +6,8 @@ import {fileURLToPath} from 'node:url';
 import {validateTranslation,validateIntermediary,sourceStrings} from './i18n-core.mjs';
 import {validateImageMetadata,hasPortrait} from './image-core.mjs';
 import {allocateWithinCapacity,allocateByTier} from './batch-allocation.mjs';
+import {loadCollection} from './collections.mjs';
+import {batchReviewWindow,assertBatchReviewDay} from './editorial-cutoff.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
@@ -14,7 +16,8 @@ const args=process.argv.slice(2),options={};
 while(args.length){const key=args.shift();if(!['--batch','--report'].includes(key)||options[key]||!args.length)throw Error('Usage: node scripts/check-batch.mjs --batch data/collections/NAME.json [--report data/research/NAME.json]');options[key]=args.shift();}
 assert.match(options['--batch']??'',/^data\/collections\/[a-z0-9-]+\.json$/);
 if(options['--report'])assert.match(options['--report'],/^data\/research\/[a-z0-9-]+\.json$/);
-const batch=await json(options['--batch']),collection=await json('data/collections/contemporary-1000.json');
+const batch=await json(options['--batch']),collection=(await loadCollection(root,{id:batch.sourceCollection??'contemporary-1000'})).collection;
+batchReviewWindow(batch);
 const previous=new Set(batch.previousProfiles.map(p=>p.id)),ids=new Set(batch.people.map(p=>p.id));
 assert.equal(previous.size,batch.previousProfiles.length);assert.equal(ids.size,batch.confirmedCount);
 for(const p of batch.previousProfiles)assert.equal(sha(await readFile(path.join(root,`data/people/${p.id}.json`))),p.sha256,`${p.id}: prior canonical file changed`);
@@ -32,11 +35,11 @@ for(const c of batch.people){
   assert.equal(person.domains[0],c.domain,`${c.id}: displayed primary domain differs from selection`);
   assert.deepEqual(person.influence,original.influence,`${c.id}: rating drift`);
   assert.equal(person.death,null,`${c.id}: selected living-person batch contains a deceased/unknown person`);
-  assert.equal(person.verifiedAt,batch.reviewedAt??batch.cutoffDate);
+  assertBatchReviewDay(batch,person.verifiedAt);
   assert(person.timeline.length>=8&&person.facts.length>=2&&person.highlights.length>=2&&person.sources.length>=3,`${c.id}: insufficient dossier coverage`);
   const audit=await json(`data/research/editorial/${c.id}.json`);assert.equal(audit.reviewer.kind,'ai');assert(audit.lifeStatusEvidence&&audit.portraitReview?.visualReview);
   if(Object.hasOwn(audit,'publicationReady'))assert.equal(audit.publicationReady,true,`${c.id}: editorial audit is not ready for publication`);
-  if(batch.reviewedAt)assert.equal(audit.reviewedAt,batch.reviewedAt,`${c.id}: actual editorial review date differs from batch`);
+  if(batch.reviewedAt||batch.reviewWindow)assert.equal(audit.reviewedAt,person.verifiedAt,`${c.id}: actual editorial review date differs from profile`);
   const english=await json(`data/i18n/en/people/${c.id}.json`);
   for(const locale of locales){
     const translation=await json(`data/i18n/${locale}/people/${c.id}.json`);
@@ -46,7 +49,7 @@ for(const c of batch.people){
     counts.newForeignTranslations++;counts.translatedTextFields+=Object.keys(sourceStrings(person)).length;
   }
   const image=await json(`data/images/${c.id}.json`);validateImageMetadata(image,c.id);
-  if(batch.reviewedAt)assert.equal(image.verifiedAt,batch.reviewedAt,`${c.id}: actual portrait review date differs from batch`);
+  if(batch.reviewedAt||batch.reviewWindow)assert.equal(image.verifiedAt,person.verifiedAt,`${c.id}: actual portrait review date differs from profile`);
   if(hasPortrait(image)){
     assert.equal(image.kind,'photo');const file=path.join(root,'public',image.src);assert((await stat(file)).size>1000);
     assert.equal(sha(await readFile(file)),audit.portraitReview.sha256,`${c.id}: photo differs from reviewed bytes`);counts.newColorPortraits++;
@@ -55,7 +58,15 @@ for(const c of batch.people){
   domains[c.domain]=(domains[c.domain]??0)+1;
 }
 assert.deepEqual(domains,batch.domains);
-if(batch.allocation!=='tiered-capacity-balanced')assert(batch.people.every(p=>p.stars===highestEligibleStars),'Batch skips a higher existing influence tier');
+if(!['tiered-capacity-balanced','editorial-global-expansion'].includes(batch.allocation))assert(batch.people.every(p=>p.stars===highestEligibleStars),'Batch skips a higher existing influence tier');
+if(batch.allocation==='editorial-global-expansion'){
+  assert(collection.kind==='archive-plan','Global expansion requires an explicit archive plan');
+  assert.equal(previous.size+ids.size,collection.targetCount,'Expansion does not reach archive target');
+  assert(batch.people.every(p=>p.stars>=3),'Global influence threshold is three stars');
+  assert.equal(Object.keys(domains).length,8,'Global expansion must cover all eight domains');
+  assert(Object.values(domains).every(n=>n>0),'A global field is missing');
+  assert.equal(counts.approvedPortraitPlaceholders,0,'Global expansion cannot silently add photo exceptions');
+}
 if(batch.allocation==='balanced-primary-domains'){
   assert.equal(Object.keys(domains).length,8);assert(Math.max(...Object.values(domains))-Math.min(...Object.values(domains))<=1);
   assert.equal(counts.approvedPortraitPlaceholders,0);

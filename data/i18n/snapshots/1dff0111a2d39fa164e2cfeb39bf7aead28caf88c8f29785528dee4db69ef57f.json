@@ -1,0 +1,264 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "1dff0111a2d39fa164e2cfeb39bf7aead28caf88c8f29785528dee4db69ef57f",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "kent-beck",
+    "name": "肯特·贝克",
+    "enName": "Kent Beck",
+    "aliases": [],
+    "birth": "1961",
+    "death": null,
+    "country": "美国",
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "tags": [
+      "软件设计",
+      "敏捷开发"
+    ],
+    "role": "软件工程师 · 极限编程倡导者",
+    "summary": "贝克把小步设计、自动化测试与团队协作结合，系统化推广极限编程和测试驱动开发，并与埃里希·伽马共同建立JUnit。他参与签署2001年敏捷宣言，把软件开发方法带入跨国行业实践。其职业经历包括Chrysler项目、Facebook及Gusto；近年继续以《Tidy First?》及公开写作讨论软件设计、创造性思考与AI辅助开发。",
+    "coverageNote": "选录截至2026年11月30日可核对的重要履历；区分书籍发行与版权年份、早期代码与后续发布，非实时新闻档案。",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "推动极限编程、测试驱动开发与敏捷实践，对现代软件团队的工作方法具有广泛影响。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "俄勒冈大学计算机与信息科学学士及硕士。",
+        "sourceIds": [
+          "s9"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "合作",
+        "value": "与沃德·坎宁安合著模式论文；与埃里希·伽马共同创建JUnit。",
+        "sourceIds": [
+          "s2",
+          "s6"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "缩短开发反馈周期",
+        "text": "通过极限编程、测试驱动开发与结对实践，推广频繁测试和持续调整设计。",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s5"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "模式、工具与设计写作",
+        "text": "从Smalltalk模式、JUnit到设计著作，把个人编码选择与团队协作联系起来。",
+        "sourceIds": [
+          "s2",
+          "s6",
+          "s8",
+          "s10"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2025",
+        "title": "举办首届Thinkie World Congress",
+        "text": "个人网站记载首届创造性思考活动在这一年举行，延续其长期收集思考方法的工作。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2023-10",
+        "title": "出版Tidy First?",
+        "text": "以个人实践讨论小规模结构整理、设计时机及软件变化的经济取舍。",
+        "sourceIds": [
+          "s8"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2019-04",
+        "title": "加入Gusto担任软件教练",
+        "text": "转向工资服务创业公司，指导工程团队调整协作和软件交付方式。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2011",
+        "title": "进入Facebook工作",
+        "text": "此阶段持续至2018年，将开发方法、工程经验与大型互联网企业实践结合。",
+        "sourceIds": [
+          "s7",
+          "s9"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2007-10-23",
+        "title": "出版Implementation Patterns",
+        "text": "记录日常实现选择和代码表达模式，延续以可理解软件为目标的设计写作。",
+        "sourceIds": [
+          "s10"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2002-11-08",
+        "title": "出版测试驱动开发示例著作",
+        "text": "以示例解释测试、实现与重构循环；出版社发行日期为2002年，版权年份为2003年。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2001-02",
+        "title": "共同签署敏捷宣言",
+        "text": "与其他十六名实践者在Snowbird会议中形成并签署软件开发价值宣言。",
+        "sourceIds": [
+          "s4",
+          "s7",
+          "s9"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "1999-10-05",
+        "title": "出版极限编程解析",
+        "text": "把面对变化需求的小团队实践系统化，讨论测试、结对、集成与简化设计。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t12",
+        "date": "1999",
+        "title": "C3停止后续扩展开发",
+        "text": "系统曾在1997年上线发薪，后续扩展开发停止，未继续覆盖更大工资处理范围。",
+        "sourceIds": [
+          "s11"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "1997",
+        "title": "与伽马写成JUnit早期版本",
+        "text": "据早期使用者Fowler回忆，两人在赴OOPSLA的旅途中结对写出初版测试框架。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "1996",
+        "title": "重启Chrysler的C3项目",
+        "text": "以负责人身份重组薪资系统开发，把短周期测试、结对等实践汇集为极限编程。",
+        "sourceIds": [
+          "s7",
+          "s11"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "1987-09-17",
+        "title": "与坎宁安合著模式论文",
+        "text": "以Apple Computer署名，与坎宁安讨论把Alexander模式语言用于面向对象程序与界面设计。",
+        "sourceIds": [
+          "s2"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Kent Beck — current work and software design",
+        "publisher": "Kent Beck",
+        "url": "https://www.kentbeck.com/"
+      },
+      {
+        "id": "s2",
+        "title": "Using Pattern Languages for Object-Oriented Programs",
+        "publisher": "Kent Beck / Ward Cunningham; C2 archive",
+        "url": "https://c2.com/doc/oopsla87.html"
+      },
+      {
+        "id": "s3",
+        "title": "Extreme Programming Explained: Embrace Change",
+        "publisher": "Addison-Wesley Professional / InformIT",
+        "url": "https://www.informit.com/store/extreme-programming-explained-embrace-change-9780201616415"
+      },
+      {
+        "id": "s4",
+        "title": "History: The Agile Manifesto",
+        "publisher": "Agile Manifesto — Jim Highsmith",
+        "url": "https://agilemanifesto.org/history.html"
+      },
+      {
+        "id": "s5",
+        "title": "Test Driven Development: By Example",
+        "publisher": "Addison-Wesley Professional / InformIT",
+        "url": "https://www.informit.com/store/test-driven-development-by-example-9780321146533"
+      },
+      {
+        "id": "s6",
+        "title": "Xunit",
+        "publisher": "Martin Fowler",
+        "url": "https://martinfowler.com/bliki/Xunit.html"
+      },
+      {
+        "id": "s7",
+        "title": "Meet the influential programmer helping Gusto keep its software ahead of the times",
+        "publisher": "Business Insider — Rosalie Chan",
+        "url": "https://www.businessinsider.com/kent-beck-gusto-agile-manifesto-chrysler-2019-8"
+      },
+      {
+        "id": "s8",
+        "title": "Tidy First?",
+        "publisher": "O’Reilly Media",
+        "url": "https://www.oreilly.com/library/view/tidy-first/9781098151232/"
+      },
+      {
+        "id": "s9",
+        "title": "Kent Beck",
+        "publisher": "Wikipedia — education and career cross-check",
+        "url": "https://en.wikipedia.org/wiki/Kent_Beck"
+      },
+      {
+        "id": "s10",
+        "title": "Implementation Patterns",
+        "publisher": "Addison-Wesley Professional / InformIT",
+        "url": "https://www.informit.com/store/implementation-patterns-9780321413093"
+      },
+      {
+        "id": "s11",
+        "title": "C3",
+        "publisher": "Martin Fowler — participant’s retrospective",
+        "url": "https://martinfowler.com/bliki/C3.html"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

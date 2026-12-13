@@ -1,0 +1,256 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "985b2653284a29c185e263929e9807f2bd16be2b2c06611d9a541d1fd76244b0",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "joy-buolamwini",
+    "name": "乔伊·布拉姆维尼",
+    "enName": "Joy Buolamwini",
+    "aliases": [
+      "Joy Adowaa Buolamwini",
+      "乔伊·布奥拉姆维尼"
+    ],
+    "birth": null,
+    "birthUnknown": true,
+    "country": "加拿大／美国",
+    "role": "算法公平研究者 · 算法正义联盟创办人",
+    "summary": "布拉姆维尼把计算机研究、艺术与公民权利倡议结合起来。她与蒂姆尼特·格布鲁共同发表Gender Shades，揭示受测商业性别分类器在不同肤色与性别群体间的性能差异，并通过算法正义联盟、国会证词、纪录片和著作推动问责讨论。其影响来自测评证据、公共写作与组织倡议之间的连接。",
+    "tags": [
+      "算法公平",
+      "面部分析",
+      "数字公民权利"
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "label": "教育",
+        "value": "佐治亚理工学院计算机科学学士（2012）；曾以罗德学者身份在牛津学习；MIT媒体艺术与科学硕士（2017）、博士（2022）。",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s5"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "背景与机构",
+        "value": "出生于加拿大埃德蒙顿，在美国成长；创办算法正义联盟，曾在MIT媒体实验室学习研究。",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s7"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "交叉群体审计",
+        "text": "与格布鲁研究三种商业性别分类系统，按肤色及性别交叉比较准确率，推动对数据代表性和评估方法的重视。",
+        "sourceIds": [
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "把研究带入公众讨论",
+        "text": "结合艺术、纪实影像、著作和公民权利组织工作，讨论技术部署中的同意、透明与补救。",
+        "sourceIds": [
+          "s2",
+          "s6",
+          "s7",
+          "s8"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2025-11-18",
+        "title": "当选法律辩护基金董事",
+        "text": "LDF公布其加入董事会，将算法公平与数字权利经验带入该机构的治理。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "2025-07-29",
+        "title": "发表机场人脸识别体验报告",
+        "text": "联盟基于旅客自愿提交的记录，讨论TSA人脸识别中的退出选择和待遇问题，呼吁暂停部署并开展公众审议。",
+        "sourceIds": [
+          "s10"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2024-03-14",
+        "title": "获数字公民权利奖",
+        "text": "获选NAACP–Archewell Foundation Digital Civil Rights Award，奖项附十万美元用于推进数字公平工作。",
+        "sourceIds": [
+          "s8"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2023-10-31",
+        "title": "出版《Unmasking AI》",
+        "text": "把个人研究经历与算法伤害调查结合，讨论公众如何参与技术问责。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2022-02",
+        "title": "完成MIT博士论文",
+        "text": "论文《Facing the Coded Gaze》讨论算法审计与唤起公众共鸣的审计，连接性能指标、艺术和社会影响。",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2020",
+        "title": "成为《Coded Bias》主要人物",
+        "text": "导演Shalini Kantayya的纪录片以她的研究及更广泛的面部识别、公民权利问题为主线。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2019-05-22",
+        "title": "在美国国会作证",
+        "text": "向众议院监督委员会说明商业面部分析偏差及部署风险，主张透明、评估和公共监督。",
+        "sourceIds": [
+          "s9"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2018-02",
+        "title": "发表Gender Shades",
+        "text": "与蒂姆尼特·格布鲁在FAT会议发表研究，比较三种商业性别分类系统在肤色与性别交叉群体中的准确率。",
+        "sourceIds": [
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2017",
+        "title": "取得MIT硕士",
+        "text": "以Gender Shades相关研究完成媒体艺术与科学硕士，导师为Ethan Zuckerman。",
+        "sourceIds": [
+          "s1",
+          "s5"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "2016",
+        "title": "创办算法正义联盟",
+        "text": "把研究、艺术和公共倡议结合，围绕算法伤害、社会参与与技术问责组织工作。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "2012",
+        "title": "完成计算机科学本科",
+        "text": "毕业于佐治亚理工学院；之后赴牛津学习，逐步把计算机研究与社会问题联系起来。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Joy Buolamwini",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joy_Buolamwini"
+      },
+      {
+        "id": "s2",
+        "title": "Mission, team and story",
+        "publisher": "Algorithmic Justice League",
+        "url": "https://www.ajl.org/about"
+      },
+      {
+        "id": "s3",
+        "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+        "publisher": "Buolamwini & Gebru / PMLR81 / 2018",
+        "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+      },
+      {
+        "id": "s4",
+        "title": "Study finds gender and skin-type bias in commercial artificial-intelligence systems",
+        "publisher": "MIT News / 2018-02-12",
+        "url": "https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212"
+      },
+      {
+        "id": "s5",
+        "title": "Facing the Coded Gaze with Evocative Audits and Algorithmic Audits",
+        "publisher": "MIT thesis repository / February2022",
+        "url": "https://hdl.handle.net/1721.1/143396"
+      },
+      {
+        "id": "s6",
+        "title": "Unmasking AI — publication metadata",
+        "publisher": "Penguin Random House",
+        "url": "https://www.penguinrandomhouse.com/books/670356/unmasking-ai-by-dr-joy-buolamwini/"
+      },
+      {
+        "id": "s7",
+        "title": "LDF welcomes new board member Dr. Joy Buolamwini",
+        "publisher": "Legal Defense Fund / 2025-11-18",
+        "url": "https://www.naacpldf.org/press-release/ldf-welcomes-new-board-member-dr-joy-buolamwini/"
+      },
+      {
+        "id": "s8",
+        "title": "Dr. Joy wins2024NAACP–Archewell Foundation Digital Civil Rights Award",
+        "publisher": "Algorithmic Justice League / 2024-03-14",
+        "url": "https://www.ajl.org/2024-naacp-archewell-foundation-digital-civil-rights-award"
+      },
+      {
+        "id": "s9",
+        "title": "USCongress testimony on facial recognition",
+        "publisher": "The Register / May2019",
+        "url": "https://www.theregister.com/2019/05/22/congress_facial_recognition/"
+      },
+      {
+        "id": "s10",
+        "title": "Joy Buolamwini and AJL release report on TSA facial recognition",
+        "publisher": "Oxford Institute for Ethics in AI / Accelerator Fellowship Programme / 2025-07-29",
+        "url": "https://afp.oxford-aiethics.ox.ac.uk/article/dr-joy-buolamwini-and-ajl-release-report-on-tsas-facial-recognition-use"
+      }
+    ],
+    "domains": [
+      "technology"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "death": null,
+    "coverageNote": "选录截至2026年11月30日可核对的重要履历；非实时新闻档案。",
+    "verifiedAt": "2026-12-12",
+    "influence": {
+      "stars": 3,
+      "scope": "field",
+      "rationale": "研究面部识别偏差并创办算法正义联盟，推动算法公平、问责和公众参与讨论。",
+      "assessedAt": "2026-11-13",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    }
+  }
+}

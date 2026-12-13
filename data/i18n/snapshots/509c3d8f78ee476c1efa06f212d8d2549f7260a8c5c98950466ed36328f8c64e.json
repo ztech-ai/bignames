@@ -1,0 +1,308 @@
+{
+  "formatVersion": 1,
+  "kind": "person",
+  "sourceHash": "509c3d8f78ee476c1efa06f212d8d2549f7260a8c5c98950466ed36328f8c64e",
+  "basis": "validated-existing-translation",
+  "source": {
+    "id": "tim-sweeney",
+    "name": "蒂姆·斯威尼",
+    "enName": "Tim Sweeney",
+    "aliases": [
+      "Timothy Dean Sweeney"
+    ],
+    "birth": "1970",
+    "death": null,
+    "country": "美国",
+    "domains": [
+      "technology",
+      "business"
+    ],
+    "eras": [
+      "contemporary"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "tags": [
+      "游戏引擎",
+      "数字发行"
+    ],
+    "role": "程序员 · Epic Games创办人",
+    "summary": "斯威尼从个人电脑游戏编程起步，创办Epic并主导Unreal Engine早期开发，使工具逐步面向其他制作团队。公司随后通过Fortnite和数字商店扩展玩家与开发者生态。他参与程序语言研究，也推动针对移动应用平台规则的诉讼。其经营经历同时包括平台开放争议、市场竞争与公司大规模裁员。",
+    "coverageNote": "选录截至2026年11月30日的技术与经营履历；区分团队成果、两宗平台案件、和解提案与开发计划。",
+    "influence": {
+      "stars": 4,
+      "scope": "field",
+      "rationale": "创办Epic Games并主导Unreal Engine早期开发，推动游戏制作工具、Fortnite及数字发行平台发展，广泛影响游戏产业生态。",
+      "assessedAt": "2026-12-12",
+      "methodVersion": "1.0",
+      "reviewStatus": "provisional"
+    },
+    "facts": [
+      {
+        "id": "f1",
+        "label": "求学",
+        "value": "在马里兰大学学习机械工程，未完成学位。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "f2",
+        "label": "创业起点",
+        "value": "1991年以Potomac Computer Systems名义推出ZZT，后发展为Epic Games。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "游戏开发工具",
+        "text": "主导Unreal早期引擎编程，并与团队把游戏制作技术发展为可供其他开发者使用的平台。",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "产业平台与研究",
+        "text": "通过Epic游戏和发行服务影响产业生态，同时与研究者共同发表Verse演算论文。",
+        "sourceIds": [
+          "s2",
+          "s7"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2026-06-17",
+        "title": "介绍UE6开发路线",
+        "text": "在Unreal Fest发布面向UE6的开发方向；公司明确该引擎仍在开发中。",
+        "sourceIds": [
+          "s10"
+        ]
+      },
+      {
+        "id": "t2",
+        "date": "2026-05-19",
+        "title": "Fortnite重返多数地区App Store",
+        "text": "Epic宣布游戏重返多数地区苹果商店，同时明确澳大利亚仍为例外。",
+        "sourceIds": [
+          "s9"
+        ]
+      },
+      {
+        "id": "t3",
+        "date": "2026-03-24",
+        "title": "宣布大规模裁员",
+        "text": "在署名员工信中宣布裁减逾千人，将经营压力归于参与度下滑和支出超过收入。",
+        "sourceIds": [
+          "s8"
+        ]
+      },
+      {
+        "id": "t4",
+        "date": "2026-03-04",
+        "title": "讨论Google平台调整提案",
+        "text": "与Google介绍费用和替代商店机制；当时部分注册流程仍须法官批准。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t5",
+        "date": "2024",
+        "title": "发展移动游戏商店",
+        "text": "Epic Games Store进入欧盟iOS和全球Android市场，扩大移动端发行渠道。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t6",
+        "date": "2023-12",
+        "title": "Google案陪审团裁决",
+        "text": "陪审团认定Google的Play商店构成违法垄断；该结果不同于Apple案的判定。",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "t7",
+        "date": "2023",
+        "title": "共同发表Verse演算",
+        "text": "与另外六位作者研究函数式逻辑语言的核心演算、重写语义及相关性质。",
+        "sourceIds": [
+          "s7"
+        ]
+      },
+      {
+        "id": "t8",
+        "date": "2021-09-10",
+        "title": "Apple案判决",
+        "text": "法院未认定苹果商店构成垄断，但要求调整限制开发者引导其他支付方式的规则。",
+        "sourceIds": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "id": "t9",
+        "date": "2020-08",
+        "title": "起诉移动平台",
+        "text": "Epic分别对Apple和Google提起诉讼，挑战应用分发与支付限制。",
+        "sourceIds": [
+          "s1",
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "id": "t10",
+        "date": "2018",
+        "title": "推出Epic Games Store",
+        "text": "公司进入面向PC游戏的数字发行市场，扩展开发者与玩家服务。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "t11",
+        "date": "2017",
+        "title": "Fortnite扩展公司业务",
+        "text": "公司团队推出Fortnite，推动Epic由引擎和传统游戏制作转向大型在线服务。",
+        "sourceIds": [
+          "s1",
+          "s8"
+        ]
+      },
+      {
+        "id": "t12",
+        "date": "2017",
+        "title": "获选GDC终身成就奖",
+        "text": "游戏开发者选择奖宣布以其早期游戏和Unreal引擎贡献授予终身成就奖。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "t13",
+        "date": "2015-03-02",
+        "title": "调整Unreal Engine 4授权",
+        "text": "宣布UE4可免费下载并访问源代码，同时保留适用于商业产品的版税条件。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "t14",
+        "date": "2006",
+        "title": "进入新一代主机制作阶段",
+        "text": "Unreal Engine 3和Gears of War体现公司向大型主机游戏与引擎业务的扩展。",
+        "sourceIds": [
+          "s1",
+          "s8"
+        ]
+      },
+      {
+        "id": "t15",
+        "date": "1999",
+        "title": "迁往北卡罗来纳州",
+        "text": "公司迁至卡里并采用Epic Games名称，继续发展游戏与引擎技术。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t16",
+        "date": "1998",
+        "title": "推出Unreal",
+        "text": "游戏及早期Unreal Engine问世，其编程工作成为公司后续引擎业务的基础。",
+        "sourceIds": [
+          "s1",
+          "s4"
+        ]
+      },
+      {
+        "id": "t17",
+        "date": "1991",
+        "title": "以ZZT开始创业",
+        "text": "在大学求学期间以Potomac Computer Systems名义发行ZZT，次年改称Epic MegaGames。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Tim Sweeney — biography and career",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tim_Sweeney"
+      },
+      {
+        "id": "s2",
+        "title": "About Epic Games",
+        "publisher": "Epic Games",
+        "url": "https://www.epicgames.com/site/en-US/about"
+      },
+      {
+        "id": "s3",
+        "title": "If You Love Something, Set It Free",
+        "publisher": "Unreal Engine / Tim Sweeney",
+        "url": "https://www.unrealengine.com/en-US/blog/ue4-is-free"
+      },
+      {
+        "id": "s4",
+        "title": "Tim Sweeney earns the Game Developers Choice Lifetime Achievement Award",
+        "publisher": "PC Gamer",
+        "url": "https://www.pcgamer.com/tim-sweeney-earns-the-game-developers-choice-lifetime-achievement-award/"
+      },
+      {
+        "id": "s5",
+        "title": "Factbox: Epic Games versus Apple — judge rules",
+        "publisher": "Reuters via Euronews",
+        "url": "https://www.euronews.com/2021/09/10/apple-epic-games-factbox"
+      },
+      {
+        "id": "s6",
+        "title": "Google plans changes to Play Store in proposed Epic settlement",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/google-play-store-changes-epic-games-1618d9a98b6a8b37ac2897be5aa105ad"
+      },
+      {
+        "id": "s7",
+        "title": "The Verse Calculus: A Core Calculus for Functional Logic Programming",
+        "publisher": "Simon Peyton Jones / ICFP 2023",
+        "url": "https://simon.peytonjones.org/verse-calculus/"
+      },
+      {
+        "id": "s8",
+        "title": "Today’s layoffs — signed employee note",
+        "publisher": "Epic Games / Tim Sweeney",
+        "url": "https://www.epicgames.com/site/news/todays-layoffs"
+      },
+      {
+        "id": "s9",
+        "title": "Fortnite is back on the App Store around the world",
+        "publisher": "Epic Games",
+        "url": "https://www.epicgames.com/site/news/fortnite-is-back-on-the-app-store-around-the-world-as-the-final-battle-approaches"
+      },
+      {
+        "id": "s10",
+        "title": "Unreal Fest Chicago: The road to Unreal Engine 6",
+        "publisher": "Epic Games",
+        "url": "https://www.epicgames.com/site/news/unreal-fest-chicago-the-road-to-unreal-engine-6"
+      }
+    ],
+    "verifiedAt": "2026-12-12"
+  }
+}

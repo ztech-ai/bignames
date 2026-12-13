@@ -1,0 +1,3564 @@
+{
+  "status": "bounded-ai-review-complete",
+  "batch": "global-400-2026-12",
+  "cutoffDate": "2026-11-30",
+  "reviewedAt": "2026-12-12T20:40:07.375219+00:00",
+  "displayTextLastActuallyReadAt": "2026-12-12T20:34:57.604795+00:00",
+  "hashesCheckedAt": "2026-12-13T00:23:00.967Z",
+  "reviewers": [
+    {
+      "kind": "ai",
+      "name": "OpenAI Codex integrator",
+      "relationship": "Separate AI turn/agent from the authors of these12profiles; not a human or native-language review."
+    }
+  ],
+  "scope": {
+    "people": 12,
+    "documents": 36,
+    "selectedDisplayFields": 736,
+    "completeDisplayDocuments": 12,
+    "limitedDisplayDocuments": 24,
+    "locales": [
+      "zh",
+      "en",
+      "fr"
+    ],
+    "portraitSpotChecks": 2,
+    "sourceBodiesWithRecordedLimitedReading": 17
+  },
+  "method": "The integrator actually read the recorded prose and shared dates/citation arrays. A program then compared precisely those values with the final files. File/field hashes bind the limited review to a version; they do not perform semantic review. Root-authored assistance profiles are excluded from this independent sample.",
+  "findings": [
+    {
+      "person": "james-allison",
+      "issue": "Important Berkeley/MSK institutional stages and FDA context were missing in an early draft.",
+      "resolution": "Author expanded the biography in all8languages; integrator actually reread all current display fields in ZH/EN/FR."
+    },
+    {
+      "person": "carmen-reinhart",
+      "issue": "Doctoral-study wording needed to avoid implying an unsupported completion year.",
+      "resolution": "Author corrected the scope; integrator actually reread all current display fields in ZH/EN/FR."
+    },
+    {
+      "person": "yuja-wang",
+      "fields": [
+        "timeline.t4.text"
+      ],
+      "issue": "Unsupported evening specificity; underlying current citation says one concert. Asked author to remove evening across relevant languages and re-review.",
+      "status": "author-correction-and-root-readback-complete",
+      "rootReadbackAt": "2026-12-12T20:34:57.604778+00:00",
+      "rootReadbackScope": "Current ZH/EN summary and all timeline fields plus unchangedFRsummary actually reread; t4oneconcertconfirmed. Author reviewed/corrected all8languages, not independentlyclaimedforother6."
+    },
+    {
+      "person": "rishi-sunak",
+      "issue": "Recent narrative stops2024; asked author to read actual2025post-premiership institutional-role notices and assess important missing stages. No new role asserted from model memory.",
+      "status": "author-expansion-and-root-readback-complete",
+      "rootReadbackAt": "2026-12-12T20:34:57.604793+00:00",
+      "rootReadbackScope": "Current ZH/EN/FRtop5fieldsandnewlatest3eventst16/t15/t14plusdates/sourcearrayactuallyread. NamedOxford/ACOBA/IndependentAdviser/BBCrelevantbodiesread; appointmentannouncementversusapproval/paidvsunpaid/fellowvsprofessordistinguished."
+    }
+  ],
+  "sourceChecks": [
+    {
+      "person": "james-allison",
+      "url": "https://www.nobelprize.org/prizes/medicine/2018/allison/biographical/",
+      "finalUrl": "https://www.nobelprize.org/prizes/medicine/2018/allison/biographical/",
+      "accessedAt": "2026-12-12T17:40:22.385165+00:00",
+      "responseSha256": "cbedd6bccc4fa23630ce7faa362c71c0a350872bdb34b2c25c0dbf15830e3710",
+      "actualReadingScope": "Selected autobiographical career passages: Berkeley1984–2004, MSK2004–2012, 2011FDA approval context; not every biographical assertion."
+    },
+    {
+      "person": "carmen-reinhart",
+      "url": "https://www.hks.harvard.edu/faculty/carmen-reinhart",
+      "finalUrl": "https://www.hks.harvard.edu/faculty/carmen-reinhart",
+      "accessedAt": "2026-12-12T17:40:22.385842+00:00",
+      "responseSha256": "66c1187225e713a75610c94d5cdf26d6439c920f07fe6f43f987855a5badfa86",
+      "actualReadingScope": "Current faculty biography, WorldBank2020–2022 and earlier institutional roles."
+    },
+    {
+      "person": "kaka",
+      "url": "https://www.thedailystar.net/sports/football/news/kaka-reduced-tears-after-being-inducted-ac-milan-hall-fame-4312476",
+      "finalUrl": "https://www.thedailystar.net/sports/football/news/kaka-reduced-tears-after-being-inducted-ac-milan-hall-fame-4312476",
+      "accessedAt": "2026-12-12T17:40:22.386295+00:00",
+      "responseSha256": "651b6034d8bc819485a55f2905011a56fab7ccace403b3dcf17ad77ae48eb943",
+      "actualReadingScope": "1November2026 Hall-of-Fame report and direct quotations; reporting date distinguished from page navigation current date."
+    },
+    {
+      "person": "william-kaelin",
+      "url": "https://www.hhmi.org/scientists/william-g-kaelin-jr",
+      "finalUrl": "https://www.hhmi.org/scientists/william-g-kaelin-jr",
+      "accessedAt": "2026-12-12T17:40:22.386709+00:00",
+      "responseSha256": "a0f15ac4bae06343881c1afcdfcd4f1568374dbeb4d78d3de5302bafb4da32d1",
+      "actualReadingScope": "Faculty/investigator biography, education and oxygen-sensing research description."
+    },
+    {
+      "person": "yuja-wang",
+      "url": "https://www.deutschegrammophon.com/en/artists/yujawang/biography",
+      "finalUrl": "https://www.deutschegrammophon.com/en/artists/yujawang#biography",
+      "accessedAt": "2026-12-12T17:48:50.417462+00:00",
+      "responseSha256": "a3041b868b5185a50134ad690630f4e32a9a01602d6ac2ea1d5bffb0e70d75e7",
+      "actualReadingScope": "Biography passages about career and Rachmaninoff single-concert programme; no unsupported evening specificity."
+    },
+    {
+      "person": "cindy-sherman",
+      "url": "https://www.hauserwirth.com/artists/33676-cindy-sherman/",
+      "finalUrl": "https://www.hauserwirth.com/artists/33676-cindy-sherman/",
+      "accessedAt": "2026-12-12T17:48:50.418109+00:00",
+      "responseSha256": "c2fb1bd62a85d21df76b6633d91d0a372354560ab959f4bb2823bfd63d636c5d",
+      "actualReadingScope": "Selected career and retrospective/series biography passages, not individual work interpretation in all languages."
+    },
+    {
+      "person": "hasso-plattner",
+      "url": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/",
+      "finalUrl": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/",
+      "accessedAt": "2026-12-12T17:48:50.418502+00:00",
+      "responseSha256": "8732fabb72de33b0a67a14a5ac2ff4a328e03cfe0426196ae6bcb2a0428dc13f",
+      "actualReadingScope": "Corporate historical account of cofounding, IPO and 2003/2024 governance transitions; not independent corporate reporting."
+    },
+    {
+      "person": "gregg-popovich",
+      "url": "https://www.nba.com/spurs/news/gregg-popovich-transitions-to-spurs-president-of-basketball-operations",
+      "finalUrl": "https://www.nba.com/spurs/news/gregg-popovich-transitions-to-spurs-president-of-basketball-operations",
+      "accessedAt": "2026-12-12T17:48:50.418877+00:00",
+      "responseSha256": "2077bcd6063f51ea8c9074a755929317edb9ffb51e7c2431e3ebf0e40aa50f2f",
+      "actualReadingScope": "Club announcement of transition from coaching to president of basketball operations."
+    },
+    {
+      "person": "charles-iii",
+      "url": "https://www.royal.uk/chogm-opening-ceremony-2026-speech",
+      "finalUrl": "https://www.royal.uk/chogm-opening-ceremony-2026-speech",
+      "accessedAt": "2026-12-12T19:28:15.467333+00:00",
+      "responseSha256": "f7285f9d9a2bc262ab7176dc65e75cbdc21013e4271bd775652e20a95a53aeae",
+      "actualReadingScope": "3November2026 CHOGM opening-speech main text; no embedded video watched."
+    },
+    {
+      "person": "isabel-schnabel",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260924~bea1dd9824.en.html",
+      "finalUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260924~bea1dd9824.en.html",
+      "accessedAt": "2026-12-12T19:28:15.468161+00:00",
+      "responseSha256": "2eb7b846577f72486310d12aa328603d3de7364f7d417fcf11bf3014684ae631",
+      "actualReadingScope": "24September2026 ECB announcement of proposed January2027 IMF move; future start is not completed service."
+    },
+    {
+      "person": "peter-sloterdijk",
+      "url": "https://www.suhrkamp.de/buch/peter-sloterdijk-zeilen-und-tage-iv-t-9783518433218",
+      "finalUrl": "https://www.suhrkamp.de/buch/peter-sloterdijk-zeilen-und-tage-iv-t-9783518433218",
+      "accessedAt": "2026-12-12T19:28:15.468630+00:00",
+      "responseSha256": "6ddba9972dc1ace2e2c37109d3d375ad034bcd6d74605082e689c7cf72d4f679",
+      "actualReadingScope": "Publisher metadata and selected blurb for 24November2026 Zeilen und TageIV; not the full book."
+    },
+    {
+      "person": "rishi-sunak",
+      "url": "https://members.parliament.uk/member/4483/career",
+      "finalUrl": "https://members.parliament.uk/member/4483/career",
+      "accessedAt": "2026-12-12T19:28:15.469052+00:00",
+      "responseSha256": "d665756156950e1fc586d6026dbcf1312271b5e94c744874a0dd08f123d9c0b1",
+      "actualReadingScope": "Parliament member-career page and constituency dates, not all register entries."
+    },
+    {
+      "person": "rishi-sunak",
+      "url": "https://www.ox.ac.uk/news/2025-01-22-former-uk-prime-minister-rishi-sunak-join-blavatnik-school-government-s-world",
+      "finalUrl": "https://www.ox.ac.uk/news/2025-01-22-former-uk-prime-minister-rishi-sunak-join-blavatnik-school-government-s-world",
+      "accessedAt": "2026-12-12T20:30:28.613141+00:00",
+      "responseSha256": "c4a08f599f884a1c992dffa84add415bc82e6c4171e44758e2cbe2a058e293d0",
+      "actualReadingScope": "22January2025 Oxford appointment body and personal quotation: distinguished fellow, not professor."
+    },
+    {
+      "person": "rishi-sunak",
+      "url": "https://www.gov.uk/government/publications/sunak-rishi-prime-minister-acoba-advice",
+      "finalUrl": "https://www.gov.uk/government/publications/sunak-rishi-prime-minister-acoba-advice",
+      "accessedAt": "2026-12-12T20:30:28.613792+00:00",
+      "responseSha256": "a9eeb414b8419e8c4cde5253a99e8b60ee78400a0a69e24dfadd99f373c2891a",
+      "actualReadingScope": "ACOBA overview: Goldman approval inMay/takingupJuly2025; Oxford/Hoover January announcements."
+    },
+    {
+      "person": "rishi-sunak",
+      "url": "https://www.gov.uk/government/publications/sunak-rishi-prime-minister-advice-under-the-governments-business-appointment-rules/advice-rishi-sunak-member-of-the-president-of-ukraines-international-advisory-council-for-the-economic-renewal-of-ukraine",
+      "finalUrl": "https://www.gov.uk/government/publications/sunak-rishi-prime-minister-advice-under-the-governments-business-appointment-rules/advice-rishi-sunak-member-of-the-president-of-ukraines-international-advisory-council-for-the-economic-renewal-of-ukraine",
+      "accessedAt": "2026-12-12T20:30:28.614202+00:00",
+      "responseSha256": "4459b308750218dfaaf2382a1c58b4da4de6a44151c054872f2e2becebfff8fa",
+      "actualReadingScope": "Independent Adviser appointment letter: unpaid Ukraine council role, purpose and standard restrictions; no violation finding or endorsement inferred."
+    },
+    {
+      "person": "rishi-sunak",
+      "url": "https://www.bbc.co.uk/news/articles/clyqe22pz81o",
+      "finalUrl": "https://www.bbc.co.uk/news/articles/clyqe22pz81o",
+      "accessedAt": "2026-12-12T20:30:28.614588+00:00",
+      "responseSha256": "14a9f537b4f03981382829b25f5bac02bd5dd336405cc0d94a0c68ffaa8efa9f",
+      "actualReadingScope": "9October2025 BBC report on Microsoft/Anthropic advisory roles, donation plan and restrictions."
+    },
+    {
+      "person": "rishi-sunak",
+      "url": "https://www.gov.uk/government/publications/sunak-rishi-prime-minister-advice-under-the-governments-business-appointment-rules",
+      "finalUrl": "https://www.gov.uk/government/publications/sunak-rishi-prime-minister-advice-under-the-governments-business-appointment-rules",
+      "accessedAt": "2026-12-12T20:33:47.115623+00:00",
+      "responseSha256": "899814df5e526e8d130bcf06f44d63f63f11b31e1c89c755ea920d06e1e61185",
+      "actualReadingScope": "Government overview actually read12December2026: adviceFebruary2026 and appointment announced later that month; approval and announcement distinguished."
+    }
+  ],
+  "portraitSpotChecks": [
+    {
+      "person": "gang-tian",
+      "asset": "public/assets/portraits/gang-tian.jpg",
+      "sha256": "66df6ef6669c2fa2136d692de90525b0f1c342a2200ec5c14dadaec586fa153f",
+      "metadataSha256": "28d685e69b137177e24d7f4e1a557b1bb4ee3f9d89d74bdc97161e6ed1075de0",
+      "reviewedAt": "2026-12-12",
+      "actualReview": "Root individually viewed these delivered bytes and read local attribution/framing metadata; source-caption identity comparison, clear color photograph. GangTian watermark retained; XueQikun is a wide stage image focused by CSS25%88%+zoom2.3. No browser rendering, external licensing re-review or biometric claim."
+    },
+    {
+      "person": "xue-qikun",
+      "asset": "public/assets/portraits/xue-qikun.jpg",
+      "sha256": "ab5a34dfbd2ffd8130a1e91b95caf6ad6eba0317c94cd906680d47f4e96cd280",
+      "metadataSha256": "2f6537a75f7239ff2a5d987a0ccf98a3a8edf5c72282bc78e7129bf1bb1f92e4",
+      "reviewedAt": "2026-12-12",
+      "actualReview": "Root individually viewed these delivered bytes and read local attribution/framing metadata; source-caption identity comparison, clear color photograph. GangTian watermark retained; XueQikun is a wide stage image focused by CSS25%88%+zoom2.3. No browser rendering, external licensing re-review or biometric claim."
+    }
+  ],
+  "files": [
+    {
+      "person": "james-allison",
+      "path": "data/people/james-allison.json",
+      "locale": "zh",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:14.950Z",
+      "actuallyReadFileSha256": "fc456e03d2e3af89b7226cca6f9dfb63dae8b3dccaf04847b4c8a3b6df4030ae",
+      "currentFileSha256": "fc456e03d2e3af89b7226cca6f9dfb63dae8b3dccaf04847b4c8a3b6df4030ae",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "ac8bc88b7208700a6e734463e731275523b1d1fd3d819dff65ae2a587fe17e42"
+        },
+        {
+          "key": "role",
+          "sha256": "5ef5dc2a00775cb510942619ead5da810d705d8e7e9c6be20dba1ba53061444c"
+        },
+        {
+          "key": "country",
+          "sha256": "58857e5318f3090b61e8b0944298c0cb60fa0e2cfb89a34e50da12915a3efeb4"
+        },
+        {
+          "key": "summary",
+          "sha256": "f8e19c29569fca1ec7bb258676a39b295123a37913e3bfab8c86565f4f2623f8"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "917cd99e50074921de0bd1b2e3371447494cfc393e8cec0542939f846ba601a6"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "5b2228b7732bebc71c900718955f76762fb4194f2d05e5f8e800a49f8a8a4d58"
+        },
+        {
+          "key": "tags.癌症免疫治疗",
+          "sha256": "9510ed2a9c24259ddc57702b4d6e6e2a3e6ef40a1bbfd3e4d7dd90dd3ee05cb2"
+        },
+        {
+          "key": "tags.T细胞",
+          "sha256": "1e01fa03a1f1cd4bf9163119401d16b8f0bc86b547342eabe90e7e049ba8a955"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "eea91051e49b974be88c59a11e543a1d836600996dfc39e7f88153bca9c1dbf7"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "973569850bc32d795801b16b9b5a8dd4ea1a3d63004d629e1ce69e9b453fad44"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "c883995ff5ab5961b4f6df2640a3165280e1dce1b8811323bc71c29ff3ee68a9"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "6b7bee4997953f898d3aba83ada30511e017bd84cb7a4e0ef06e0f48e4ff0cb0"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "13141f131f98e42ba63d1b48e0867a593577191e9d5b2d6c120f13be528377ba"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "4538623c63744dd3e4f0d4d47e2643c17159187c0cce2a9b91279fbd1c1f58cb"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "46e80e920d86588a694176e4de5a6ca8332fd9ce5c3da48f7e2a0b3a2a3b7aa0"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "ef92688ec941b28ca0390abd3fdb8709f3208407097fbc17e90cb2bce0aa6b56"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "769b33e10c479b01951f15817474443e0668e62870694a0d91695c733710bb12"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "fe36e9beef1724fb7a2fddf022c849b534c326181bb2bc23b855814d2e18de82"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "03c89861745a6e8205b7413deec5ca6d51b8f6069ac6714261874be3dee39993"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "a61b092eeb4111ab031bade83d1d50a01697b437de5d7209ccc3dc5b18820c26"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "fd729ad0729a4971bdd634aab4cf5cb02c20abc015a2acdade1abb3668fd68f8"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "d29fe77ca9c5212b41d7faf39f1a74900039e3a9f1456475434e8a56d86eb21a"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "dd1a5f4ea32843428071e4a2f3734f84f046cb4032bdb815823f48efe2783dfe"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "eaec2e98dbf067dedcfea0e77633dcfc77e79aef7a29f40346f7884138491496"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "120e650dbbe9c353ba21e9cafae235c885762238807756da376cb8c06a027f94"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "d8ff90f68e24e78749a7a7d79c6193f49bd426d8ef292cc1a48c175c7a5434ab"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "daf5bbbb8c9a73768bf406d7916ce345a4f0bb6c721dc62c72c201468d2eb381"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "6f4b40a9fb89ff903cc7a97bec004b8e88a6017e3c5b9cdae60139bbb449c508"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "d9b39e77dd9affa4f25efc59e99b6486bc052248f8c08e7b767b58d1cea84fe3"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "6e2e225bd0713c544a5cf5c3933b8484c05639e4ca918059345308cd214fae91"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "39891f3e1d447caf63a1f2f90713a7b653986ce3849871eb1ed9113197017dee"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "01c0ca0cde77ecd63bb61df8aba543a84a55c1c9a6f574b35324cb73162c2b3f"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "38f8f614b5e9640ed9a648869d892f7fa8887fda1c06aa4a715f091c711b6dd5"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "cb38e4935a48634e2cdc1234cec28ea2479b2eb2cf59dab7633cd26759cacede"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "8f5fdf4f2cefd65ef2030c9089c9e73cddc279152586ce33f2af895ffe1302d0"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "333ecc65a847a5298119ca54f4616cdfaa531a92dc5775eadd85ebf242e9de03"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "656fbda03c9cae4fccb2e12cc33f39b8268364783b4bd0a5f8a38da40a242fe5"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "53db2b0a9575a9678a2a033dbf8a23a904962c98ec1b15918229fb728079f117"
+        }
+      ]
+    },
+    {
+      "person": "james-allison",
+      "path": "data/i18n/en/people/james-allison.json",
+      "locale": "en",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:14.950Z",
+      "actuallyReadFileSha256": "3847a61948b4f7da23126e2b95f10daeca60465464d8e90961614b4db1ec3f37",
+      "currentFileSha256": "3847a61948b4f7da23126e2b95f10daeca60465464d8e90961614b4db1ec3f37",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "b5ea9dbf5502ff21ed008e92df348098394d6b1c601ddd3f2cee3668fb190e46"
+        },
+        {
+          "key": "role",
+          "sha256": "25ca4bad0720083d473dfd94bd58c1a0d2a29b01e9ebe1eabe449c5694994a46"
+        },
+        {
+          "key": "country",
+          "sha256": "49dca65f362fee401292ed7ada96f96295eab1e589c52e4e66bf4aedda715fdd"
+        },
+        {
+          "key": "summary",
+          "sha256": "d3503eca0087ceebb5e40cb200068dec2324c33e32a83488b3985fbc2f52a0ff"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "1af68cdde1884209e83cf2efdb5a024adf550664ebf0b763d3342adda7556c91"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "eea5580164c96355527d1a18d3da2b81756b03a5b19ed1816a3c33e92938d082"
+        },
+        {
+          "key": "tags.癌症免疫治疗",
+          "sha256": "8068b6515d3a9394991c76d118fbc315a89825cc0cdecc8b68a365f7e36e2ade"
+        },
+        {
+          "key": "tags.T细胞",
+          "sha256": "799da7d58a9b06f6ea92c19847c164c6ee4cb2cc770cc2d7c8174ca350626553"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "7dafb93a1ab9a37386d89d9d9df34ff7fcaf4e3c880f7135aaf0457d14d0d65d"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "0bbbadaf9e6e7e4c874ea56a77eac8aed3565ce77105065377b3d8bdbd069997"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "512ab3c6b9869577bd4474c56b88f9e3f1c40c54d18e8e5a2329821254d362d2"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "ac4f44ad98158d5672c255306f95c169e2bbcb10fd278dba5098652da16d32f8"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "c2547a02cf5804e056543d799342d4e7bcbbfb88854101ed55b89e24b64fffbf"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "25f7f21d1514d30d0718e5ea0c8c6cd7434af97ccea8af9024eaf6e0e9e9e503"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "bab3c2959fdea1c6c2f88c47ef61105cd190721ea78951bd4267234ffc3a48dc"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "21633c55f7e5cae4de7a5a148dd449d2fba33a9efeb4c1332b2eb49ea691e047"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "0dab039794d51a338d32c45eac69b37b0ac1e8345202d024762d2298a57708d8"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "9b159a22bdddd40648fb81de8a51bbbef7befbf5944b574c9c9aea7f2e659a6b"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "70a5a686becc3c9b2684132a25f5657f6edbf77ae1ce3531caabcf687ce68d1c"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "4712711a4d7188f1a2787cf331f7328a4dd267922f9704bcdd4b835857fbf180"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "a7e3c409549780fb51fb4a2255ee7d91b712e098a84a223ccd11261f736b117a"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "14b25033f231d487f6ff90fcc44591f4f7f0a768798190512c2329917be4c5f8"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "21322724dc34c8ed961ee679b8f140386998a3297b0164ae2f1c31073d3f1af5"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "377493a1299b51284e166868177cd6ed00ea4209d51678173d14e9e10a4ef81c"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "755030a028025ee894fc437484d1905d1775ef66693189fc9d3a69e71074d9c8"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "41ab95b250e73b831b1c690ee9f6af9dfa1fef8ef678a6296a1b91b73640dfe5"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "4d64b743b19f4e34126d8a1e4367b6fc1bd50c4d3ec77c057658700aca75ecd8"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "30c1aa16f1f6d4a80ad803485f2f6d7369517e7f49bab25ebfbf6498b83e8a2c"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "d328720d1eed50d23c1b0f91634102c0a739e2ca71dd0ae3edcc6655601d65e9"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "da48266681cd81c98ce614836001564cd1af42aa7e2578a65749e9ff4059f03d"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "9f1135461ee8f79bf16c833172d0d84f5b047ed743252fe66c32a8de4be9cd07"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "1791a254ef16a1ced15b7d1230bd1b48826cb0173f80ff86942d619911caa6da"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "b3608034b7a24707123c18979f236e731f8b7b4884ea91964d49055429287e43"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "ad1af17561dad19c7078bf61fa1f87a7e5f1d25ec459389eff9a0daea7a57248"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "a56e086f01602bd71f55c6081db92ca1a52d01f61551867ec88ba4add3999d47"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "f861c17a93c85aff46864e0c309be6ea14c9e01620adaa1c7dd7d39c5d24f6ca"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "96cc6908c847b62565fd485536a5d468d895e6651e557fc9f50f08cb0fc0beb6"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "fc022a351a8447b80e2ab611cc5b5464fb76db74192e6d6a9b9a166d7d813d11"
+        }
+      ]
+    },
+    {
+      "person": "james-allison",
+      "path": "data/i18n/fr/people/james-allison.json",
+      "locale": "fr",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:14.950Z",
+      "actuallyReadFileSha256": "cd88937d4c4525422b28e8fc9c977298a497338b5e934047b7643b3d62535e66",
+      "currentFileSha256": "cd88937d4c4525422b28e8fc9c977298a497338b5e934047b7643b3d62535e66",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "b5ea9dbf5502ff21ed008e92df348098394d6b1c601ddd3f2cee3668fb190e46"
+        },
+        {
+          "key": "role",
+          "sha256": "19f70e212970cc535f95ef3cb5a2eff33eb0d6e2b0d4c5f32b204caf071f7163"
+        },
+        {
+          "key": "country",
+          "sha256": "a9fa54846693fb2c1513387b4cf32a9952f76de909559f8301c6f5b12bbd7adc"
+        },
+        {
+          "key": "summary",
+          "sha256": "3c5c2472be8219ffca8a0ef214678dc211177f0e6d089adbd99a5ee2354e58d6"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "40a434d32ee2eec737c10bc8b76ebc7fd6183f5a6972851adf0e4a0f85d3f75b"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "9b822be77b573952dddd66b7abb6af9e7be20bc8253937995401047f91969093"
+        },
+        {
+          "key": "tags.癌症免疫治疗",
+          "sha256": "c918069e2065a9c56e5c2a7089bcd2fbb0a554c2dadaa5de19dbf5e507fba927"
+        },
+        {
+          "key": "tags.T细胞",
+          "sha256": "169ba70ad5cd4677be2ba96c31a5c5a70d77225f16cf997b19f3e4e1242526f4"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "e3ab47004e9d96b6f3c936a0930232fdfb821210430bcd1b11bec7b9c09c00c6"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "fca88c345ff05ca32e697add231ba1e99923a39f5554ca88a1d3461fcea7b4d9"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "49a63d72be2fc0e6aa6de315ca626d27816fe9d584a01484daa694221f1ef7e1"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "b2865b72f7babe8940eb4c43c024e9df3856e52915caf61463039acc8c235150"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "a332a4622087ee21fcda016d58bc846d7d88cddf05c6bd299874b9d1986125a9"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "d5ec2fae8b900ee4ae066bbb10c197677da3f60f70e4d5f92a95144cd596b227"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "6d6369384a4b3040769551f49621d98e391b28ef4fdc09e271f420ca7a159b1e"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "12ba2b34558e851b206d8746fe1082f210c5437d73832f4503f4617e6e51a1dc"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "f4d64c193e625800e53fe7b7412dfa6761de4a9ae1031e24f1ca7c8e5ea0af21"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "37e5b8b0b2561e4a35e4141f00367362ba8866270205ad226d71065296fbbb94"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "850af70530dfafa22b0f49a5e45490bb810e501aa17e95f92c7c5db674998fe6"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "5328a2fbe1b8d6488f69f389d00e9fd9b124ada4cb8932b782022ab0d5994bb0"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "d6cac23c387e19cec5f9f555239b76a3d1c4cdcbcd11f62f3a5ce0cbf958c8ca"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "78308522ff4a7976758d728efac34936dee7bd219cc8eac2fedcdcf388b04a0e"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "f63541816c3d47bdf1769b92ce2b662c1d8ef0443fd316e9eb98536488a82cd3"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "04d8fab880a947fc341cea4c45b80d3c83d19f2116189ac479fd71df9792c49a"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "7d04d60ddc4c297b069e2e4ad86d356370a99c458643c1e2b87b6e4e39a02a85"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "7e699bce7d34286f04d4f5e032d5609c6d5102b9264029831a22a5f7c317da75"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "2af8c0551ac9eb049d213a18a2e0494e73f0605ee64170eaae65770327993b40"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "d12dad13c36542e45098889e243f93d6f6ad710b4cb50b3fcf4f416faaf12662"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "9736676c09465c9452e5771d06b24f6060e49567b803bdf2014d880bed4115ab"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "9217eb16b42cb0be3a4df4e8e0f11c5a8f191713a6ef6f90ffbf3bb6b6b5f4c5"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "0e1a8e0d51d3a49eefe1acb0a34c53358021427efbef03fcfc8efef5079d67d7"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "a11cec2623e9e2f80961c46893052df76b8e55a76107f7a63be0ed86b7be9f44"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "8a29bc73da7ba46e78d08740f5289ef577258ffebffe772955ed749c763c30e8"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "237d693b9485fc7d10bc60e24a67d7013bbfb9496d75824cc49963f1bcd2fdd2"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "f4ccf0cfb3acdaa2e3e68bdd983d15025c18a542adf7fb59845ee88f424a2cd2"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "67cdd82214def284c9f79ca16e7c4c3a9a78fbc32adfc96bbffe4bb9bc84287d"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "deda984abcc1d8f0c825cb473f594a5ac1fe67ba460e3ea9883eda7514b02538"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "a35289b0297956d8be53d7a7025a80e351939398ba790f94bd12ba2fb4b00483"
+        }
+      ]
+    },
+    {
+      "person": "carmen-reinhart",
+      "path": "data/people/carmen-reinhart.json",
+      "locale": "zh",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:25.278Z",
+      "actuallyReadFileSha256": "05f7a275028ae1efeb684b58ded95eedf16a469562f4b10037a96692e95a4313",
+      "currentFileSha256": "05f7a275028ae1efeb684b58ded95eedf16a469562f4b10037a96692e95a4313",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "eab9401e7913990ec78f2f77e5c27c2dd19667d86972c94324fe1eb6308f7e47"
+        },
+        {
+          "key": "role",
+          "sha256": "e8dc6110a57832cdcd65550520115a890138212e0bc7784c9cb7d84d408803ea"
+        },
+        {
+          "key": "country",
+          "sha256": "10f591a86602fe3556b30fb5936ea8cc325b6f0bf92718da3d1ede8c8abbdf62"
+        },
+        {
+          "key": "summary",
+          "sha256": "ebb6cef4b396ecb7bbcb285121c052c6ee4b2df8f01b9457ccf71727d18acb4b"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "917cd99e50074921de0bd1b2e3371447494cfc393e8cec0542939f846ba601a6"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "e6bcf0a2cf0fc61ca385a7e51f13afdac0ee892d726ead58fc114e870baf267f"
+        },
+        {
+          "key": "tags.主权债务",
+          "sha256": "57492cb0cba48488f907505bfbbfc707274b0f1418263fe0f26899c8413dfc00"
+        },
+        {
+          "key": "tags.金融危机",
+          "sha256": "ab4888dd0868575b307e38415cc70aa56d57e55d0b4fd0d37e681e2104f81e0f"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "eea91051e49b974be88c59a11e543a1d836600996dfc39e7f88153bca9c1dbf7"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "637f0e282c5fcddf075201c8037d7946bb4d58e814dcd79045da1ad582456c10"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "c883995ff5ab5961b4f6df2640a3165280e1dce1b8811323bc71c29ff3ee68a9"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "8f70ce2f9bebf56834a639f3b94fcb35558d297181ac884bea4fb0a44b5a2738"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "00bf575c0d80fcf6adc61291670a8bb23674a40e86eb9320542346fe16a15d4e"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "f1080b0ccc8223c9c773a4488e842936894faab8d1cc3ca4e5dcabebecd60288"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "00e54ea78861a8619644b272d9aeb658be114776a73aacb553bfff150778c153"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "e17288f3b2ebba06193e8d9af24baae1790540178e3d8aba7f00a700ac94ee48"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "a45fb272b92aa6b2b1e676011694edc28f4bcdc819b6543b363e6c7a1280aa34"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "5f46459b63b25861eef83113b027324cb9c928935d48eb90f173b4ba22a41bd7"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "e08a6ca127fbc2a6550c383599fab099a55354f97408bc5b0942fc4cc7608ca6"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "83e0f11fede4281f78092f5ee044258ffc19daace8cb9d0323d3c410cfb2d99d"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "e12ca09d3c0af9f5fab47dc2becbba0fc534beecd1c14d4f9900952fff7cb613"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "41e0e33e5d0931300a472afe370b56af6c6a4bd53673ed7a37c3e8a86527ddf2"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "d8767582c41677d20fad2832fb1e8f5460f9bb01b99755a1432213dbfdcb53c4"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "3cf4fd1d28e4f9f9aaf6706c7c87095e33086702409d0b7f3b7d9b38402c42bf"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "44c07b95408e31284503221e013daa450d07fe1959f969c9e789d7420e60f85e"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "fea87c883124d19369e8be8a306d002542770c96fb0fd0c1df7d188f5d68b072"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "34b0ab7f771f9fe1c8aca9867281f6220cc94f269ef4b8ffca6c70d15c05a489"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "458a1bbdfcf2cb3cbb21f85e1c29d7ef8c6b81ca2be9007c0632d97ce1697a61"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "28e60e2a4d379a15ce36a60749a648b5866a6cf424cc8bc1857ef0bbe7b9d0c8"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "fe0d9e1ad46c9ea11d14c8b02a959b6dc138bce50df1991c0cee96789ecd9446"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "1c9687d21cccc41cdc2514ba7946a2e2f9fa5c6d5496db4137a104bedd0c9125"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "d875581a9d554fa1058825833d44c7a94398411528e3bbc0ef88ed009d759a60"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "7291b9c9797255c554a58c6d00dc82184c5b5966f24813cf6448d7d6ae4f263c"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "91c09c2876cbf78431b32c488f9a7b9891333565324db3d9f6f564fe8228e467"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "4f3bfbcbdafdaef0ec02d41d08427e496618ad4e56d343c6afa5427bee3ef01d"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "52cc08ca6c369d97fb96c3e86ca274feface943fd1a29f0b4fbbf3e34b01d679"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "96272dbfd53b47df8905c02f0e031e1b6807bb384e25d546fb8932482ba250bf"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "bca8ea6aee6e583766824cde4f64666b809dfda4b4102a88fbfcac01ea361bca"
+        }
+      ]
+    },
+    {
+      "person": "carmen-reinhart",
+      "path": "data/i18n/en/people/carmen-reinhart.json",
+      "locale": "en",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:25.278Z",
+      "actuallyReadFileSha256": "747d23b40878b5db75afc16b30b222f5e0e8c26d568babbe8379518370019cea",
+      "currentFileSha256": "747d23b40878b5db75afc16b30b222f5e0e8c26d568babbe8379518370019cea",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "664f0d2800582d296d15dd7051255162a3ed91b7ae47938dfa2071896caa3ca5"
+        },
+        {
+          "key": "role",
+          "sha256": "fe4056343d15bf1957810fbef4224d8bac5618a5832975e77eb2715d77852170"
+        },
+        {
+          "key": "country",
+          "sha256": "b8664d455fc2490acfedb6b1c3b50ad8d81c9240f5c84d4ccc3d6933d07c604a"
+        },
+        {
+          "key": "summary",
+          "sha256": "542d2ae609b9ded58d385f666643b8ebcedee14586ebc9510f8fe6f9c53b2c52"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "1af68cdde1884209e83cf2efdb5a024adf550664ebf0b763d3342adda7556c91"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "57b6bfe6eb631e1d0ab4b4555b47ee4ee317a9c23a44bf488b4bca107a59f62b"
+        },
+        {
+          "key": "tags.主权债务",
+          "sha256": "01467fe352497835cfac9a3e9ec5db0037779f9e26227ca073c5eef8584356a2"
+        },
+        {
+          "key": "tags.金融危机",
+          "sha256": "674c83bdf7f090488121a94edba402f30a2d1964503e95ad5ad286abe2392fc0"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "7dafb93a1ab9a37386d89d9d9df34ff7fcaf4e3c880f7135aaf0457d14d0d65d"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "78589e6837bcfee484a79ab64d2a43a524cc93648c807a37757de6f32a19462c"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "512ab3c6b9869577bd4474c56b88f9e3f1c40c54d18e8e5a2329821254d362d2"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "fe19f766ca2f9b8f39093dbe1d59958b83cc27bd3dbf4ce41520788290c728c0"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "1a2f07cbb613569d1634d5df6aa534f6899f7cf0e13733dfbfbd3a5f7321ddda"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "e9fff38e207e8f2b4b1bef84ca1024d1ed8a539632211593c20639f0de4d36e9"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "40da4f9cb62264c022a7a0e473dd8dfb5295a6e47e7d26c3968502a21e80946f"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "3e89e0f1493154c5f2d47ac12e765e6f7035959be7b2396293e6b507f71efb56"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "115aa86fb05ade5e0f5d43e0d9d652235f247159f5d137110a1a7ffea548b2f2"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "55caffe75af8c41a9723343a01c74e9d91c04c0bbdee1f910bbabb6d2e2dcd22"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "7dac26c3b1f0f5117969ec29d4502dbbb90199ad6375b2dd922a3dcefe0f6a12"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "683a4233b6233d1ca86bf62a5f6804c0c16e4b3c0dbd5a91a7875e9bef664f94"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "c4f06369f1267caaad1aa35e8c227dfff522fe3db0c0f4b33e323970c645c624"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "ab128e3242039ee1ef9f48bbed383d4dda5cea1c795e890ac15e1864a3df3f62"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "0f6569013225ed7e7f01981e9da2c87e7571529370ff3148f70ee7539c1e61c9"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "b1ae4b24478e97ce7c860b6ffd1183ec955ea1031d73e17a1e15b7dfd22e7594"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "53cd91bbe23dc3a0eeafc7b000b9a59e43db99fd171913b2146e7a8cc49cbcd4"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "7ed93fa48114be702c2ad18db454d3b0fce4bf81155812a917de84c83bde81d1"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "b3a89447ee857d182c4118fc7bfc69b41855af7b9c8916bb795dd8444df4afa1"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "3d6757f13327806c46b443a4b8d0b85e2d15ce56dd62d89dc4c3a5ca5b1d5f29"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "a98a8a4d164123567fe91e38da37889b6d14658ffe0d4afc725959b6a4908bc7"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "eed9cfba5f147959811bee2678256c79db15c00e4cec5a060c963278247662b8"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "ec7b53a042d9740a362e91721cd89bf2d63e1599c917e973941d0b091e0a7525"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "75ac2814c0a3382659a7bb58c02eb3d47cb47797f9e6b8e2d09dcef345153891"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "0339323566b48cd29b8bca9c074e80bbe06f63d55a6a3574eb25fa004aa4e3a1"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "d9e6ceeb05ffcaaf4e506a12743b20efd733aed91bc01d73d144b8cf4c1f48d5"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "79ba8d0a55ea0e8a58a8a857b2afab58a94132dcf42ceb0f94ceb494c8c54b08"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "eb7e2727fbf7b84e19bddd5dcdd9aef73cd7f71bfe8877c49712f766546ed021"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "a03cbfe81ec0b4698dd2707e2c1daf4ddd2392f587da550c29013ca0e0dfa2fe"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "d84137803df1a4a32fcfae118423940a26ca8910539650dc5fb056be560ee5a4"
+        }
+      ]
+    },
+    {
+      "person": "carmen-reinhart",
+      "path": "data/i18n/fr/people/carmen-reinhart.json",
+      "locale": "fr",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:25.278Z",
+      "actuallyReadFileSha256": "0a9e44e6f7bf34c1aeb240de9f0664da2927d7f9a85b886aadb360a5b0717eeb",
+      "currentFileSha256": "0a9e44e6f7bf34c1aeb240de9f0664da2927d7f9a85b886aadb360a5b0717eeb",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "664f0d2800582d296d15dd7051255162a3ed91b7ae47938dfa2071896caa3ca5"
+        },
+        {
+          "key": "role",
+          "sha256": "ea02554f8b57373684b1ce31129610d4e203bbd83243cc2c2718465a7241e346"
+        },
+        {
+          "key": "country",
+          "sha256": "22035c44a785a5e87281b0e08ee1546784edc358ef993f0db1868c6d84b64a4b"
+        },
+        {
+          "key": "summary",
+          "sha256": "cdfd4250535cc0be92bb980af7742f2fed54398e0987b0288b437cdd91c1c4de"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "95d9a2603ed8b6a7cac05ea9e72ec7e2564ed7afb56129fa26e5e761ad302d66"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "edbc43eae97593f32436a99bc235b73122856a1830ee2be34d487f061afa0df5"
+        },
+        {
+          "key": "tags.主权债务",
+          "sha256": "b754a4af67a160c0672dd603d11d93eadebce89bbf1be35efbdb0b1d192114ef"
+        },
+        {
+          "key": "tags.金融危机",
+          "sha256": "4e9c0c4b0dd75c57215182645da4dac93a154a1ef1afa23283b43bfa01c6c72a"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "e3ab47004e9d96b6f3c936a0930232fdfb821210430bcd1b11bec7b9c09c00c6"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "a30d96a1014a0e71aa661015ae56614e9c1bc20a671ddb38099b78515faf1d67"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "49a63d72be2fc0e6aa6de315ca626d27816fe9d584a01484daa694221f1ef7e1"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "b87779810a9ad8f12b7873117602fd10636cffa08f34249c1c2c1bf684773741"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "7157b10182a01891fa236817fb67361035218e2a5ba075ff8dc09947d8cfcea1"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "7d2138f54d17995fb8af9c8fac676e30739e963bb43841cf60ffd9fbfeb3a4ed"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "0f9b8e38cf692fe6f5d1e1a9bbf50f4e7a82ece1eb5cd9bb760705c96c6a845a"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "0cf5a60fd25915fa802d606ff0590a3288572b32e649fabefd6cf0d380e91da5"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "e61c362d9bbfe72d0a432a36e15fab6eff27c40dbb2f2d4ebfb6c784a906ea0b"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "11bd7e9fec5100b3a85035a0271029958bc30af1e7d603a958765682f5fdc99a"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "0880ae2663173eaff6d84d33e401129ecfe6cf0f696737284cc723c895d46c1e"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "6227b9e027e9f7a68001aa1fb949627e0d1682faef7d4d376d25c6c9e9e5be74"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "697ad15361353eedc0168ffb5ffcced3599c88fdc89e5f58b67a760532eeb8c8"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "46a47d3b7242875736a7bb2360ea78acce7d422314751f125c446c10e061e8f3"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "914044680ec0eef5afa07d6f066ef91ecbd98226a6e34041954dd8a7c294c9c1"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "41765c587a9f579ff0c6286eaffb748efd71492cc2146ea5578f2d2f1d999a05"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "bd04a01f3d1971b84657213d3ac954027efd5e0486e2750be4bd8b0a077bd816"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "f8ff2edbf348d59ba5008fcb1a8e2bddd02ab423776fdddb189e8d44efecc480"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "e4c8683b9ee72f43a154af1b5b98d73cda8449183eb38dd2ad38c76fd9ac1b7c"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "4d7472cdfd4de7ac45dc68aef13c4b309c902795338f7dba4ce28447ff6b849e"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "b8809ca67d0565e35cb93a6f5286dffc7133cbd53aafc3bbfe6a88b335982fb0"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "a0581713f8d9c2513e5651b368e6cf41aea628a6e2132add29eb181ab02aab19"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "c1b04693a0b978351582a0bff172e6fe96f7d6de8f18216a86862d367c90ee26"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "e7c4012cc944b6428d149bf78098c76f70c75654271a869b813ccbd6bf87e9a5"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "0c6906b6fadd67e910b9d945d30fd630acf105dbd5c1c5bffef04c23c5b8031f"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "dcd0c3f68ebd24cc9752ad321545c1e2967a33ae4c417a5a321d5fde221d186f"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "c88e5b437b3e98f258b2aded01545f84a22f7aedbcdafb51d407944a9aa04d60"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "aaabde196fb3c3a0bec8813e5d25b24cc3da4019ad3bea078210803181af4057"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "c53c27876a5134ec4a356f79f74bc970a381f8682646eeea77245885b0851412"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "136a0cd2e3e72183c8ad1e5ebf7bdd4c60eb8d8d78d6c3fac4f0fa7d5a5b583f"
+        }
+      ]
+    },
+    {
+      "person": "william-kaelin",
+      "path": "data/people/william-kaelin.json",
+      "locale": "zh",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:34.103Z",
+      "actuallyReadFileSha256": "978e63b28458b5e2f84513ebb5d46f6fe2b150066fd81f62505818619a881c37",
+      "currentFileSha256": "978e63b28458b5e2f84513ebb5d46f6fe2b150066fd81f62505818619a881c37",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "5d5bf6897e0747e1f0ca9f4f1cd18a72099a34a99b96f59edc9cd7383ced7ffe"
+        },
+        {
+          "key": "role",
+          "sha256": "76a700b08c7c9d4df2442bbfcaf26cb10b85d2e557bdd101f8f129ed12a9690f"
+        },
+        {
+          "key": "country",
+          "sha256": "58857e5318f3090b61e8b0944298c0cb60fa0e2cfb89a34e50da12915a3efeb4"
+        },
+        {
+          "key": "summary",
+          "sha256": "c12ca7ee71899b3678077430b51a56a80e10351993a4a7470c019ba58cb7dd3b"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "917cd99e50074921de0bd1b2e3371447494cfc393e8cec0542939f846ba601a6"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "a2a10b06b13d7ca13024802bc0a98aa824ea89ca201dc77d30901679c1666ac3"
+        },
+        {
+          "key": "tags.氧感知",
+          "sha256": "8021191ae10faa5badbb0df31c2fd803c940995d980c83877c26a92ffaa7e73d"
+        },
+        {
+          "key": "tags.癌症生物学",
+          "sha256": "462c8dde73de88e871f3b0c89fd4780ff9d81bf1cf050f5dc261f468872ffaf7"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "eea91051e49b974be88c59a11e543a1d836600996dfc39e7f88153bca9c1dbf7"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "826422d48c7125361034dda31f13ec7e390405452a3ef54e2c9a7cb9181507ee"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "c883995ff5ab5961b4f6df2640a3165280e1dce1b8811323bc71c29ff3ee68a9"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "3e24cf42c3e096bcfa0867bfa841be0dcc7f12241670c1fdcc831abca4925941"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "b0b433f9d191ed782bea3701f9d473bd3d75e2446e136c632e36cfe8c645883a"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "d6897457f7c1586a6405083ccf9187829f09e1105fc16f512f5fc4b43a50a176"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "b4c44e06ae960091832727db123481edd406f007da67d4b6e2e6f11b808b1a65"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "7275c9ae91f09f0db1eec183dea910068f1345cba1e0764dcc7da85f20ec4d0d"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "67dd687a18223bb89781bacacd58bb2663967e51f625c6e56881c985deffece0"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "9b49281d62369f69b75220880182ff462e977c08e18201b9b23344ad43f9ed81"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "fd729ad0729a4971bdd634aab4cf5cb02c20abc015a2acdade1abb3668fd68f8"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "871d32a4724b224a1a329fe00ced2aeff3ac1e6e32a2d6cfd7bfe830844beb36"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "347d988ff5083fa58508c39534416f37d319ca396ebf6902348821a1508a30b4"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "cbcf21e584a76725e104b089e306dc7bca75b0fff80bf64f3483a8de0eb9272f"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "939e8670e69fc4edb6d378d92f73c2dd92683d848c16da2f52f9d52c60f22833"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "724b1618d6c18bd77dd0f56b180f8b13916790f9606b3a9972cb47589da820e1"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "c016649c9aba190a5da12a15c4856192a85b45101281249ad6d2b8e267446f8d"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "1fa1d711feeeabfde4d495e0732920f750bde34ae2fd6756184800e1bf034542"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "c0ca91d0f9adace7fb98121c4a9bd9471c41fe30fb4d1a450f132f80e67c69bf"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "ea72ec8e135c9d60de3690dc5da11aa9b9da0b1a086ad7fa778aa90bca9342f8"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "e453c01f38804a38db14bc289f8e3b9e069bed34c5b6d944b2af35b8f6f6b1d7"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "5c2f70bf6e38405630c19ebec1715a2438fb43fba48afd5b86c96e566c27b2a2"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "89d6ef65dc8148093927323610020fdfad93e857e51cf49b245d4ad3758006a4"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "391e3f817ed4bb4feaf8f988fc6037388c4d815705bde0156b8e58eed94fdc06"
+        }
+      ]
+    },
+    {
+      "person": "william-kaelin",
+      "path": "data/i18n/en/people/william-kaelin.json",
+      "locale": "en",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:34.103Z",
+      "actuallyReadFileSha256": "0432f985f9bdd2567bbc05b5a7eb8b2d936bd51ac3d5c90b48fd737026011ffb",
+      "currentFileSha256": "0432f985f9bdd2567bbc05b5a7eb8b2d936bd51ac3d5c90b48fd737026011ffb",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "c80b15fbd5b160410de435f3dfe5806a59ba01401a4360d1a280fedf072fdc59"
+        },
+        {
+          "key": "role",
+          "sha256": "73662e4da37baca6ee6898cc57bbb8a79493ac6605751274602b8719d462754c"
+        },
+        {
+          "key": "country",
+          "sha256": "49dca65f362fee401292ed7ada96f96295eab1e589c52e4e66bf4aedda715fdd"
+        },
+        {
+          "key": "summary",
+          "sha256": "4e784b389d5e9ae112a9500b9d13eec0f7081cbbd244005711e80bb1cfcc2ef7"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "1af68cdde1884209e83cf2efdb5a024adf550664ebf0b763d3342adda7556c91"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "d6ae17d52440fe3beb5b1eaa40aada1804408da1626c120c24d9363b24fa5af1"
+        },
+        {
+          "key": "tags.氧感知",
+          "sha256": "fa812cd3c653422ce7df660f170fc422035502fb7658c49175e7c238474a9c9b"
+        },
+        {
+          "key": "tags.癌症生物学",
+          "sha256": "2f9c64302f5d5e82885d9facfa663a948f758577a635c16605d2125a4dca0d81"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "7dafb93a1ab9a37386d89d9d9df34ff7fcaf4e3c880f7135aaf0457d14d0d65d"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "08495695554d765449feb566744eb2b563ff6ca19f6cc7441ae50c0a63665e15"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "512ab3c6b9869577bd4474c56b88f9e3f1c40c54d18e8e5a2329821254d362d2"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "5b0405eaec8bf4193fe345cd0c3ab653005a17485e4d725886687282c4d5a5ea"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "d366553415250977907fad427d31f710f7a0e1401d27e1bead8ee63cf09e1a49"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "8d99ba4a69fc4a90cfc0bec5fc389db2ded7d957468a13362153fac8bfd220d1"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "20e8495442be117401e96bf4aa997e3abe87d2213d9b5f1e19de4f828a63b4ab"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "1e8b6c83b2bf983b60965faeff41a454cb85400b76c8d655f4a536bf38a46202"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "c237165a2195ab5189d0b7a17f9fb7f43103c3c53521f78fad6e8f8fa96af04f"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "3584b00e7cde1b3d73ece61aee22a52c816c12e924b4aa62591491649fc8290d"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "a7e3c409549780fb51fb4a2255ee7d91b712e098a84a223ccd11261f736b117a"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "67004c216cfe31672a4a4745cd338621bd2aa7314c18eb06fa71880d68d8f659"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "9f28c88c0c463d384ea709b8bd8481403cb3e19eba7e1eebedffbf56151ba07e"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "171c20d3d6d05063b38556384906ac1f35c237ac8e03a887b87ff1f669199e00"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "16e38ba3241b0fc4aa63ef5122723d4f7ee6ca3effd8126a4d67b3a23d2a0f56"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "f7dba92a97fd4b7f6739923cc5c24a2ad4cbd8eebfbb6a9e12b0a69e44bc670e"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "2791d71c8bbf1e7c3ac3b18e67ce3407436fc027dd661578384a24b7821be5ba"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "5b8ce4437151e41ff91763d675f98645612028026bc1216a1c58798732001285"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "869a31488fb2be20523133853b142d0626bf22474383ee2a21754bf858150c91"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "30fadd5c5b62b2feb800ff9f58f95032b76fe2e1fb62d805e5a2ea1d11f73e13"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "2ac1aa2d34fbcb6eb5d9733d51d2bafe65518edf3652065f11727f35fc104166"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "42868cbe5ace8bf89b9ea5bb96142c945ba8cb9e0b2692498cfff430aa1ed56f"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "cbf865aede32f302828bcc14e7f76b16b62070354f1f0e41a4de4b4754d24ac6"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "992bc4cab9b6b82a95c475d11bf515a59af5c5af279daf6f32fc764d62b3d2af"
+        }
+      ]
+    },
+    {
+      "person": "william-kaelin",
+      "path": "data/i18n/fr/people/william-kaelin.json",
+      "locale": "fr",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:34.103Z",
+      "actuallyReadFileSha256": "6dcc9ccd78b68e459e4ea552c14699c5343d7b2717fa7519160c46210223da1c",
+      "currentFileSha256": "6dcc9ccd78b68e459e4ea552c14699c5343d7b2717fa7519160c46210223da1c",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "c80b15fbd5b160410de435f3dfe5806a59ba01401a4360d1a280fedf072fdc59"
+        },
+        {
+          "key": "role",
+          "sha256": "23db9e47a22ae271253b2723974323c2e5a607fd4dbd07b9ad32e5e796f9b5ab"
+        },
+        {
+          "key": "country",
+          "sha256": "a9fa54846693fb2c1513387b4cf32a9952f76de909559f8301c6f5b12bbd7adc"
+        },
+        {
+          "key": "summary",
+          "sha256": "eba11f9b171439f175b022b6126c7e3151b3d59da6bd8045f5b430e733ba1c48"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "40a434d32ee2eec737c10bc8b76ebc7fd6183f5a6972851adf0e4a0f85d3f75b"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "98ada43f035cc9103d19fe009cbe2431f30b32fcd50066948755842a60a82a60"
+        },
+        {
+          "key": "tags.氧感知",
+          "sha256": "c0d9bea72fb7f773616bb7905b9981b212443e6dde3606d54b2a5f1feaf0c3ca"
+        },
+        {
+          "key": "tags.癌症生物学",
+          "sha256": "fa9afe3aa8efcbd93217cdea97fd6ab73b56c9fcd81ba5f5e8ddc790e04b5889"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "e3ab47004e9d96b6f3c936a0930232fdfb821210430bcd1b11bec7b9c09c00c6"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "4d73b9dd65965618b607485530e266f00ac10dfe19bb38fa95e08ce08cf63af2"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "49a63d72be2fc0e6aa6de315ca626d27816fe9d584a01484daa694221f1ef7e1"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "bd155438d4d016bed588cd6f7e69b0ac4eaf51b36f5dc34ac84933f88c22a46d"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "6579c06ad034e217e8f1a50957193ec1367f0902c68891f3e82da2309f99c384"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "8eeeddbd9317c5ec39b4fe1de1fa5d592579f8d0c568ed1752b35d649d0be3ff"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "76ce0e527079b2a70eb1ff4729cb0502f8aa22c6bbba7f08ca534c29f5c94a11"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "bd42dc2626401925093fd40107570ca861680e04e8b5035d6afae2301e880ef0"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "33af17b6dc9291fde3b87e75099167ff5036e005bfc51fd593f06794a0204632"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "709acdd0e72f9f78f4a3f15fb74ff3c077fbab7ce644cc0fdee30f67840cd569"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "d6cac23c387e19cec5f9f555239b76a3d1c4cdcbcd11f62f3a5ce0cbf958c8ca"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "358090b4938cf8c0b36f384e9c69b977a518b3796444c64650e258a71e1448c3"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "78bdda7d63c3cc4c9c6eb0276e0a7d236238bcc8190fb8620cc6ade03ca2c586"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "9b6a9f7c6e206db89f29bf20c748890cd65e9645ce86e8bae0e0877516a257ff"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "8a5cd1de4a5dadd5832ad6515c35811061bda74b4f0090e3381285211dff2014"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "d700fbadb44b478f0a835491f2e049b505ae2d709579ec3803f695234f3afeef"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "2624ed00e7c64828b4dbae590d97313054172bb861713dc66763e7c08f721305"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "d6873a8d1cf6fe66c5a6bf67154e5587f31609655e29315a9977f83b4b5fb147"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "efd9078250bc61629616482587bdcbff99d41583e2015012431b23202116ce37"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "f39cef615c4b2cb5377bdeabab84d7530dbc7e6bcf0185dd5896cb477c525872"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "9cfde56748dd0142ddedf5821e6b3ac8dbd0f5837c964fd6d85b794eee7677d1"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "fcb8a52f689c62782047f6aa086819fd06bd3a29a5a45252da003bf88e50eebc"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "a9fa97396358ba4f4783518231f3ac92640e43e8f04390342efea7fe63d89110"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "f84049e78f4cb007548f3404b40adec0fa76b09dd3a528e08b84039e3d2173bd"
+        }
+      ]
+    },
+    {
+      "person": "kaka",
+      "path": "data/people/kaka.json",
+      "locale": "zh",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:34.079Z",
+      "actuallyReadFileSha256": "8b3201b0efe28463f3f345aea2d974d6672314f6699a8bfbc8b5d66ead106397",
+      "currentFileSha256": "8b3201b0efe28463f3f345aea2d974d6672314f6699a8bfbc8b5d66ead106397",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "bb2b5a18616006948fceb100a5fb6f051531e454fff9b6f1bb91f2b634bdacd8"
+        },
+        {
+          "key": "role",
+          "sha256": "f98e59d980b4f9de832eb575ebe92137588b205258d46259a30f6c484764fbea"
+        },
+        {
+          "key": "country",
+          "sha256": "b03e11f1b0d01ad6b8f45088f0d2a80ceed8412e542b76db4fe2b336db3f2aca"
+        },
+        {
+          "key": "summary",
+          "sha256": "7f21c05b33181a128a786d8b1bad7c6a9e27084c65c174e786e49c5d95e73ee8"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "917cd99e50074921de0bd1b2e3371447494cfc393e8cec0542939f846ba601a6"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "7b5fa5d2239ce7e8aecb0ed45d29814f88632ca9b4d5fcfb0c063db70084d951"
+        },
+        {
+          "key": "tags.足球",
+          "sha256": "27a60fa44a5333bf7a1d37b68d3a67f3a2fe1e621ba872ce0fd775904dcbe8ae"
+        },
+        {
+          "key": "tags.进攻型中场",
+          "sha256": "c23a18e05f0207357efdef5b33ff9a99e68bed46c5744e168135696ccc3565ef"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "eea91051e49b974be88c59a11e543a1d836600996dfc39e7f88153bca9c1dbf7"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "62d091f7b20fe0f517d170385a492e2543d487a9b9db7f4887e0788b4e450b62"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "a160bb713b50b9b14b8f1826815f8ed81623ae77a3c463b8f1388175995e1fbd"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "1b923abb31a0c707e45fd1537bced999b98bf11ce7f3e25a409502d7b839fc89"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "f4fb93afc2b25aebb739cc8b3099d3413995174a82b218b224faea3f9ee6ce84"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "39fdf22f6fb40b7b857aaba8cae8b145f1aa3e2899544eae648d55179226e2de"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "950ac858f965640db68ec16c464f7a393e63af7f2268399a6a8499ca07f72031"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "207a92fa0cd5a4767540c302278defc62517c5f8c6caa6397c15ca96a8bb07de"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "0ff9ef994668f35a4b8331cf407b25d1a6209b53aa7e8cd84bb3255acd7e2381"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "2c0adb197ffe1066cf2f262db22ca01a5381f9ab220b54711ed706ae3f5b124e"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "601416d077edc9eb536379b3ce60b0b4a5c44fc375e0cca8b859c689c6c1e08f"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "034b419f98cd37da1788853b11689b5a58810eb7d378c0af1982540d2134333c"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "9ee5ba925e826a6da4c6d75748ad3d6b16fda0bb5dbae3ddbfc7eb20104e4815"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "675a70509b1f0f4b1ed988a2c9dbb8d7ff0fd8a45e8232952ee9c28670bde745"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "c0abe3f351f9294228b8d98426e9abf43765e46f18dca937285d066dda85b7da"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "218b11b02edb04b00de6e19216b7464a7a581481fcd2098a7c9ac9b3d7ea98f4"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "a5d5e4055ccda0f550f99bcafaa99f29c03c83153ae1536013428221642118bb"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "686fa5da7e62715d2727783dad3046d7ccc88ddc5091c8ce9000650f14b7c90e"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "4561e69772f3a96b2c862d1c9484a49516231dc9a1f5ce90eabe5bfc64cd314e"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "64f4f197387d353fb4894e36692f060237a629367dfa7f92582e6b7492ad5d01"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "43f8a3cb4961a34386c4835296e2e6ae4a7d23272f9efc3e1b9362c085d9470b"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "337e0acb7e5693d4c8d5bce8bdb9708df3fff8523c6e07bc0571bbee33ca1e6c"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "f3e22699db7f3fb7b975aeb0e123b66a3b3322798dd49ed1d2ed7947adf5fdaf"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "976d60473abdaab38ed520ff0af71e54d322e2e91920bc81672059841eb45a34"
+        }
+      ]
+    },
+    {
+      "person": "kaka",
+      "path": "data/i18n/en/people/kaka.json",
+      "locale": "en",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:34.079Z",
+      "actuallyReadFileSha256": "b5be01e940a34c729d17f15204e3799394e93ff8d16d7b7e65b378cf8d0cd105",
+      "currentFileSha256": "b5be01e940a34c729d17f15204e3799394e93ff8d16d7b7e65b378cf8d0cd105",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "fc194afd56c3cbe9b2785166577e05f2fb38797cc131109dbb230c875b9a6f10"
+        },
+        {
+          "key": "role",
+          "sha256": "c4db8eebc0231fb0b55daaf324a578e19e3bb45cd186db0c5a7be26d944a23ac"
+        },
+        {
+          "key": "country",
+          "sha256": "853e777c7edbac92012620c25a7e6afc2a99b4416c88c6a9a23b2c5ece948570"
+        },
+        {
+          "key": "summary",
+          "sha256": "ac13be858f854615af81f81c9acce8a3b5cd137b391e70e5e13113b4c3bcb2de"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "41dfde740aab163015d636965c911ecc478b56b892ab93a8a9fcafa76554b327"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "b3ad7cae50736947606f2dde9e41bf13005ec2a69d760ec22402a629a5c86ae4"
+        },
+        {
+          "key": "tags.足球",
+          "sha256": "cbe1b7d7f446e134f78cefe973dfbbde9969b81e541853b56eec04a77a6505c3"
+        },
+        {
+          "key": "tags.进攻型中场",
+          "sha256": "309161965744f6e3353975e31804defbc2b8cae2b755d504506a43f4a874f170"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "7dafb93a1ab9a37386d89d9d9df34ff7fcaf4e3c880f7135aaf0457d14d0d65d"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "76c641703c4048367e8843c125f4ff369e62cbf675bf7f32a707a7106c80bb7b"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "c17d264bdb73c468e93e0d4b2821fb42912f740435fd7f7cf2986264abbad12e"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "7b9d5c0375ef345c42d0a41241db794e4ab959a3511799756b4bd91c353db168"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "a0f42260fc5ff6ed2faf23774fa41f0fd86e1ef894d07215bc5c68dbc832ca82"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "3986f82b35c40ea1f06bc01a7edc1ef531723423b2b1bbca4beadd784c87171e"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "c728a47d7a3dc0bf99f5f259d82ed55bd8918ef850efc448e4726ed6ca1fb0fa"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "c136a06a42d7b1942e672cb2f94e5847c9f703bc2f942676f58a05161b32e2ec"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "a5cf3d1ea56f64f54f00f327e3a6b01e86ae1bf774606f1e3e7b149a179c0556"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "f11bee18f7b2c962448155f10fefcc2f072f64314be63b853f5c1251ecd61152"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "6104b932987881d267ebcf481b8952f06a89665ca0034cdaed1f817b5c41a2af"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "a03df5dad9f4496647879353a22c01f3e63682bc2afddce9288395918e152e1d"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "f3c7072b18220a5a20a6913973ab38191594a6d466317a9137af5b10a9584ac6"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "865aac74a6cf57c816caf1529b92db766319b5f5878b26f2ed4c716616416bda"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "f14cf8d9a21e044cbd3cd17c2c0b38b420872ec879e02f0615b5a5809571c2d1"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "440618d13eb0a3f0bca16b3ffe510742ff0acc58f2a1c021daae5ee29cc7fba0"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "8751d21241ecddc102f0181c4d5009e2711e5c13aba87182aaffa14453ebff0a"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "3fa39ebeb1b4596f230bb9ec73f10b4bde586c197326d25e548b05b18901da13"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "9995a78c96aaf497cef4be3ac84d6691b8d2174a72cdfb3c0c985208bf6d04cd"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "ebafa0261b79b013784abbe2fc51b1ef02da4b48c1c227db977278e391217666"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "2949c997fe1c5f99f4710c4cd328b70be2a33970d21abd05762e720f785de6a6"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "11938ff079cef829cc72bef4ae66c892b89513e91c5da47745c6f994b4bb4ced"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "75ee939d675486f19e3c80bd1ecd52aad95c06e580987a826bc3c7911d87d185"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "74f744107591ddbbeaf0b2d1727e90c80708b3a994d4a01c6772b3cca1e7cac8"
+        }
+      ]
+    },
+    {
+      "person": "kaka",
+      "path": "data/i18n/fr/people/kaka.json",
+      "locale": "fr",
+      "scope": "all",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:34.079Z",
+      "actuallyReadFileSha256": "6e85a1ed64745aa64f72790a610953827104baf111295efffd4c3c12668c3554",
+      "currentFileSha256": "6e85a1ed64745aa64f72790a610953827104baf111295efffd4c3c12668c3554",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "fc194afd56c3cbe9b2785166577e05f2fb38797cc131109dbb230c875b9a6f10"
+        },
+        {
+          "key": "role",
+          "sha256": "55c6e5ab5ca70e1278f274d65b22e30c30daf8f60e6d7e90e680749ddce0db10"
+        },
+        {
+          "key": "country",
+          "sha256": "3e61bfb3fd9dcf65692d4e0f4c0c49af08066b8942e23b898d538eb5c083cc03"
+        },
+        {
+          "key": "summary",
+          "sha256": "bea8188cf7c3b7cbc4bd7c16e0cda0e84cee33e6b74e8ddbb26c93babb5eeed7"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "54d3fd358c3ebcba51159ea11e7c52370225024ddd0eecb6f95e3220beb05904"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "f9672c57610eecc53d2a6923cf33b696b3d8a66bb7494ef9912bc4933d537f4e"
+        },
+        {
+          "key": "tags.足球",
+          "sha256": "cbe1b7d7f446e134f78cefe973dfbbde9969b81e541853b56eec04a77a6505c3"
+        },
+        {
+          "key": "tags.进攻型中场",
+          "sha256": "927d15c87ab92e0ee1a654432401063187a7b9c9348b7cddc4c2d62279b84df6"
+        },
+        {
+          "key": "facts.f1.label",
+          "sha256": "e3ab47004e9d96b6f3c936a0930232fdfb821210430bcd1b11bec7b9c09c00c6"
+        },
+        {
+          "key": "facts.f1.value",
+          "sha256": "c40aba4365cf3a0f9c26587c69d4cc2560877d13015bcfdb30b407882d3516dc"
+        },
+        {
+          "key": "facts.f2.label",
+          "sha256": "43ae384aeb176813e4c3572984c0fb4e0e81bbb222b0b345ac267506270ee123"
+        },
+        {
+          "key": "facts.f2.value",
+          "sha256": "6b09964e034e84fd6ce72b57ce73b9f83bf8a1937b2ed124b5eab3b6c75bb40a"
+        },
+        {
+          "key": "highlights.h1.title",
+          "sha256": "606b4accae2b8256217b67b2cb76cb8d01702e53b17de38e3339828fcc7b9df6"
+        },
+        {
+          "key": "highlights.h1.text",
+          "sha256": "ccd6731205d1998f11db1667f4e84de6908ee42827b067c84c5ecae81a256067"
+        },
+        {
+          "key": "highlights.h2.title",
+          "sha256": "d228d40d06fbc1cdd86624f42f0896a476cb6c9c78f6e6a5f0cf57510ac60d91"
+        },
+        {
+          "key": "highlights.h2.text",
+          "sha256": "765ddd5d5209a3e5ad9fbee404d6281ccda783450af4276ebb6f8d5faa72fc5c"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "22ea816e0c16e65399d1819f59b83dc0d61e7c87ca2d846b7b8ac32c0c7bce94"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "bfe653a88478bb1efaf7b9c9f0181e0517fd652d0996bf49986f7c5b7baa8638"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "2a15846e119b15c4c4a17d73bfdecaa64005f04cd765a8ba826964d7a8a967f1"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "e2344aed34c895de59da801494182b0b5a87d639b7354f55bc6416dbd7922675"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "d8b73529d786618afbd20afe558d70d6ebb920da257f4df66e85da75a9766f3d"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "57b21130074d9cd8fba0434abc2c47fb8e5c1ad88dcfe89dabd93c4cf60c241a"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "5f82c3017ad141ae7db49b97821bf19b0068c170c49b33b84a9353853fceee06"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "695b75954fac96e020f426a80497e46019a3433eb8bc92b02f70b65c14240fe0"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "6504da3435e04b728481fbf7a40439b5d39b011bf9ca42bcaa9aa9ba1931ecf0"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "17bc082d892d7f9bc5f51a4fe011c5c432e36317567e121580e65c6ded0d9022"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "db74524bbd706209bfe1d1802a8a247db0a1c9af9d971381e127a498db1f3f7e"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "254fbfd79867348db27662141408f3b18a03305fd5315e3d391eed718d542e85"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "6be191890ef2fb392d75027c5a54c6e64959eb15592cf5696b4acddfd94133b9"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "49cd340ecdd4e87d9d5f8a0820990e336bbb2cd9900be8e046a61377653b69e1"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "89def424e5d7a63c7882184bff865e6396676728bce1729c4f966ff34ae63e1a"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "04bac03c78f1f1721249fc3c08813cfd59b074095b3e64d0ec0792933aaa2453"
+        }
+      ]
+    },
+    {
+      "person": "yuja-wang",
+      "path": "data/people/yuja-wang.json",
+      "locale": "zh",
+      "scope": "summary-timeline",
+      "actuallyReadCaptureAt": "2026-12-12T20:28:47.513Z",
+      "actuallyReadFileSha256": "d2b483baecedb2af66d1a6b40b5a99694b30a8a6e2f7b9bb424c2d4e7cd1729e",
+      "currentFileSha256": "d2b483baecedb2af66d1a6b40b5a99694b30a8a6e2f7b9bb424c2d4e7cd1729e",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "35284f1e98db91f88158606196da7f5f68f94868c50ec58d013ce3c839f58f7f"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "2cfe2fe0a6f20d5e9e0cade0ab40de0f8c171d7cf22957f046a3744caccb8f33"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "f3baefc29e9e93c3974fb83094604946279bc39a45d6b1f994de1b9fc5136c68"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "667355f6457ca47912f6f13974369a459c2507454918c73917c4b264ba86180a"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "d3b8fc137f6dfd8b9bd58ce63624886da2ed533d43d65c3996357720432c6ec6"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "3b4fd24694e0af77a072a205d2cd733483afee808c477e0403dd39ad0b5dd7c8"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "df6e0811a5c527f6ab3dde568baf8b171c274690e550732af7a2af3d12dd2c7b"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "163ff9a61cff900d1f91b9f0585f81f36d5eb748c9553147c106532001286a6a"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "8bccc7a3979ba7fc75037d6d8b0ea96652a51ce733b10af2a9442c5fc03affaa"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "8201051712b907a15a9f42c9d4404471cd3e4109e34f5282729e69db6d431520"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "0a4eb536b8ac66af45409ee5c5093cc34d64641f453c75136f5e9c43657d3c57"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "15831295547437f81b7c3aeda041681fe412885dfaa9e7ceed43ad55b3eac0d1"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "f0135c731ae128203a428999d7b61df6760a88d609a27641e91ce498c841b708"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "2160ec4bb8ae3013b816c46fc20ab0d8062b64b99f9b8e2a24ad961ca87bb026"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "49597e9cf7460a5a05a15a8796156963e74617cecd9885ca2047491ea484f9b8"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "a7f65d552b481f9e874dfe70bcb56ccd418629fcfd24312ed67d1930df825683"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "6be24f6dcd62fbfbfc6dc8120c30efee97f4eef0f8d7b21d4f95264e272a2cd5"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "e9283bcea6261295f6f320c6388e1266c5804acbb8f132c9503c279c6654721c"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "51cab82ddff9fda4a810872fc0dbd6a480e97d00a057aeec006162f8ec988fae"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "6cf5613bf009d7d5223e27268155c366a01b92c11ab14f2e28811570dbeeb050"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "f4e5a45058ccbfde44a017b99803591137a2d94087cadc0d5cfbe85429514145"
+        }
+      ]
+    },
+    {
+      "person": "yuja-wang",
+      "path": "data/i18n/en/people/yuja-wang.json",
+      "locale": "en",
+      "scope": "summary-timeline",
+      "actuallyReadCaptureAt": "2026-12-12T20:28:47.513Z",
+      "actuallyReadFileSha256": "ca78587dc9617ae5021d5dc32720be180a3ed112c8f1f4911dafb70f0ab576ff",
+      "currentFileSha256": "ca78587dc9617ae5021d5dc32720be180a3ed112c8f1f4911dafb70f0ab576ff",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "25305c07791c39c65fbdcfc3898fac9452cd7a86dfb973453eadbed193c5596e"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "489ff5d1737391d2bf16ff3bad08bcde083e050b47bab5353b20f17e1d7954f7"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "10008b14138bae6946d962474b92dfee2749ce4a636e000075eeea05a1961a07"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "0bac83d545ea64147191977caccf0bdb75f34f4f0d8e158d6f2f947631019847"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "9938543a4d86a342a6c5a8614d3c800d68907d7eff43dfdb3cfcef42e092eaf5"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "e6e72eda404303d6c30735baf7d8a23f6defa611222ce3526c9d30143e4a91be"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "3f128f29552c2911861af26ea28dbb4ee453b3cb51a9ff3a883493ffbd592751"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "dcf1d5555924c6077e8a72dccbb4bac0e0c60a046652ed890000b416a18a0585"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "0642b9ba3ad2b879bfc39d240b3bd29a6bd8738a678a97c783350c5d97a90d7a"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "f56fd1c4485e9e611e37de555f7e8a0ccc43e209cdf0665badc72509f934b0ef"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "ccc71907d2407078c1be987208adb927a217d8f4e6ca92926bf9abc1b43302c8"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "651d1eff515870c3fe7cf469bfdab6cb6dc2e491c5f2a45e327c8d1ed8f409c9"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "49b15beb29211e79349a316df8c1c113f9c0bdae328d88817d180cbd39ee8695"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "eb5dd5b4c6aca6c987d347316d09a53a43b9124db4e9f1130c8bf95fe7956334"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "e4e1a136c4bb5717e9303b7ced9a62edc7b5877e99841bdf02d5066bb80e7178"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "38c5eea30501d90c0efb2a1e2782d91d0df533fdf6e3b70e25f4622079d24202"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "9ade343072498b4559f15436ce4caaa49e65d46a8557d45023833238a5d42a4c"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "f37ee6300b25494d8645ba8c058238554a15c875c78e6d882c49b6b6a2982b2e"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "0f90d05faf752d13519754caccd6c70a76e97c60fc21a8929958cf964ca998fa"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "039a65d14f9bb650fae24bb1f6d93a96d8ec4faa10c2759fbd758e9a3ea6a0ca"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "ccee44b309cfe0fc480a3719a3cfbcbc4904f93dca65e25b151600e3c67bcfe6"
+        }
+      ]
+    },
+    {
+      "person": "yuja-wang",
+      "path": "data/i18n/fr/people/yuja-wang.json",
+      "locale": "fr",
+      "scope": "summary",
+      "actuallyReadCaptureAt": "2026-12-12T20:28:47.513Z",
+      "actuallyReadFileSha256": "54d046318c02ff1f8699845334257f87dd56fa595ab4bf485b8f39b01f6538a3",
+      "currentFileSha256": "54d046318c02ff1f8699845334257f87dd56fa595ab4bf485b8f39b01f6538a3",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "64f7a79a6c6c184183a90433fe9a32e5ff1aebe01c73ab1ad5540e634fe74a1d"
+        }
+      ]
+    },
+    {
+      "person": "cindy-sherman",
+      "path": "data/people/cindy-sherman.json",
+      "locale": "zh",
+      "scope": "summary-timeline",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:40.685Z",
+      "actuallyReadFileSha256": "a8877082355016531d34bf3c5277fdc68fb9439f0951f90addd2ba4fcf39a68b",
+      "currentFileSha256": "a8877082355016531d34bf3c5277fdc68fb9439f0951f90addd2ba4fcf39a68b",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "434b277f912358d5e2ca3c072b2eefda0c6cc31d1c6bec2f7e8518420b420874"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "dbd198069206f9df426f080984a3c50b6f36c6e093ed4267f9630e9265f7c0bd"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "cc10a2e8f9c06f3e6d0cba02e6cfdfdd194dee3f72f377ebde276dde914ca5a8"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "4013b52b4de1df07fadf471d5ee6f2e7561dd20070ab0aa1fe4a124d7ca3bb34"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "2df0aaa361d44e247601845b0354c80b48b19f92d3577dd5fc4135e11a180183"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "5e362cfcf865b5544b3b73b4af88c3912249f3d3554a3d1a0d122e15f4b0f8d3"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "3833a3abd9aa6203c23017459d9b0d0ffcd50ad9fa40819cf507de1e3d41f08d"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "b710516ce978a3417397fd80bfb368e92c9d45fd7b771706c6a2bb34dde0a163"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "4fadd9724c34368be9bc71cae0d9b764d6f90be77739bf4f0a4110c31860f18f"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "d2800de4a653e310abea1a1a3b49d01acca0c2c91eb3ac0ccce7c9b5206f945e"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "3af82e840c0c270c4ba607d5966f09fc416a1b5ee4335c7d19aba866814ba8b0"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "f1c97a59e1d609f148ac5a649405a0dd50dec49f4ddc2995b54962235b0d48a9"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "ffc2181aebb1a4605da4ef7aabc62a238fc0661714bb4db8614f2bffded7b4ad"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "485cb608f0866684dce5c651481510590640c7345b6eba53d28accb2aa6b4593"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "b644bb1e764ce00e5b83a551bbd41a0bf7d4cce168662156704d763095f17edb"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "21c2cdff274e71e82860fc489f9d527a741d337b65c4c1296a61ab014cbcda9c"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "9081f2046b93a784fe0eb0a515b8f70d4ee1e8be508a277c1a7103c9c2f9ac11"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "2fff2f76a3dbe02e3432ad95158a864c89ac71fd2fca1aef62250fd2045bf66f"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "076d69fddeb82237b4752aee928ec5d218790d81ec811eb9279f3af805533281"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "f41f21051fba8e2daba00ed0ce81faa7c6c484cfd58a5fea55cc49d11b2f0d36"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "6e8a2192fe2f4bfbfab2bc81dc64c0d3110a4eba39a10bf12fbd7dae90ddd10d"
+        }
+      ]
+    },
+    {
+      "person": "cindy-sherman",
+      "path": "data/i18n/en/people/cindy-sherman.json",
+      "locale": "en",
+      "scope": "summary-timeline",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:40.685Z",
+      "actuallyReadFileSha256": "5c096f298a06e3b6f84e0286ea2ba2a076a3de5a39e1676c1e6aea0f31ac21c3",
+      "currentFileSha256": "5c096f298a06e3b6f84e0286ea2ba2a076a3de5a39e1676c1e6aea0f31ac21c3",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "4fbe3da271d2e14d567e87905050777981e293e04fbd924eb6675a1eecbe606c"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "e310330498d77235f38b7c8eaa3b3984890d1bd26fcda341e831140bea1aae0f"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "224cb58f4c51f0f52ebfcc7706c3f29be28fbb910320b77a8c9059e605caa36c"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "92006a3eaa6d686afcbd60f5a7878e631e0dd06cdf70b92db756dc04d9b9233b"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "90a80087f89e5729dc470a2d66df3dcbddc98850f97afc2b196eed931afaed48"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "02b8bbba2a596739b52a7c107a9c3cd8e0b6169606a997693e4a59fc94af9847"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "c09b64b07e7b8e14b151a8d056a86d7b31e6426fd9ed314673cb9d1d75396358"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "0ca394730c9642e26cb80a6be8ffbf64dd4f185471750c6d50b176bb579859ea"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "599c5750c48ccc91aacc0c218ce6c76f5ef25242cfcb739f49836ef7fd512d8b"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "66a3e9bb26f8e99759a36f37fc488a09cfc1c57b12b4876a223eca1a27fb7ad6"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "6c2272da1c505d821cff04fd556d7a5dd9717084abbd243b71b2afdd811f146f"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "bcf10fa8fd663eb358f8e3859fcf4e2c672357c869ad8828aff7c8afa688613d"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "597738c8281a3f4797fec3721dd7946616e243499adf3525baeb82750e3bb493"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "8beca2046daa5b8eef57a9d390963a61cdfd42de2239a01620e879ebb5768b71"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "982a7fb7a6b9255af33f7975396c9887db636a6646f52eefd8bbc540f0d77a90"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "6a0fc834251a7145cf89fc0cd3159fcd374a76dd7286548b79c381a27bcae9be"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "c2ae8f6b25c8e14bf73cc48e44575a2019b0cd603fd8c5157457daa7cc1022be"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "e994a11eb9d8b4117ccd5f8b54f8f9a6293e9209468c562dd62c25da70b3d9d9"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "5d65f8c6b225a60939ef670c7cbaa5f3fdc78d753938ef06f823ebb357abc8da"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "48b2b4857744f984e0c6a46a0143b44b35a7702bb785e61d72ea4fffdbaad3c1"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "fbff3ce35e2175c86672b28af4471b8d260218cc1e81c739f522bae8e2bf02d9"
+        }
+      ]
+    },
+    {
+      "person": "cindy-sherman",
+      "path": "data/i18n/fr/people/cindy-sherman.json",
+      "locale": "fr",
+      "scope": "summary",
+      "actuallyReadCaptureAt": "2026-12-12T19:26:40.685Z",
+      "actuallyReadFileSha256": "c64f6896aa9c7f013047ce7a71166a7714e02c210e3ed7b995c73b9a92bbebcf",
+      "currentFileSha256": "c64f6896aa9c7f013047ce7a71166a7714e02c210e3ed7b995c73b9a92bbebcf",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "a2c7b2e12f6cc38b814adbd6acc1a37156a6aea32de920b3a7115a0c3fc70760"
+        }
+      ]
+    },
+    {
+      "person": "hasso-plattner",
+      "path": "data/people/hasso-plattner.json",
+      "locale": "zh",
+      "scope": "summary-timeline",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:19.187Z",
+      "actuallyReadFileSha256": "31bac3db1a8362e06f8cd9c1c330bb4d986e2a1d9945883488b614bfd3165f63",
+      "currentFileSha256": "31bac3db1a8362e06f8cd9c1c330bb4d986e2a1d9945883488b614bfd3165f63",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "204876faf2b72f54bf9c2dc8adfdcdb7cafdc992e4142c11a317d7c23009fe11"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "10f30d90271885b3356763fc60dba8824af33319524f83a0a5ba29cbd0fce391"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "2a3300c63c663a24468ad5f4213e74563ca5e7ca1a64d561402863c28c3a5d33"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "9e19de1388bedb2841f285cad458551d0cf17f329018691cca09e32df5daa3f4"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "b16c47f95571f4e28c76e5dbc9c926b308dfbdbf82fc6ea01c9c1a5d7660fbe1"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "86f3ed7715f5e370c73ac9e29b476d33fda517980ade399747705f32fd770650"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "68514d83e2fdfcd56b75f8b3a6ea5a0463c7c748d2546623f7175583d5cd240d"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "023679316a4b47691fbc00f2b55d802550c5781e0656a5eddc17991c54c1acd7"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "37c81194cf527538567ee66c78db9e7ee2942991e4632d4ed0e18ed420e1b897"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "fe9d9e7b89ccc2d2b736fc00717b34bbdf6d1c075b03d74e0b6b90051a067b26"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "0a4ded1d7da7a5ae9250ad21831e3de35178b3bdcaa66a2b530c02feca26d2fa"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "60cc1e917051a452e6abcda9b2e93846c37c1e993d67f28a2ea81eecea1d4b13"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "2525eb21b7e3f1b30dcf8087c3e65d7b7a55fa7f86212c0681eb6eaccc0bde87"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "4a10c75a640cafdca10b78283f614f9d1a0606937cfbb734892c344d5c1404ac"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "8cb2021ab326a8d5eb1b9a2fff65cbb40a8011c568af30cdc3067955121a7c3a"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "2714d0009f823ccfa1c2174132df63721b35b5caf5329a138b00c0df9d376a48"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "bbcd518d67cd7dcd6576123a9c3a64bfcbdd890aef0583fc18a7c74394c01120"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "5846de33b6ee58b1b9ff7c78c533db5fb7b1406a17b6157a66bea20609c0fc69"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "ba4bb798cde47aace5b5668f9a92371de23fc5d70141a17e8a7340a73934a510"
+        },
+        {
+          "key": "timeline.t12.title",
+          "sha256": "4c8bb2640ad81a15c00f063d39212a72ed74e464293c7a2881c29124741a31ad"
+        },
+        {
+          "key": "timeline.t12.text",
+          "sha256": "3b067977f558bffa647054c8b964a2e83bc1c8f7e7f580e3f79cc4eca78d8f2a"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "6f0d000d2e5398caf9835e091eb3ac99e2f2038b442b92969991831c9e316c83"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "ef934f02320e5dc2fcf3d1600af17d2123c2d70fa012d2778f2e2925ffb1b112"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "d94f93f4deac0b3dbfa968a78f8ea20c7a4c24d3f41740eb32746a89a09eddbe"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "851d7910ebea10e9b16fcf4b72ac4185a00241067126b0f7a9af371bb5a74114"
+        }
+      ]
+    },
+    {
+      "person": "hasso-plattner",
+      "path": "data/i18n/en/people/hasso-plattner.json",
+      "locale": "en",
+      "scope": "summary-timeline",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:19.187Z",
+      "actuallyReadFileSha256": "b9dd0cbcc8f8dcfeee516a4daf2d4c2f42ad82df30722d3e9a0d5ba6b924c99a",
+      "currentFileSha256": "b9dd0cbcc8f8dcfeee516a4daf2d4c2f42ad82df30722d3e9a0d5ba6b924c99a",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "5a302f3c54e3d1f6d939ba4b8041ec5b0a1553f43c1f3b3805df7967ad0a9263"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "7d09858d047c64a70e5c3aef1aa042421806a9c32d2e62b2846ebe30103ccd06"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "efdaea41178ac591dadbd03e252a4744b3a299efdaa70f736b26d2b6e8398bf0"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "98d6c5de4e9fa8d848329d53d4563907f905c22b2691b1ca6445b56521ec8b93"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "6b0017b57f243cf2405c8182a5839e62dac0f18e46c3c420a486dc386b9b7283"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "489d23cab912706494b8f0e31d25f035e9efc6632d0babcedc7500d76f38ac28"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "fced26ce62e53a148eabad145a52fa1c0d7c4ae9a5332ccbf0c8a4c385db134c"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "a2d31dcd2b56e7935d094a33fe7d1e629156735474786bf9c46cfd760943a9fd"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "c58d296e330fe6801403f1fd37a2b68637a81aa9b1350dbaedc15af9b1933cae"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "38e6f7dbe369fc31768d9c95f9888a3efcebb70486f3d3dbd4b7f7c72dbd0e62"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "ca75cfceeffa2ac11d7063accbb449089c603ad07753d11283a164b2f884c0b0"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "0f06f6d6b773a02331ac7116267aa9a1aade5c37cc0dbb23feba0a4857cdb31c"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "879c45261f91628f5bedf0cd793a6e060c2fc71f17e086fdaf7ea1b317b94be9"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "404bfa1e9a9c8ca7e18663302eefed0a230130b00e30820171ec77849ebf6784"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "39834a533c75392beb3aa304b2b784ab55b714282baa3e078739e8f20a8e992c"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "877219962a3494b6e1c9cfd48d455f08854adc0ea82419561aa94088d9fa6857"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "583c1c8dfcb1e3eab2bba8e9d7393fd77d63f58a6197c5f9f8079a5f58366f45"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "324db95ff94d8aeb9c4fe35799f8d999a6b56b4289eb91fa280acfed075734d2"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "236ce808f62d0c9fc04f4c347a601873a9915d00c6b92c03aa2c4d98383e7b8b"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "1ae0e4f7cf370c8a55e205ee003f03f50678e3978a7cc9fbf0d995bd5e8e5831"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "8790500e333066c94706d4f62744bcedf7357f9cb4a694fe64cf146565e8d252"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "4994a2e9d9da2daa173b43db1107f9fa16c8c71c0efd47d2a8056675d46a01d3"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "7e735d574f121874f2338e07ebe411d4f54c081bc4b8ea29821856afb056feca"
+        },
+        {
+          "key": "timeline.t12.title",
+          "sha256": "5e266c349a17e518e5a8eb0331205d71128fe3468c5098830179e4d21366cba0"
+        },
+        {
+          "key": "timeline.t12.text",
+          "sha256": "37e7e48ea5e7c3163fe723fbc828bf31765de20fe17b313a4303100455bdeaeb"
+        }
+      ]
+    },
+    {
+      "person": "hasso-plattner",
+      "path": "data/i18n/fr/people/hasso-plattner.json",
+      "locale": "fr",
+      "scope": "summary",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:19.187Z",
+      "actuallyReadFileSha256": "dbe3106636a629fc4825c2d4675c6b8d1effa46626474af5ba2010bf223e516e",
+      "currentFileSha256": "dbe3106636a629fc4825c2d4675c6b8d1effa46626474af5ba2010bf223e516e",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "eb7950e8e5b250161974be53fdce2a822d7f525b3263e31de92d63c87866ad03"
+        }
+      ]
+    },
+    {
+      "person": "gregg-popovich",
+      "path": "data/people/gregg-popovich.json",
+      "locale": "zh",
+      "scope": "summary-timeline",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:19.185Z",
+      "actuallyReadFileSha256": "8291a18572d34b7c70a14295ef744f6202f4253c3cd716ec5ca089205ec72bf3",
+      "currentFileSha256": "8291a18572d34b7c70a14295ef744f6202f4253c3cd716ec5ca089205ec72bf3",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "4df46b7b3c08293ee4980d28f1d45b370747b45c04aed89816ed281f9f9e5e5f"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "a72df772644a5144c43fd9260e764fc8eee4fe845b4d5b3e13201dd307c155f5"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "84779f496ac768c7cd1809d4a42a22b9f38c037377c0fcdbe61ecd921af98599"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "dfd235f449c9bf7997c5bb451c79a8dddc9d68b196d76efc629a9f8c5a70787f"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "ab27b1d75b7729b48e8ee09f443475564fe9b4b1fa58a3c8e762bba66945a554"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "3155d75f13cb835b9c75e477a97f59acea5318c35eb913f847d678688f3fa3d8"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "0c618519406099fb7cfe42cdbff6fc8fa124f3ab69a31833ccec04ce3d9b81ab"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "0c65ee6bb0b5b3ce77c92a1f648f4b9b63053614e3272c6996d863052f092c55"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "04496e930877981545b1641b67dcbf3decbd949cd82191ea522e2867a30ef2ec"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "dc6b2de8d4881f55042653f27374bc09e1faa3b9d2fad347f25fb810bdf2b9f9"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "19e824580c8e408208d3526288a4cec1cb210349867704d538c3d9ef691d95c0"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "3b5f9d8f7b4493967be39502ed50fefb3cd0b51df8a82a31cd6d13266846a345"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "e154309528181cde3beeed0a54b16c5061663d1865997ca719435b45d9cce1b6"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "d834a40fac640afd6c5604c166a66525ed0e2b03225076f9ad2f1366ae0e66d9"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "dbb48aa2fe3233e7c00aa2ed9e204ae93ca7718ee2b4bcdc6cff70fcae1a19c0"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "6beb6b61b157810b11fb5abc6dc71f1ab68576e4560227257d5411c264be40b3"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "14a779746d04bfb8cbbe17f098a8f7d4521f4703588e1d8f27c709e37d42aa92"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "b4865ae4eeb24b20f4656bd4d85d359f84dcea3e4f7e32a96ce1a38ce702f05e"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "528390aab43ff872396111cc22c0d6286be6cd73e21db4c5ca8b97568134a60b"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "d046362a98ffc000a043056aed767f903a9fbf1d934fce7e0dc83a73af4fa862"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "8e6c2d9f023723970e013bdeac11acc1d9b6561a4fc788581c72eeb543a5c202"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "f87a49e8ff83b8ec2b845ab5c8d4247f3738705bd57244e6e34075dc7a0c8d83"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "69da3d02eca07e9a35215e1cb91de5ee080069706327ced7e05bfc3fb1d9be27"
+        }
+      ]
+    },
+    {
+      "person": "gregg-popovich",
+      "path": "data/i18n/en/people/gregg-popovich.json",
+      "locale": "en",
+      "scope": "summary-timeline",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:19.185Z",
+      "actuallyReadFileSha256": "cdceead7892820e668596473d8a6c4aca7d32e09d86ae45e401014f7981270bd",
+      "currentFileSha256": "cdceead7892820e668596473d8a6c4aca7d32e09d86ae45e401014f7981270bd",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "13238cea3129e63913aec315aa8b08c73839d9c9a56941b0473bb244ddc02c3a"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "2e042c230691760d9d286689575ec03c3458115cded103495d35451cab914eb8"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "b2b38e049d4cf1a6ab8cc02b20388f9dbbd5e58d20d654cc112b6d7a2f17ea09"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "38f6fa1d3d7b00b5ca9dc3ca40ce07a1ee0e3bbd5b9d200d69de6293b8af4275"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "f64f7cc62212686af8cb9823cd7c65549d8afc2b55087022e3cceb1a6995aeb2"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "ea55b87ebd205d374da0243f9601a471eca1f9226b7962bed486d42d8af35224"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "44d3932a2d087d02341c3a0b7e633de16828c529db7c64eba85b6a8b4fbb1850"
+        },
+        {
+          "key": "timeline.t4.title",
+          "sha256": "401fda2ae2fa8ec2803d2378321a2a904129311f8311fe27bca10e2062d44288"
+        },
+        {
+          "key": "timeline.t4.text",
+          "sha256": "fdfc333d4f9444ccfbf804e7bdc862795f7aa2f124c23fe15774f904fa270f1f"
+        },
+        {
+          "key": "timeline.t5.title",
+          "sha256": "e66a6f92f110575e3a4d7bb7ae2ba02924eb2c15d199a8a6dd77fdd1d48f49e1"
+        },
+        {
+          "key": "timeline.t5.text",
+          "sha256": "2c06eda37d9cfca67ce4c22ddcc16ad5d62247a1e4134a9a066043f174d9f8ed"
+        },
+        {
+          "key": "timeline.t6.title",
+          "sha256": "d7f8229254d9ea960208066eb014677566efd0110838733802a73ca44cdcf13c"
+        },
+        {
+          "key": "timeline.t6.text",
+          "sha256": "238c6ae8d50b538599092214c4202025c90d65976c6908be96809f270bd63858"
+        },
+        {
+          "key": "timeline.t7.title",
+          "sha256": "38a98032e774526b974fe613712ca439c9503978ffa5f080860c62d5c4289d47"
+        },
+        {
+          "key": "timeline.t7.text",
+          "sha256": "566f2fb38406acf5719680e2d0ee41d9b741cdb138bb4a0ba2dda386c6d85e37"
+        },
+        {
+          "key": "timeline.t8.title",
+          "sha256": "25fc84f91605c712af0a8d737c3577d75f4b55e13fbdffb56d4efd06a7ca2615"
+        },
+        {
+          "key": "timeline.t8.text",
+          "sha256": "3e9c936239fb2523be4c0bf2f237f1d666d0074d04043a99bd5435b83ac047ee"
+        },
+        {
+          "key": "timeline.t9.title",
+          "sha256": "1e1f23acb5383d980e1f6862cfc7e08f3ea41bc69d37d29dd0a7aa90ac3dde7d"
+        },
+        {
+          "key": "timeline.t9.text",
+          "sha256": "6433d5aa6eb0f96850b05d03278b1e8d22285b6884013b0422648a1b8b1e59a8"
+        },
+        {
+          "key": "timeline.t10.title",
+          "sha256": "2e9a54755c38aa0e2138902bb6d77f2bafd3f648d99bb8acfa1192b20c8807e6"
+        },
+        {
+          "key": "timeline.t10.text",
+          "sha256": "a5bffab31fe240aea25589223255235f1fc2f674e490bff83455141c92b69412"
+        },
+        {
+          "key": "timeline.t11.title",
+          "sha256": "73f9a0cba1c83c7575f88d51a680a49f54dab27345f42862382eea5df86825a7"
+        },
+        {
+          "key": "timeline.t11.text",
+          "sha256": "bd3e673e37365dfb86170e5fc569b768849c0c03a545b53239a7f94264630af7"
+        }
+      ]
+    },
+    {
+      "person": "gregg-popovich",
+      "path": "data/i18n/fr/people/gregg-popovich.json",
+      "locale": "fr",
+      "scope": "summary",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:19.185Z",
+      "actuallyReadFileSha256": "39060f0b1388aa79615322050e478d7adf31e9b1411678f7e6a3e6963ae61486",
+      "currentFileSha256": "39060f0b1388aa79615322050e478d7adf31e9b1411678f7e6a3e6963ae61486",
+      "reviewedFields": [
+        {
+          "key": "summary",
+          "sha256": "6af5a653e26d657542c6342cd36f294671db355c0a5a1ff1319b662ebe9c74d3"
+        }
+      ]
+    },
+    {
+      "person": "rishi-sunak",
+      "path": "data/people/rishi-sunak.json",
+      "locale": "zh",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T20:28:54.049Z",
+      "actuallyReadFileSha256": "4c8330299c251707fde9a5416d9325fce858bd0f6fdec3b6e32f06b561a4435e",
+      "currentFileSha256": "4c8330299c251707fde9a5416d9325fce858bd0f6fdec3b6e32f06b561a4435e",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "cb0b7ff5751bb17b0c4328eec3bbefc2354192eebe8f603a371287e859de30af"
+        },
+        {
+          "key": "role",
+          "sha256": "82ec413464a6c0c578c8fe492cadddfc0383086a01c26b4a68c5b748c6ef5713"
+        },
+        {
+          "key": "summary",
+          "sha256": "afda3e6c52f59f0dd42517b751b9fdc7e9f7e68a33c43ac88a376d608baa670b"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "917cd99e50074921de0bd1b2e3371447494cfc393e8cec0542939f846ba601a6"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "164061d39a8c894164ba872ccf6fddf47a8d24ff3c47a77948f14e589de23a78"
+        },
+        {
+          "key": "timeline.t16.title",
+          "sha256": "1a3ea943186aca209c8084ad32d9944b344dd04c3869655211f87e9e74e4b2b1"
+        },
+        {
+          "key": "timeline.t16.text",
+          "sha256": "380c42aa69f018a848ccb9852df3d5223779e14f705f7e698d91124a0fe3519e"
+        },
+        {
+          "key": "timeline.t15.title",
+          "sha256": "8aa98933896533aa514b460d0859160943a7e6f37969c10005e615d0a296236f"
+        },
+        {
+          "key": "timeline.t15.text",
+          "sha256": "345e7937b76f1dbae1adfb0caec5e049926fa866fe5fe580111933244dd70372"
+        },
+        {
+          "key": "timeline.t14.title",
+          "sha256": "a7b07667442e33a4ecde21ac937df1ffca24732293a931510740b821fe5ff1bb"
+        },
+        {
+          "key": "timeline.t14.text",
+          "sha256": "791cc06cf5c74d413eb4b7d55682b8dc8509ff0589501072f7d622580fee0aa9"
+        }
+      ]
+    },
+    {
+      "person": "rishi-sunak",
+      "path": "data/i18n/en/people/rishi-sunak.json",
+      "locale": "en",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T20:28:54.049Z",
+      "actuallyReadFileSha256": "c06ad344a92eb7ace54f99b35bb25a466267c1b519107707450a13e02dc32ebe",
+      "currentFileSha256": "c06ad344a92eb7ace54f99b35bb25a466267c1b519107707450a13e02dc32ebe",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "3ba45f69d5a10de75831e109f4c18e553ffd89ac3676b7edb401d86be25fd9a7"
+        },
+        {
+          "key": "role",
+          "sha256": "cb72afae9267dc79746dfaf213b4c61f8be437511215b8f185ab34ce262bd769"
+        },
+        {
+          "key": "summary",
+          "sha256": "91364b939b158861fba1d5dc5dcd2971dce02afbf9a6ac03bd4386ff0922fb0f"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "1af68cdde1884209e83cf2efdb5a024adf550664ebf0b763d3342adda7556c91"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "9bdfff9a3e2224827faa64c48eb466b3e33a83ca6fe5c70c89723d2c7de1cc26"
+        },
+        {
+          "key": "timeline.t16.title",
+          "sha256": "c72bdc20cd939b3ff4adcb69b83d751df70367848a423a12ada194ff44d5b39e"
+        },
+        {
+          "key": "timeline.t16.text",
+          "sha256": "528c5cecda9f491e14161e44797fb38f7bd8b8736e2d6019943e0820ab6700d2"
+        },
+        {
+          "key": "timeline.t15.title",
+          "sha256": "d306027fdab930b962c54376d3e9fc90c1ecb50399c846bbe2045afb52996502"
+        },
+        {
+          "key": "timeline.t15.text",
+          "sha256": "d4ba55958e0b48612edbc9a703f6110d754152f70607c7d544251f52449e98b2"
+        },
+        {
+          "key": "timeline.t14.title",
+          "sha256": "7aff882fcfb9f7680c009496ba9b1b9adef31b5811d6bd68b15358bc3bdfc351"
+        },
+        {
+          "key": "timeline.t14.text",
+          "sha256": "d6d9073884d131ad63917227bab56fcfcfe0324445eb42b299dd509fc23b3e31"
+        }
+      ]
+    },
+    {
+      "person": "rishi-sunak",
+      "path": "data/i18n/fr/people/rishi-sunak.json",
+      "locale": "fr",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T20:28:54.049Z",
+      "actuallyReadFileSha256": "10e2395e41916594dc793e573754ea0829a5d381fd83c3c624cbda3c2f2868ca",
+      "currentFileSha256": "10e2395e41916594dc793e573754ea0829a5d381fd83c3c624cbda3c2f2868ca",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "3ba45f69d5a10de75831e109f4c18e553ffd89ac3676b7edb401d86be25fd9a7"
+        },
+        {
+          "key": "role",
+          "sha256": "14cf8fa1437df4f0dfac2a9f56f623ec499b8272a04f5cd428aeb4b46e6c7a30"
+        },
+        {
+          "key": "summary",
+          "sha256": "4edc3b52b6895af6be002519f6b4acbbd24ded9439524bcb133e6897f8f17e6c"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "95d9a2603ed8b6a7cac05ea9e72ec7e2564ed7afb56129fa26e5e761ad302d66"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "0b417675c338dfbfead9e5f467fdfd9fbd05541d2395f6ce10409b09f3d4e81c"
+        },
+        {
+          "key": "timeline.t16.title",
+          "sha256": "c9bfb02c3f0cb63d4aeb0e99c492e1b92d2204d2510ffc908928d4c4d1d5b5da"
+        },
+        {
+          "key": "timeline.t16.text",
+          "sha256": "db8106f7f91f4a8c5c9b6fa55ffb32a9b9121ad3c8a935f2f0060fcc9e2efb02"
+        },
+        {
+          "key": "timeline.t15.title",
+          "sha256": "594835fe0b4066994a36d11ed7936bc8b202878d4af7a953ad027fef53c87d65"
+        },
+        {
+          "key": "timeline.t15.text",
+          "sha256": "4a7d6c1f585c1bc57e65292f236f3aa926ec9d90d58ee935233a08654aad4b75"
+        },
+        {
+          "key": "timeline.t14.title",
+          "sha256": "69d2319d55073d17a285331fcf187542cc555329cb2ab908f654a00cd435d7e7"
+        },
+        {
+          "key": "timeline.t14.text",
+          "sha256": "a87c4945f35e5ea2553e5d956e63f553ac92edd8e23caedce0d7e85edfca463f"
+        }
+      ]
+    },
+    {
+      "person": "isabel-schnabel",
+      "path": "data/people/isabel-schnabel.json",
+      "locale": "zh",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:33.601Z",
+      "actuallyReadFileSha256": "4685eb47380f4ce4bb0269e4b44a3eb2125cb34a85e734a459c41066ffcd2b14",
+      "currentFileSha256": "4685eb47380f4ce4bb0269e4b44a3eb2125cb34a85e734a459c41066ffcd2b14",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "32761980d660d06015c714c88f9e72512c3413cf198179ca8941520dbeeb47d1"
+        },
+        {
+          "key": "role",
+          "sha256": "ed62e3be8694bcad686cfcadb8e0b85a40231adec48181012c40ee5fc54ad9bd"
+        },
+        {
+          "key": "summary",
+          "sha256": "c6848b47b0f06bc2e62d2f80a0fe48c1f54859d7ee93d300e7034ac6d2a241d2"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "917cd99e50074921de0bd1b2e3371447494cfc393e8cec0542939f846ba601a6"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "6e7325408f1f4bff4fa722b63abfb3dc08af94b9457d91089d44766c9a8f49e7"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "a1f369ed5df0b3089ff4965cf11166e6bb0987958d3fb9431489240f7b110080"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "bd4adf5c7b8580f06f801ed58d1184e92ed94acdca55a93e704d38fd6400b6c2"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "25ccbcc7b274ad00053e899d6ec0e9982b108cba05ac70fd254b757232cea303"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "a96c91c4eb4a46ef347d142fb15aa539a9ef2d738dccb2dc4b539250de66ea9d"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "97acb97932e5e1f57277e8bf5192665f7fa9cc75bde1db4df5f53b154b151e83"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "5cb41051beb1f38e61022fa3cf25ca1ff9e91d11c192fa9d8fa463b7222a0295"
+        }
+      ]
+    },
+    {
+      "person": "isabel-schnabel",
+      "path": "data/i18n/en/people/isabel-schnabel.json",
+      "locale": "en",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:33.601Z",
+      "actuallyReadFileSha256": "4320a5923e56bcaad033cfa113975109a5c84ca067bd9949fcb69c675baa592d",
+      "currentFileSha256": "4320a5923e56bcaad033cfa113975109a5c84ca067bd9949fcb69c675baa592d",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "ef7ca9769933d31c853d63404b4319da9fa772d591f993cf50d504390e16372e"
+        },
+        {
+          "key": "role",
+          "sha256": "358af0da9a1dca089d1e512b6fe9979c37675a7f2c8c5ee3b7a92abb26751672"
+        },
+        {
+          "key": "summary",
+          "sha256": "29ff61166fd6ed667ef5f307cfa58697ccd2c9a71304d6a92b4f2d3096a63f17"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "1af68cdde1884209e83cf2efdb5a024adf550664ebf0b763d3342adda7556c91"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "ce3d963762cd66db6ec7cd71c0fb56dfda1b46252075e44e8466d2c504ebba5b"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "409c7836f04654aeebd93aac2fc3e5a8e2f8c1a1220dfbd95916dad03c082eb5"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "6256f7799844c97751547ed2c8f56c47e7772e044bbbf8f677dded0093bb5ee7"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "47a7953ea34043394e988068a557180a0bd3d61e7d077bf32aa4edaf40a2bf63"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "e41f11eb3533e38fb02a39850be68f614a562b7f7a5b40f9f7e792dfa2dd6f92"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "f4383864eb81f3b18b9038b703cd9493429c251be9480530c72d8dba9f831b46"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "91f873d563b74b5680c3e381552649c6e2a85f05b5d316720f73515e1aeeed45"
+        }
+      ]
+    },
+    {
+      "person": "isabel-schnabel",
+      "path": "data/i18n/fr/people/isabel-schnabel.json",
+      "locale": "fr",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:33.601Z",
+      "actuallyReadFileSha256": "a411055751a871078baa44483e600af072b94b40d88456e1fad612c1b0eb2501",
+      "currentFileSha256": "a411055751a871078baa44483e600af072b94b40d88456e1fad612c1b0eb2501",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "ef7ca9769933d31c853d63404b4319da9fa772d591f993cf50d504390e16372e"
+        },
+        {
+          "key": "role",
+          "sha256": "32ffdd4868e59abc864b561ddf0fe39fee6ecdeb98c1ac64b4e0ebb9d6873571"
+        },
+        {
+          "key": "summary",
+          "sha256": "264914df7c0b8204b2dbf9b0d6e8c945ae037b5c69b4c704aaf454fcc658fd52"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "95d9a2603ed8b6a7cac05ea9e72ec7e2564ed7afb56129fa26e5e761ad302d66"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "b7f81e0318890ecc039771c38d2c58a89698fbbca8075dccf5fd51f8ec2cdf64"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "cee0001724cc4bcb1f03e35d6153e25512cb9c4d5ef3ceb7cc0c72067b4a853f"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "99df528f8b09b0df6baa7843332b21a0c676adba357f24a99fb993044a067940"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "edab989ab6c4988f298e856dd22be4abe570f8e84d058e44dafb08aaaa960224"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "108e8c2806838cf87bd678912daf3a602080f230faba9d3e7b00b51476b49ad7"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "29a2f8d7520c07a289fce36831c3131f2be3aa205092f31f48e4db7dd0706678"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "0ebfe7e4489e61ccc4d24b7e8e1c1cd38599308d86133b9e1e71c42b6ae1162e"
+        }
+      ]
+    },
+    {
+      "person": "charles-iii",
+      "path": "data/people/charles-iii.json",
+      "locale": "zh",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:56.121Z",
+      "actuallyReadFileSha256": "a9431a4d49333eed98ff5c0f8041237c24f99f7af27c495640d65d10edb01466",
+      "currentFileSha256": "a9431a4d49333eed98ff5c0f8041237c24f99f7af27c495640d65d10edb01466",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "8a75ad8f5b4532bb7d7819d9cdd63eba05a176e7a17c85f0c1220f17b6435ceb"
+        },
+        {
+          "key": "role",
+          "sha256": "898d45bd7509b637268863ed5c6e057ad588f97b287796ce53368acfc5e1d4b9"
+        },
+        {
+          "key": "summary",
+          "sha256": "edc2c9583cae666899ac0c766308927e290ab125c0608bcaa53a66c38040b0e9"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "917cd99e50074921de0bd1b2e3371447494cfc393e8cec0542939f846ba601a6"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "09a24cbffab26fbe7e9b2c7754c9a52e5fe881aad0448ab86f49e36469b706e8"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "cc7d74bbe021aa729e76d2da59287b42c9ac47efa6de9a24cdeeaea66db94e1a"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "d4e7b73ce93a5fe3d4d5ab714194bd944c688945ccb477fdaf038e0da9b67d4b"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "bf64802ebd4156aa970ba90a3be6eac4e19c690ef22d2e473aefb0ac3f751ce3"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "8daf8e9a06ad56499e770ed90e8e77f5845506e9e560245f43d50e9ec41411de"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "00834e4f776ce158079838add145d54a08fa6eb4628a533f30eaea586a688f22"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "2db2eae084a15fde64f7ee831073044286d6418dde310d2b2bdb07910b5088b2"
+        }
+      ]
+    },
+    {
+      "person": "charles-iii",
+      "path": "data/i18n/en/people/charles-iii.json",
+      "locale": "en",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:56.121Z",
+      "actuallyReadFileSha256": "3b9dea552f3749175ec323b05b848d595402ce2d80fb58cb20c9e102a00bd9a4",
+      "currentFileSha256": "3b9dea552f3749175ec323b05b848d595402ce2d80fb58cb20c9e102a00bd9a4",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "1b9d288112cd6b7e9d01514fcd15d86141296b5e8198efe963661d4ffd41566a"
+        },
+        {
+          "key": "role",
+          "sha256": "028e44b6fed061b27b0ecc515e7ccc19d4e58c8b26b7ef36953c89e5124b98a8"
+        },
+        {
+          "key": "summary",
+          "sha256": "9581b9c244d1b711cb0687129c94e3ab38d7a8fcc4ed5fb120afb2a455cdf969"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "1af68cdde1884209e83cf2efdb5a024adf550664ebf0b763d3342adda7556c91"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "33a753cba575be9a138596f1ab4e7d7a7eabc59d8b13eec0af7f19fac19477f6"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "b5cf8972b57967b76f90b9d1d03838f0052468a5b8e45ee2a9bca73e4c18f169"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "95cb220bb47a53efa6cd44d90afaadf001914eec65bc18a6e0bbdb0e40d4fb41"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "4904db9108f563c2a134a5108fc36aee68c4310a1e5e5ab6f75dd66061b7eae9"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "811724fd40700a8ad5d4d0e527d18e127e62cb5482fcac3bddf95583e7cf745e"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "0798c341c75b8c96adb1a19735f98224fe64771ee3b2374d739233e45235d6ad"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "085405cb75b1e1b20fc8d02aa93349629cb02288b2fb895c6c3e3d6a5042395e"
+        }
+      ]
+    },
+    {
+      "person": "charles-iii",
+      "path": "data/i18n/fr/people/charles-iii.json",
+      "locale": "fr",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:56.121Z",
+      "actuallyReadFileSha256": "aebaa5f7c518a219b989d9b627443b524de31d6851c0c269825c0d737d2df1f1",
+      "currentFileSha256": "aebaa5f7c518a219b989d9b627443b524de31d6851c0c269825c0d737d2df1f1",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "1b9d288112cd6b7e9d01514fcd15d86141296b5e8198efe963661d4ffd41566a"
+        },
+        {
+          "key": "role",
+          "sha256": "ed9dad4bfdf8e06fb18b27553a485efbd788c0a0c611f233dc13c6e618128b0a"
+        },
+        {
+          "key": "summary",
+          "sha256": "2010ed0a7f37eac03b0537e5e84b609991f78e8e9696c80bc3af12040dec852d"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "95d9a2603ed8b6a7cac05ea9e72ec7e2564ed7afb56129fa26e5e761ad302d66"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "4517fb194d0a32a33e1f9030959f9365bd038c92328cc5175371da7c428518a2"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "218ddf37b0d2603545964f80da40d557b7f3a35e86620b3a450f6d59e3a609d7"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "d151577ed11d7cacf59a9e4209806cbcf1efc8c5d566da0ef6b3cc9e48f17cac"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "458ed3e8bf59dc3d29f66eb853f2736feb31778b37db301864018b302c26a173"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "8027b52d156085e68167453697064553bda1fb4c2d2aec6f624a5258facaa98d"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "764543313d72ac4d63f10c64101d8bdd450d321db070d1bfd8d3c115f57a39b4"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "6ead181368f2d845201d266854c3eefad4bd3eef98fac2938bc3743487602e9a"
+        }
+      ]
+    },
+    {
+      "person": "peter-sloterdijk",
+      "path": "data/people/peter-sloterdijk.json",
+      "locale": "zh",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:56.119Z",
+      "actuallyReadFileSha256": "be97007efcba2832e1b250bc88e39cc1faea6340a41e24008a8ece341b5526c6",
+      "currentFileSha256": "be97007efcba2832e1b250bc88e39cc1faea6340a41e24008a8ece341b5526c6",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "75b1904bfb1b9bb5f85a191c3ecb86f23ce4527de6c9d08b4a9284256a821b51"
+        },
+        {
+          "key": "role",
+          "sha256": "78a07337ea85b33538e4928af5e76b4c5e54d9cc747b2528f0212bf015c353e2"
+        },
+        {
+          "key": "summary",
+          "sha256": "5d3e3a3a4c8fdc57b9142c43e0feab0fc542de09d53a86def888ebdffa55d8e0"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "c2a60793c5c1f9d752ec1fa1b85c3c85bf0430d0c1a72282aa9e3f8defc648e8"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "8646947f458b1b24fad02becc02a13a8b92d7a3f00a3b25b7c81af905fd803f0"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "455ca6729433beae093aece43b53b3ec5b6e0f8bcbbec0112d1f5722f3a6696c"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "ba493ecae9192c058bb577afb0e72387aeb6dbcea68428696fc8b43e2653734f"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "8dbaa60bc50ce1c9525978b749f08254c4e34fbfe3459afcc9a96ad483659f92"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "c3d3c9614f810e93ccb68424d3d7be0cf819e6c8f567af67561f06730485970d"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "0acdccc8c5b2d619dc50376c8066d16a87884e7abfce97a53a90bb7b32e08b93"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "5a238727b9e8115178d57f3fbe084765deee6683e1db039885335a1d697b1949"
+        }
+      ]
+    },
+    {
+      "person": "peter-sloterdijk",
+      "path": "data/i18n/en/people/peter-sloterdijk.json",
+      "locale": "en",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:56.119Z",
+      "actuallyReadFileSha256": "e6751cf37a2c4e6179e6131d0ff6cfe9a686cccd404a961eb57183adaa9ff386",
+      "currentFileSha256": "e6751cf37a2c4e6179e6131d0ff6cfe9a686cccd404a961eb57183adaa9ff386",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "d55020d46895d3e21d26928a5d49286a9d23a7dab331c394bbf4121c93861cfe"
+        },
+        {
+          "key": "role",
+          "sha256": "ad1e3ab2a24d86947597e91dbce79055182b40d56d7d618de11e24e2a30a5044"
+        },
+        {
+          "key": "summary",
+          "sha256": "c6a815751ce559873cc6f6ffab42f7532861761cd1a68fe1497f70d4d8151b66"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "c1fe146d69889b0794dde64cf2b7e5ce707a440b82fd8ee570c142084ec387e3"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "8dc2f8dc0045bfce91659d33682c96cade5994c754d9347e277043e4ef6ce0db"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "44a33fe780bbd5ae2f9515d746db31a5f9c2f6d2d11d06c588be1e6d36a05243"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "8eec65ac9af5e62a0ca45fdb7cd4966eb1d39710333ca4ff5727a21592cd8f3f"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "8056f0648ad7496d2f194722c4d28a68738067c28fc4fe7c7f8ec4f9592e0142"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "72cb9cafc9da91cd68acfb46cfbbffaac6c3d70604f99f07854a13a3d80336c6"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "78572ecb2b62075eef0b29c638e2cbaa5f3aaa49479a78470199cdc38eb901fe"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "3ae0b34ce743d0f7a7df8e13ee4b259398475b574b200f837a707c3b8301980d"
+        }
+      ]
+    },
+    {
+      "person": "peter-sloterdijk",
+      "path": "data/i18n/fr/people/peter-sloterdijk.json",
+      "locale": "fr",
+      "scope": "recent",
+      "actuallyReadCaptureAt": "2026-12-12T19:27:56.119Z",
+      "actuallyReadFileSha256": "dfa0f0fdef76f5ed5286e37fb0ccbf90010874198a7249e6c1a59c94e0f3bebf",
+      "currentFileSha256": "dfa0f0fdef76f5ed5286e37fb0ccbf90010874198a7249e6c1a59c94e0f3bebf",
+      "reviewedFields": [
+        {
+          "key": "name",
+          "sha256": "d55020d46895d3e21d26928a5d49286a9d23a7dab331c394bbf4121c93861cfe"
+        },
+        {
+          "key": "role",
+          "sha256": "5068b6b7d58abe0b01aa9aee87cd0a736a30a44dfdcceb97eab095e33495b60a"
+        },
+        {
+          "key": "summary",
+          "sha256": "896f80d3c516cbca7a7a48ca02f2011e110892f67221f6e934e6edc9ca7a5838"
+        },
+        {
+          "key": "coverageNote",
+          "sha256": "54d3fd358c3ebcba51159ea11e7c52370225024ddd0eecb6f95e3220beb05904"
+        },
+        {
+          "key": "influence.rationale",
+          "sha256": "ebdcb867673678e65db7d5fac6794c3613792b43daf94706c0592873b5fe32ac"
+        },
+        {
+          "key": "timeline.t1.title",
+          "sha256": "a58c1e73015220a0337a092f6955be9f88659161738873530c49bb1747252261"
+        },
+        {
+          "key": "timeline.t1.text",
+          "sha256": "2c995c0bd773df432e33fb637079768bf01d1dc89a594e20f4838f307c4d2b04"
+        },
+        {
+          "key": "timeline.t2.title",
+          "sha256": "3c338cf2aa4908ccf8088770dd9d52f29e3bed95db086684d9b8035a98781ab8"
+        },
+        {
+          "key": "timeline.t2.text",
+          "sha256": "7b7ef89ec82bb0731e434211a88845df47de3b82fd3745526115ec1af8021c7e"
+        },
+        {
+          "key": "timeline.t3.title",
+          "sha256": "e005c7650799ff4f6cecd25d6eaf4eb837a3dc3395f582a762ace47ca5545f14"
+        },
+        {
+          "key": "timeline.t3.text",
+          "sha256": "7cc8eb12e16b6093b1a5fbf361c397f71aa7bd248be3a15ad3427ca384e6dc57"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Only the specified12profiles,36documents and selected fields were independently read. The other profiles, languages and unselected fields are not covered by this sample.",
+    "All400profiles have their own AI editorial/translation records; no blanket independent factual, legal, human or eight-language native-speaker certification is claimed.",
+    "Source reading was limited to the recorded relevant bodies/passages. Embedded video, private permission letters and full books were not implicitly reviewed.",
+    "Portrait spot checks describe delivered bytes and local metadata. They do not add a second licensing audit or biometric identity certification.",
+    "HTTP, DOM and programmatic checks do not constitute browser layout, mobile or print visual acceptance."
+  ]
+}

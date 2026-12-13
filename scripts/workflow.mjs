@@ -6,6 +6,7 @@ import { validateTranslation, validateIntermediary, validateUI, validateUISource
 import { lifeStatus, birthYearValues } from './utils.mjs';
 import { hasPortrait, validateImageMetadata } from './image-core.mjs';
 import { fingerprint, packageArtifacts, validateOutputDirectory } from './package.mjs';
+import { loadCollection } from './collections.mjs';
 
 const defaultRoot=fileURLToPath(new URL('../',import.meta.url));
 const readJson=async(root,file)=>JSON.parse(await readFile(path.join(root,file),'utf8'));
@@ -15,7 +16,7 @@ export async function workflowStatus(root=defaultRoot) {
   const issue=(type,file,error)=>problems.push({type,file,message:error.message??String(error)});
   const config=await readJson(root,'data/i18n/locales.json');const source=config.source??config.default,locales=config.locales.filter(l=>l.enabled);
   const base=await readJson(root,`data/i18n/${source}/ui.json`);
-  let collection=[];try{collection=(await readJson(root,'data/collections/contemporary-1000.json')).people;}catch(error){if(error.code!=='ENOENT')issue('collection','data/collections/contemporary-1000.json',error);}
+  let collection=[];try{collection=(await loadCollection(root,{optional:true}))?.collection.people??[];}catch(error){issue('collection','data/collections/active.json',error);}
   const files=await names(root,'data/people'),published=new Set(),evidence=new Set((await names(root,'data/research/evidence')).map(n=>n.slice(0,-5))),drafts=new Set((await names(root,'data/research/drafts')).map(n=>n.slice(0,-5)));
   let translations=0,images=0,pendingPortraits=0;
   for(const locale of locales){const f=`data/i18n/${locale.id}/ui.json`;try{validateUI(base,await readJson(root,f),locale.id);if(locale.id!==source)validateUISource(base,await readJson(root,`data/i18n/${locale.id}/ui-source.json`),locale.id);}catch(error){issue('ui',f,error);}}

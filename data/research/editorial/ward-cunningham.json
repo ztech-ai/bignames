@@ -1,0 +1,51 @@
+{
+  "id": "ward-cunningham",
+  "reviewedAt": "2026-12-12",
+  "cutoffDate": "2026-11-30",
+  "reviewer": {
+    "kind": "ai",
+    "name": "OpenAI Codex"
+  },
+  "status": "ai-reviewed",
+  "publicationReady": true,
+  "identityReview": "Matched wiki creator through C2 papers, historical Agile biography, conference organizer record and named conference photograph. GitHub identity has same ward@c2.com address as personal C2 page, company and federated-wiki biography.",
+  "lifeStatusEvidence": "Public GitHub issue opened by WardCunningham on 9 December 2026 contains first-person discussion, original OpenSCAD contribution and explicit identification as first-wiki creator; public events also show December 10–11 code pushes. Same-account profile names Ward Cunningham, Cunningham & Cunningham and ward@c2.com. Used only for actual current life/activity review, excluded from November-cutoff biography.",
+  "lifeStatusEvidenceURL": "https://github.com/avsthiago/mechanisms-wiki/issues/24",
+  "sourceReview": {
+    "sourceUrls": [
+      "https://c2.com/doc/oopsla87.html",
+      "https://c2.com/doc/oopsla89/paper.html",
+      "https://c2.com/doc/oopsla92.html",
+      "https://www.informit.com/store/wiki-way-quick-collaboration-on-the-web-9780201714999",
+      "https://agilemanifesto.org/authors.html",
+      "https://www.mediawiki.org/wiki/MediaWiki_Users_and_Developers_Conference_Spring_2024",
+      "https://en.wikipedia.org/wiki/Ward_Cunningham"
+    ],
+    "scope": "Read 1987 coauthored pattern paper in previous completed dossier work; 1989 CRC paper introduction/method; entire short 1992 WyCash report; publisher authorship/publication metadata and description for 2001 Wiki Way; Agile author biography/history; actual 2024 organizer account describing his delivered keynote; full raw Wikipedia biographical prose for institutional chronology and Purdue degrees. No claim to have watched keynote video or read purchased book.",
+    "access": "C2 WikiHistory endpoint returned only JavaScript-required notice, not page content; not relied on as read. OregonLive bodies returned 403 and guessed current New Relic/Eclipse press URLs 404; employment stages transparently rely on Wikipedia and historical author affiliations. Exact AboutUs joining year omitted because Wikipedia’s 2009 text conflicts with its 2007 reference date.",
+    "limits": "1992 report dated March 26 describes debt as a metaphor for consolidating working code, not simply bad coding. Wiki is not equated with Wikipedia. Historical 2001 author biography is not presented as a current job statement. Birth year only; no claim of native/human review."
+  },
+  "portraitReview": {
+    "sourceLicenseReview": {
+      "reviewedAt": "2026-12-12",
+      "method": "Read Commons source author’s own-work declaration, named keynote caption and explicit CC BY-SA 4.0 grant. Preserved author’s specified attribution wording including copyright sign and via Wikimedia Commons.",
+      "limits": "Public photographer license declaration; personality-rights template is acknowledged, not interpreted as contradictory copyright status or a model release."
+    },
+    "visualReview": "Actually viewed full delivered original 3737×2803 JPEG. Real color photograph, single named speaker at lectern, no image-byte modification; CSS anchor keeps face visible.",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Wikimedia_Developer_Summit_2017_-_Ward_Cunningham-8602.jpg",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Raimond Spekking",
+    "color": "color-preserved",
+    "caption": "Ward Cunningham keynote, Wikimedia Developer Summit, 9 January 2017.",
+    "identityBasis": "Photographer’s named keynote caption and organizer context; actual full original viewed.",
+    "sha256": "5cb6005e8b141cc283b0d521e82ff9ca14f9105059be3f67b9b25b6adca14329"
+  },
+  "translationReview": {
+    "kind": "ai",
+    "scope": "All eight bodies composed and reviewed field by field, retaining joint authorship, seventeen signatories, technical-debt meaning, institutional sequence and no invented AboutUs joining year.",
+    "humanReview": false,
+    "nativeLanguageReview": "not-certified"
+  },
+  "influenceReview": "Exact original influence object, 3 stars and technology primary domain retained, including assessedAt 2026-11-13.",
+  "coverageEnd": "2024-04"
+}
